@@ -2172,5 +2172,132 @@
     "cle": "504261",
     "date": "2026-11-26",
     "note": "CE 03/11/2026 (obligation de revitalisation des bassins d'emploi) : hors sujet SimulHeures."
+  },
+  {
+    "categorie": "parametre-social-modifie",
+    "cle": "Barème modifié — SMIC et minimum garanti",
+    "date": "2026-12-01",
+    "note": "SMIC 12,51 €/h (1 897,35 €) et MG 4,39 € au 01/12/2026 (décret 2026-1082) : registre outils/articles-loi.js, GrillePaye SMIC_DEF + _smic, outils et guide mis à jour le 01/12/2026 (v10.30, sw v10.11.85). IJSS : nouveau plafond pour les arrêts à partir du 01/01/2027 (plan ANNEE-2027-appli.md).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Décret n° 2026-1082 du 25 novembre 2026",
+    "date": "2026-12-01",
+    "note": "Revalorisation du SMIC au 01/12/2026 intégrée le 01/12/2026 (appli, outils, Lumina, guide)."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 6 novembre 2026 portant extension d'un accord territorial (Ille-et-Vilaine et Morbihan)",
+    "date": "2026-12-01",
+    "note": "IDCC 3248 : accord du 01/07/2026 « mesures urgentes emploi et formation » (Ille-et-Vilaine, Morbihan) : ni grille ni règle de temps de travail."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 6 novembre 2026 portant extension d'un avenant à la convention collective nationale du personnel des prestataires de services",
+    "date": "2026-12-01",
+    "note": "IDCC 2098 : avenant du 02/07/2026 sur l'allocation spécifique de déplacement (animation commerciale) : ni grille ni heures sup."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 23 novembre 2026 portant extension d'un accord conclu dans le cadre de la convention collective nationale des journalistes",
+    "date": "2026-12-01",
+    "note": "IDCC 1480 (journalistes des radios) : points A 15,41 € / B 10,22 € au 01/12/2026 ajoutés à la note de la grille le 01/12/2026."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 23 novembre 2026 portant extension d'un accord conclu dans le cadre de la convention collective nationale de la radiodiffusion",
+    "date": "2026-12-01",
+    "note": "IDCC 1922 : points A 15,41 € / B 10,22 € au 01/12/2026, grille mise à jour le 01/12/2026."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 23 novembre 2026 portant extension d'un avenant à la convention collective nationale des entreprises du secteur privé",
+    "date": "2026-12-01",
+    "note": "IDCC 3090 : avenant du 23/07/2026 (+1,5 %, +2 % sous 2 000 €) reporté le 01/12/2026 (3090, 30900, cachets 951)."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 23 novembre 2026 portant extension d'accords régionaux (Bretagne)",
+    "date": "2026-12-01",
+    "note": "IDCC 2609 : onglet Bretagne ajouté le 01/12/2026 (grille au 01/10/2026). Ouvriers 1596/1597 Bretagne : montants de l'accord du 23/09/2026 pas encore au fonds, à reprendre."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 23 novembre 2026 portant extension d'un avenant à la convention collective nationale de l'esthétique",
+    "date": "2026-12-01",
+    "note": "IDCC 3032 : avenant n° 44 reporté le 01/12/2026 (grille complète + onglet enseignement)."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 23 novembre 2026 portant extension d'avenants à la convention collective nationale des activités du déchet",
+    "date": "2026-12-01",
+    "note": "IDCC 2149 : avenants n° 82 (18,90 €) et 85 (19,13 € au 01/07/2026) reportés le 01/12/2026."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 24 novembre 2026 portant extension d'un avenant à la convention collective nationale des activités de production des eaux",
+    "date": "2026-12-01",
+    "note": "IDCC 1513 : avenant n° 47 (au 01/09/2026) reporté le 01/12/2026."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 24 novembre 2026 portant approbation du protocole d'accord sur la maîtrise des dépenses sur le champ de la biologie médicale",
+    "date": "2026-12-01",
+    "note": "Protocole assurance maladie / biologistes : hors sujet SimulHeures."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-11-25, n° 24-22.213",
+    "date": "2026-12-01",
+    "note": "Candidat aux élections CSE licencié sans autorisation, demande après la fin de la protection : indemnité limitée à 6 mois de salaire. Jurisprudence constante, rien à changer."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-11-25, n° 25-11.038",
+    "date": "2026-12-01",
+    "note": "Harcèlement moral par méthodes de management, sans être personnellement visé (L1152-1) : ajouté au guide harcelement-moral-travail le 01/12/2026."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-11-25, n° 25-16.124",
+    "date": "2026-12-01",
+    "note": "Indemnité L2422-4 = créance salariale, prescription 3 ans (L3245-1) à compter de l'annulation définitive : ajouté à l'outil Archives le 01/12/2026. Les autres fichiers sont justes."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-11-18, n° 25-10.465",
+    "date": "2026-12-01",
+    "note": "Indemnité de licenciement (L1234-9) quand un second licenciement est ignoré : cas d'espèce, rien à changer."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-11-18, n° 25-11.488",
+    "date": "2026-12-01",
+    "note": "Temps partiel : HC jusqu'à la durée légale = requalification à compter de cette date, même avec un avenant conforme ensuite. Ajouté au guide temps-partiel-heures-complementaires le 01/12/2026 ; message Mizuki proposé."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-11-18, n° 25-11.860",
+    "date": "2026-12-01",
+    "note": "Rappel de salaire sur les 3 ans précédant la rupture (L3245-1) et clause de non-concurrence : jurisprudence constante, rien à changer."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-11-18, n° 25-15.780",
+    "date": "2026-12-01",
+    "note": "Forfait jours privé d'effet : pas de remboursement de la majoration de 30 % si le contrat ne la prévoit pas. Ajout proposé dans M6 (en attente de validation)."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-11-18, n° 25-19.334",
+    "date": "2026-12-01",
+    "note": "Omission de statuer, pourvoi rejeté : rien à changer."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-11-18, n° 25-20.096",
+    "date": "2026-12-01",
+    "note": "Clause de non-concurrence (contrepartie dérisoire) et préjudice vexatoire : jurisprudence constante, rien à changer."
   }
 ]

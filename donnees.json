@@ -1,17 +1,17 @@
 {
-  "genere": "2026-11-30T22:33:38.620902+00:00",
-  "exceptions_appliquees": 496,
-  "nouvelles_alertes": 21,
+  "genere": "2026-12-03T11:34:07.328258+00:00",
+  "exceptions_appliquees": 629,
+  "nouvelles_alertes": 7,
   "routage": {
     "par_zone": {
-      "app": 117,
-      "outils": 114,
-      "grilles": 32,
-      "guide": 16,
-      "mlt": 1,
-      "veille": 0
+      "app": 109,
+      "outils": 109,
+      "grilles": 17,
+      "guide": 6,
+      "mlt": 0,
+      "veille": 3
     },
-    "non_routees": 0,
+    "non_routees": 3,
     "zones": {
       "app": {
         "nom": "Application",
@@ -73,7 +73,7 @@
           "categorie": "grille-ancienne",
           "gravite": "basse",
           "titre": "IDCC 179 — Personnel des coopératives de consommation d",
-          "detail": "IDCC 179 — Personnel des coopératives de consommation d : 01/01/2013 (166 mois)",
+          "detail": "IDCC 179 — Personnel des coopératives de consommation d : 01/01/2013 (167 mois)",
           "nouveau": false,
           "cibles": [
             {
@@ -95,54 +95,8 @@
         {
           "categorie": "grille-ancienne",
           "gravite": "basse",
-          "titre": "IDCC 7017 — Parcs et jardins zoologiques",
-          "detail": "IDCC 7017 — Parcs et jardins zoologiques : 01/04/2017 (115 mois)",
-          "nouveau": false,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 7017 — Parcs et jardins zoologiques",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Chercher un avenant salaires plus récent (KALI, BOCC)",
-              "raison": "convention IDCC 7017, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "grille-ancienne",
-          "gravite": "basse",
-          "titre": "IDCC 7018 — Entreprises du paysage",
-          "detail": "IDCC 7018 — Entreprises du paysage : 01/10/2017 (109 mois)",
-          "nouveau": false,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 7018 — Entreprises du paysage",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Chercher un avenant salaires plus récent (KALI, BOCC)",
-              "raison": "convention IDCC 7018, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "grille-ancienne",
-          "gravite": "basse",
           "titre": "IDCC 7005 — Caves coopératives vinicoles",
-          "detail": "IDCC 7005 — Caves coopératives vinicoles : 01/01/2018 (106 mois)",
+          "detail": "IDCC 7005 — Caves coopératives vinicoles : 01/01/2018 (107 mois)",
           "nouveau": false,
           "cibles": [
             {
@@ -164,31 +118,8 @@
         {
           "categorie": "grille-ancienne",
           "gravite": "basse",
-          "titre": "IDCC 7010 — Élevages aquacoles",
-          "detail": "IDCC 7010 — Élevages aquacoles : 01/05/2018 (102 mois)",
-          "nouveau": false,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 7010 — Personnel des élevages aquacoles",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Chercher un avenant salaires plus récent (KALI, BOCC)",
-              "raison": "convention IDCC 7010, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "grille-ancienne",
-          "gravite": "basse",
           "titre": "IDCC 715 — Instruments à écrire industries connexes",
-          "detail": "IDCC 715 — Instruments à écrire industries connexes : 01/08/2020 (75 mois)",
+          "detail": "IDCC 715 — Instruments à écrire industries connexes : 01/08/2020 (76 mois)",
           "nouveau": false,
           "cibles": [
             {
@@ -211,7 +142,7 @@
           "categorie": "grille-ancienne",
           "gravite": "basse",
           "titre": "IDCC 3228 — Personnel navigant maritime (Officier/Appui)",
-          "detail": "IDCC 3228 — Personnel navigant maritime (Officier/Appui) : 01/01/2022 (58 mois)",
+          "detail": "IDCC 3228 — Personnel navigant maritime (Officier/Appui) : 01/01/2022 (59 mois)",
           "nouveau": false,
           "cibles": [
             {
@@ -233,54 +164,8 @@
         {
           "categorie": "grille-ancienne",
           "gravite": "basse",
-          "titre": "IDCC 413 — Établissements personnes inadaptées et handi",
-          "detail": "IDCC 413 — Établissements personnes inadaptées et handi : 01/07/2022 (52 mois)",
-          "nouveau": false,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 413 — CCN 66 inadaptés handicapés",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Chercher un avenant salaires plus récent (KALI, BOCC)",
-              "raison": "convention IDCC 413, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "grille-ancienne",
-          "gravite": "basse",
-          "titre": "IDCC 567 — Bijouterie joaillerie orfèvrerie",
-          "detail": "IDCC 567 — Bijouterie joaillerie orfèvrerie : 2023 (46 mois)",
-          "nouveau": false,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 567 — Bijouterie joaillerie orfèvrerie",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Chercher un avenant salaires plus récent (KALI, BOCC)",
-              "raison": "convention IDCC 567, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "grille-ancienne",
-          "gravite": "basse",
           "titre": "IDCC 2412 — Production de films d'animation",
-          "detail": "IDCC 2412 — Production de films d'animation : 01/10/2023 (37 mois)",
+          "detail": "IDCC 2412 — Production de films d'animation : 01/10/2023 (38 mois)",
           "nouveau": false,
           "cibles": [
             {
@@ -303,7 +188,7 @@
           "categorie": "grille-ancienne",
           "gravite": "basse",
           "titre": "IDCC 3210 — Banque Populaire",
-          "detail": "IDCC 3210 — Banque Populaire : 01/01/2024 (34 mois)",
+          "detail": "IDCC 3210 — Banque Populaire : 01/01/2024 (35 mois)",
           "nouveau": false,
           "cibles": [
             {
@@ -326,7 +211,7 @@
           "categorie": "grille-ancienne",
           "gravite": "basse",
           "titre": "IDCC 3225 — Éditeurs de la presse magazine (fusionnée da",
-          "detail": "IDCC 3225 — Éditeurs de la presse magazine (fusionnée da : 01/01/2024 (34 mois)",
+          "detail": "IDCC 3225 — Éditeurs de la presse magazine (fusionnée da : 01/01/2024 (35 mois)",
           "nouveau": false,
           "cibles": [
             {
@@ -349,7 +234,7 @@
           "categorie": "grille-ancienne",
           "gravite": "basse",
           "titre": "IDCC 3144 — Bâtiment TP ETAM Guadeloupe",
-          "detail": "IDCC 3144 — Bâtiment TP ETAM Guadeloupe : 01/05/2024 (30 mois)",
+          "detail": "IDCC 3144 — Bâtiment TP ETAM Guadeloupe : 01/05/2024 (31 mois)",
           "nouveau": false,
           "cibles": [
             {
@@ -372,7 +257,7 @@
           "categorie": "grille-ancienne",
           "gravite": "basse",
           "titre": "IDCC 3218 — Enseignement privé non lucratif (EPNL)",
-          "detail": "IDCC 3218 — Enseignement privé non lucratif (EPNL) : 01/09/2024 (26 mois)",
+          "detail": "IDCC 3218 — Enseignement privé non lucratif (EPNL) : 01/09/2024 (27 mois)",
           "nouveau": false,
           "cibles": [
             {
@@ -395,7 +280,7 @@
           "categorie": "grille-ancienne",
           "gravite": "basse",
           "titre": "IDCC 45 — Caoutchouc industrie",
-          "detail": "IDCC 45 — Caoutchouc industrie : 2025 (22 mois)",
+          "detail": "IDCC 45 — Caoutchouc industrie : 2025 (23 mois)",
           "nouveau": false,
           "cibles": [
             {
@@ -417,31 +302,8 @@
         {
           "categorie": "grille-ancienne",
           "gravite": "basse",
-          "titre": "IDCC 1486 — Syntec bureaux études techniques informatiqu",
-          "detail": "IDCC 1486 — Syntec bureaux études techniques informatiqu : 01/01/2025 (22 mois)",
-          "nouveau": false,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1486 — Syntec bureaux études techniques informatique in",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Chercher un avenant salaires plus récent (KALI, BOCC)",
-              "raison": "convention IDCC 1486, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "grille-ancienne",
-          "gravite": "basse",
           "titre": "IDCC 1850 — Avocats salariés (cabinets d'avocats)",
-          "detail": "IDCC 1850 — Avocats salariés (cabinets d'avocats) : 01/01/2025 (22 mois)",
+          "detail": "IDCC 1850 — Avocats salariés (cabinets d'avocats) : 01/01/2025 (23 mois)",
           "nouveau": false,
           "cibles": [
             {
@@ -463,31 +325,8 @@
         {
           "categorie": "grille-ancienne",
           "gravite": "basse",
-          "titre": "IDCC 2149 — Activités du déchet",
-          "detail": "IDCC 2149 — Activités du déchet : 01/01/2025 (22 mois)",
-          "nouveau": false,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 2149 — Activités du déchet",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Chercher un avenant salaires plus récent (KALI, BOCC)",
-              "raison": "convention IDCC 2149, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "grille-ancienne",
-          "gravite": "basse",
           "titre": "IDCC 3223 — Personnels navigants officiers maritimes",
-          "detail": "IDCC 3223 — Personnels navigants officiers maritimes : 01/01/2025 (22 mois)",
+          "detail": "IDCC 3223 — Personnels navigants officiers maritimes : 01/01/2025 (23 mois)",
           "nouveau": false,
           "cibles": [
             {
@@ -509,31 +348,8 @@
         {
           "categorie": "grille-ancienne",
           "gravite": "basse",
-          "titre": "IDCC 3253 — Salariés des cabinets d'avocats",
-          "detail": "IDCC 3253 — Salariés des cabinets d'avocats : 01/01/2025 (22 mois)",
-          "nouveau": false,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 3253 — Cabinets d'avocats (personnel salarié)",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Chercher un avenant salaires plus récent (KALI, BOCC)",
-              "raison": "convention IDCC 3253, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "grille-ancienne",
-          "gravite": "basse",
           "titre": "IDCC 2075 — Centres conditionnement œufs (fusionné boula",
-          "detail": "IDCC 2075 — Centres conditionnement œufs (fusionné boula : 01/02/2025 (21 mois)",
+          "detail": "IDCC 2075 — Centres conditionnement œufs (fusionné boula : 01/02/2025 (22 mois)",
           "nouveau": false,
           "cibles": [
             {
@@ -4298,1010 +4114,49 @@
         {
           "categorie": "nouveau-texte-jorf",
           "gravite": "moyenne",
-          "titre": "Arrêté du 6 novembre 2026 portant extension d'un accord territorial (Ille-et-Vilaine et Morbihan) conclu dans le cadre de la convention… : concerne une convention de l'appli (IDCC 3248)",
-          "detail": "Paru au JO le 2026-11-24. Ce texte concerne une convention de l'appli (IDCC 3248).\n\nArrêté du 6 novembre 2026 portant extension d'un accord territorial (Ille-et-Vilaine et Morbihan) conclu dans le cadre de la convention collective nationale de la métallurgie (n° 3248)",
-          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055129927",
+          "titre": "Arrêté du 24 novembre 2026 relatif aux cycles de travail et obligations de service des agents contractuels exerçant en centres de formation… : parle de : Heures supplémentaires, Durée du travail, Repos et congés, Astreintes",
+          "detail": "Paru au JO le 2026-11-28. Ce texte parle de : Heures supplémentaires, Durée du travail, Repos et congés, Astreintes.\n\nArrêté du 24 novembre 2026 relatif aux cycles de travail et obligations de service des agents contractuels exerçant en centres de formation pour apprentis, en centres de formation professionnelle continue et centres de formation professionnelle continue et d'apprentissage au sein des établissements publics d'enseignement et de formation professionnelle agricoles\n\n⏱️ Heures supplémentaires — « heures supplémentaires » : …relatives aux temps de travail et de repos sont les suivantes : a) La durée quotidienne de travail effectif ne peut excéder 10 heures et la durée hebdomadaire, heures supplémentaires comprises, ne peut excéder 48 heures au cours d'une même semaine ni 44 heures en moyenne sur une période quelconque de 12 semaines consécutives ; b) Les agents…\n🕘 Durée du travail — « temps de travail effectif » : …de l' article 9 du décret du 16 avril 1999 susvisé. Conformément aux dispositions de l' article 2 du décret du 25 août 2000 susvisé, les périodes assimilées au temps de travail effectif comprennent : a) Le temps de trajet entre deux postes de travail, notamment entre deux sites de l'établissement ; b) Le temps passé en mission définie à l' art…\n🏖️ Repos et congés — « repos quotidien » : …t excéder 48 heures au cours d'une même semaine ni 44 heures en moyenne sur une période quelconque de 12 semaines consécutives ; b) Les agents bénéficient d'un repos quotidien de 11 heures consécutives minimum, et d'un repos hebdomadaire, comprenant en principe le dimanche, qui ne peut être inférieur à 35 heures ; c) L'amplitude maxi…\n📟 Astreintes — « astreinte » : …gent. Les personnels encadrants peuvent être amenés à effectuer des astreintes de sécurité définies par le cadre local d'emploi de l'établissement. Pendant une astreinte, l'agent, sans être à disposition permanente et immédiate de son employeur, a l'obligation de demeurer à son domicile ou à proximité, afin d'être en mesure d'i…\n\nArticles de code cités dans le texte : L811-8, L822-28, R811-23",
+          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159075",
           "fonds": "JORF",
-          "theme": "Convention de l'appli",
-          "date_texte": "2026-11-24",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 3248 — Métallurgie accord national unique 2023",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Lire l'avenant : grille, primes ou règles de temps de travail changées ?",
-              "raison": "convention IDCC 3248, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouveau-texte-jorf",
-          "gravite": "moyenne",
-          "titre": "Arrêté du 6 novembre 2026 portant extension d'un avenant à la convention collective nationale du personnel des prestataires de services… : concerne une convention de l'appli (IDCC 2098)",
-          "detail": "Paru au JO le 2026-11-24. Ce texte concerne une convention de l'appli (IDCC 2098).\n\nArrêté du 6 novembre 2026 portant extension d'un avenant à la convention collective nationale du personnel des prestataires de services dans le domaine du secteur tertiaire (n° 2098)",
-          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055129936",
-          "fonds": "JORF",
-          "theme": "Convention de l'appli",
-          "date_texte": "2026-11-24",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 2098 — Personnel des prestataires de services du secteu",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Lire l'avenant : grille, primes ou règles de temps de travail changées ?",
-              "raison": "convention IDCC 2098, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouveau-texte-jorf",
-          "gravite": "moyenne",
-          "titre": "Arrêté du 23 novembre 2026 portant extension d'un accord conclu dans le cadre de la convention collective nationale des journalistes (n°… : concerne une convention de l'appli (IDCC 1480)",
-          "detail": "Paru au JO le 2026-11-24. Ce texte concerne une convention de l'appli (IDCC 1480).\n\nArrêté du 23 novembre 2026 portant extension d'un accord conclu dans le cadre de la convention collective nationale des journalistes (n° 1480)",
-          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055129945",
-          "fonds": "JORF",
-          "theme": "Convention de l'appli",
-          "date_texte": "2026-11-24",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1480 — Journalistes",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Lire l'avenant : grille, primes ou règles de temps de travail changées ?",
-              "raison": "convention IDCC 1480, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouveau-texte-jorf",
-          "gravite": "moyenne",
-          "titre": "Arrêté du 23 novembre 2026 portant extension d'un accord conclu dans le cadre de la convention collective nationale de la radiodiffusion… : concerne une convention de l'appli (IDCC 1922)",
-          "detail": "Paru au JO le 2026-11-24. Ce texte concerne une convention de l'appli (IDCC 1922).\n\nArrêté du 23 novembre 2026 portant extension d'un accord conclu dans le cadre de la convention collective nationale de la radiodiffusion (n° 1922)",
-          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055129955",
-          "fonds": "JORF",
-          "theme": "Convention de l'appli",
-          "date_texte": "2026-11-24",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1922 — Radiodiffusion audiovisuel public et privé",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Lire l'avenant : grille, primes ou règles de temps de travail changées ?",
-              "raison": "convention IDCC 1922, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouveau-texte-jorf",
-          "gravite": "haute",
-          "titre": "Arrêté du 23 novembre 2026 portant extension d'un avenant à la convention collective nationale des entreprises du secteur privé du… : concerne une convention de l'appli (IDCC 3090) — Salaires minima",
-          "detail": "Paru au JO le 2026-11-24. Ce texte concerne une convention de l'appli (IDCC 3090) — Salaires minima.\n\nArrêté du 23 novembre 2026 portant extension d'un avenant à la convention collective nationale des entreprises du secteur privé du spectacle vivant (n° 3090)\n\n💶 Salaires minima — « salaires minimaux » : …ntion collective nationale des entreprises du secteur privé du spectacle vivant du 3 février 2012, les stipulations de l'avenant du 23 juillet 2026 relatif aux salaires minimaux applicables au 1 er septembre 2026, à la convention collective susvisée. L'extension des effets et sanctions de l'avenant susvisé prend effet à compter de la d…",
-          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055129965",
-          "fonds": "JORF",
-          "theme": "Salaires minima",
-          "date_texte": "2026-11-24",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 3090 — Entreprises privées du spectacle vivant",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 3090, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "directeur-artistique-spectacle-hs.html",
-                "spectacle-vivant-heures-supplementaires.html"
-              ],
-              "action": "Relire les montants et règles cités pour l'IDCC 3090",
-              "raison": "parlent de l'IDCC 3090",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouveau-texte-jorf",
-          "gravite": "moyenne",
-          "titre": "Arrêté du 23 novembre 2026 portant extension d'accords régionaux (Bretagne) conclus dans le cadre des conventions collectives nationales… : concerne une convention de l'appli (IDCC 2609)",
-          "detail": "Paru au JO le 2026-11-24. Ce texte concerne une convention de l'appli (IDCC 2609).\n\nArrêté du 23 novembre 2026 portant extension d'accords régionaux (Bretagne) conclus dans le cadre des conventions collectives nationales des ouvriers employés par les entreprises du bâtiment visées et non visées par le décret du 1er mars 1962 (entreprises occupant jusqu'à 10 salariés et entreprises occupant plus de 10 salariés) (nos 1596 et 1597) et de la convention collective nationale des…",
-          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055129975",
-          "fonds": "JORF",
-          "theme": "Convention de l'appli",
-          "date_texte": "2026-11-24",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 2609 — Employés, techniciens et agents de maîtrise du b",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Lire l'avenant : grille, primes ou règles de temps de travail changées ?",
-              "raison": "convention IDCC 2609, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouveau-texte-jorf",
-          "gravite": "haute",
-          "titre": "Arrêté du 23 novembre 2026 portant extension d'un avenant à la convention collective nationale de l'esthétique-cosmétique et de… : concerne une convention de l'appli (IDCC 3032) — Salaires minima",
-          "detail": "Paru au JO le 2026-11-24. Ce texte concerne une convention de l'appli (IDCC 3032) — Salaires minima.\n\nArrêté du 23 novembre 2026 portant extension d'un avenant à la convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie (n° 3032)\n\n💶 Salaires minima — « salaires minima » : …nique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011, les stipulations de l'avenant n° 44 du 3 septembre 2026 relatif aux salaires minima, à la convention collective nationale susvisée. L'article 5 est étendu sous réserve du respect des dispositions de l' article L. 2241-10 du code du travail , t…\n\nArticles de code cités dans le texte : L2241-10",
-          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055129987",
-          "fonds": "JORF",
-          "theme": "Salaires minima",
-          "date_texte": "2026-11-24",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 3032 — Esthétique cosmétique parfumerie",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 3032, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "coiffure-esthetique-heures-supplementaires.html",
-                "estheticienne-domicile-heures-supplementaires.html",
-                "manucure-prothesiste-ongulaire-heures-supplementaires.html"
-              ],
-              "action": "Relire les montants et règles cités pour l'IDCC 3032",
-              "raison": "parlent de l'IDCC 3032",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouveau-texte-jorf",
-          "gravite": "haute",
-          "titre": "Arrêté du 23 novembre 2026 portant extension d'avenants à la convention collective nationale des activités du déchet (n° 2149) : concerne une convention de l'appli (IDCC 2149) — Salaires minima",
-          "detail": "Paru au JO le 2026-11-24. Ce texte concerne une convention de l'appli (IDCC 2149) — Salaires minima.\n\nArrêté du 23 novembre 2026 portant extension d'avenants à la convention collective nationale des activités du déchet (n° 2149)\n\n💶 Salaires minima — « salaires minima » : …plication de la convention collective nationale des activités du déchet du 11 mai 2000, les stipulations de : - l'avenant n° 82 du 15 décembre 2025 relatif aux salaires minima conventionnels, à la convention collective nationale susvisée ; - l'avenant n° 85 du 11 juin 2026 relatif aux salaires minima conventionnels, à la convention c…",
-          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055129999",
-          "fonds": "JORF",
-          "theme": "Salaires minima",
-          "date_texte": "2026-11-24",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 2149 — Activités du déchet",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 2149, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "agent-collecte-dechets-heures-supplementaires.html"
-              ],
-              "action": "Relire les montants et règles cités pour l'IDCC 2149",
-              "raison": "parlent de l'IDCC 2149",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouveau-texte-jorf",
-          "gravite": "moyenne",
-          "titre": "Arrêté du 24 novembre 2026 portant approbation du protocole d'accord sur la maîtrise des dépenses sur le champ de la biologie médicale pour… : parle de : Repos et congés",
-          "detail": "Paru au JO le 2026-11-25. Ce texte parle de : Repos et congés.\n\nArrêté du 24 novembre 2026 portant approbation du protocole d'accord sur la maîtrise des dépenses sur le champ de la biologie médicale pour la période 2027-2029\n\n🏖️ Repos et congés — « jours fériés » : …ode 9001 (Supplément pour actes en urgence de nuit) : + 9b Code 9004 (Supplément pour acte en urgence - applicable le samedi après 12 heures le dimanche et les jours fériés) : + 9b Dès lors que les évolutions de nomenclature relatives aux actes relatifs à l'AMP ou réalisés en urgence susmentionnés ont fait l'objet d'un vote favora…\n\nArticles de code cités dans le texte : L160-8, L162-12-18, L162-14, L162-14-1, L162-15",
-          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137452",
-          "fonds": "JORF",
-          "theme": "Repos et congés",
-          "date_texte": "2026-11-25",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "mlt",
-              "cible": "Articles concernés (non cités dans l'écosystème)",
-              "fichiers": [],
-              "action": "Rien à corriger : L160-8, L162-12-18, L162-14, L162-14-1, L162-15 ne sont cités nulle part dans l'appli ni le guide",
-              "raison": "articles",
-              "auto": true,
-              "plus": 0
-            },
-            {
-              "zone": "mlt",
-              "cible": "Fiches articles de MonLegiTexte",
-              "fichiers": [],
-              "action": "Se met à jour seul au prochain passage",
-              "raison": "articles du Code modifiés",
-              "auto": true,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "mlt"
-          ]
-        },
-        {
-          "categorie": "nouveau-texte-jorf",
-          "gravite": "haute",
-          "titre": "Arrêté du 24 novembre 2026 portant extension d'un avenant à la convention collective nationale des activités de production des eaux… : concerne une convention de l'appli (IDCC 1513) — Salaires minima",
-          "detail": "Paru au JO le 2026-11-25. Ce texte concerne une convention de l'appli (IDCC 1513) — Salaires minima.\n\nArrêté du 24 novembre 2026 portant extension d'un avenant à la convention collective nationale des activités de production des eaux embouteillées, des boissons rafraîchissantes sans alcool et de bière (n° 1513)\n\n💶 Salaires minima — « salaires minima » : …eaux embouteillées, des boissons rafraîchissantes sans alcool et de bière du 24 mai 1988, les stipulations de l'avenant n° 47 du 17 septembre 2026 relatif aux salaires minima conventionnels à compter du 1 er septembre 2026, à la convention collective nationale susvisée. L'extension des effets et sanctions de l'avenant susvisé prend…",
-          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055138036",
-          "fonds": "JORF",
-          "theme": "Salaires minima",
-          "date_texte": "2026-11-25",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1513 — Activités de production des eaux embouteillées, ",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 1513, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "alimentation-biere-chocolat-heures-supplementaires.html"
-              ],
-              "action": "Relire les montants et règles cités pour l'IDCC 1513",
-              "raison": "parlent de l'IDCC 1513",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouveau-texte-jorf",
-          "gravite": "moyenne",
-          "titre": "Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance : parle de : Salaires minima",
-          "detail": "Paru au JO le 2026-11-26. Ce texte parle de : Salaires minima.\n\nDécret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance\n\n💶 Salaires minima — « salaire minimum de croissance » : Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance A compter du 1 er décembre 2026, pour les catégories de travailleur…\n\nArticles de code cités dans le texte : L2211-1, L3231-12",
-          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987",
-          "fonds": "JORF",
-          "theme": "Salaires minima",
-          "date_texte": "2026-11-26",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "outils",
-              "cible": "Net · Brut · Coût employeur",
-              "fichiers": [
-                "outils/module-salaire-cout-employeur.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : salaires minima",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Convertisseur Rémunération",
-              "fichiers": [
-                "outils/module-convertisseur.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : salaires minima",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "grilles",
-              "cible": "Grilles de salaires (toutes conventions)",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Vérifier les grilles concernées",
-              "raison": "thème : salaires minima",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "mlt",
-              "cible": "Fiches articles de MonLegiTexte",
-              "fichiers": [],
-              "action": "Se met à jour seul au prochain passage",
-              "raison": "articles du Code modifiés",
-              "auto": true,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "outils",
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "haute",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-25, n° 24-22.213 e.a. : applique des articles que tu cites : L1235-3, L2411-1",
-          "detail": "Décision du 2026-11-25 — Cour de cassation Chambre sociale · solution : Cassation · formation F-B · publiée (fait jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-25, n° 24-22.213 e.a.\n\nElle applique des articles que tu cites : L1235-3, L2411-1.\n\nCe que la Cour a jugé : Aux termes du second des textes susvisés, l'autorisation de licenciement est requise pendant six mois pour le candidat, au premier ou au deuxième tour, aux fonctions de membre élu de la délégation du personnel du comité social et économique, à partir de la publication des candidatures. La durée de six mois court à partir de l'envoi par lettre recommandée de la candidature à l'employeur. Cette autorisation est également requise lorsque la lettre du syndicat notifiant à l'employeur la candidature…",
-          "lien": "https://www.courdecassation.fr/decision/6b06af1e6c2e1778121e53c4",
-          "fonds": "Juris",
-          "theme": "Article cité",
-          "date_texte": "2026-11-25",
-          "etiquettes": [
-            "Publiée au Bulletin"
-          ],
-          "formation": "F-B",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/js/articles-loi.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1235-3",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M6 · Zenji, cadres et forfaits",
-              "fichiers": [
-                "module6/js/features/nullite-checker.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1235-3",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Fichiers communs des outils (articles-loi.js, page loi, catalogue)",
-              "fichiers": [
-                "outils/articles-loi.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L2411-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Conservation Documents RH",
-              "fichiers": [
-                "outils/module-archives.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L2411-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "bareme-macron-indemnites-guide.html",
-                "licenciement-nul-causes-guide.html",
-                "protection-representants-personnel.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1235-3 · cite L2411-1",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "outils",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-18, n° 25-10.465 e.a. : applique des articles que tu cites : L1234-9",
-          "detail": "Décision du 2026-11-18 — Cour de cassation Chambre sociale · solution : Cassation · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-18, n° 25-10.465 e.a.\n\nElle applique des articles que tu cites : L1234-9.\n\nCe que la Cour a jugé : Selon ce texte, le salarié titulaire d'un contrat de travail à durée indéterminée, licencié alors qu'il compte une année d'ancienneté ininterrompue au service du même employeur, a droit, sauf en cas de faute grave, à une indemnité de licenciement. 10. Pour débouter la salariée de sa demande en paiement d'une indemnité de licenciement, l'arrêt, après avoir constaté que la salariée engagée le 11 décembre 2012 avait été licenciée le 11 août 2017 pour faute simple puis le 20 décembre 2017 pour…",
-          "lien": "https://www.courdecassation.fr/decision/6afd701a6c2e177812d4d140",
-          "fonds": "Juris",
-          "theme": "Article cité",
-          "date_texte": "2026-11-18",
-          "formation": "F-D",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/js/articles-loi.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1234-9",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M6 · Zenji, cadres et forfaits",
-              "fichiers": [
-                "module6/js/features/nullite-checker.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1234-9",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Fichiers communs des outils (articles-loi.js, page loi, catalogue)",
-              "fichiers": [
-                "outils/articles-loi.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1234-9",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "CDI / CDD / Intérim",
-              "fichiers": [
-                "outils/module-contrats.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1234-9",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Inaptitude & Reclassement",
-              "fichiers": [
-                "outils/module-inaptitude.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1234-9",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "outils"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "haute",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-25, n° 25-11.038 e.a. : applique des articles que tu cites : L1152-1",
-          "detail": "Décision du 2026-11-25 — Cour de cassation Chambre sociale · solution : Cassation · formation F-B · publiée (fait jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-25, n° 25-11.038 e.a.\n\nElle applique des articles que tu cites : L1152-1.\n\nCe que la Cour a jugé : Aux termes de ce texte, aucun salarié ne doit subir des agissements répétés de harcèlement moral qui ont pour objet ou pour effet une dégradation de ses conditions de travail susceptible de porter atteinte à ses droits et à sa dignité, d'altérer sa santé physique ou mentale ou de compromettre son avenir professionnel. 8. Il en résulte que les méthodes de gestion au sein de l'entreprise qui ont pour effet une dégradation des conditions de travail d'un salarié susceptible d'altérer sa santé…",
-          "lien": "https://www.courdecassation.fr/decision/6b06af296c2e1778121e543b",
-          "fonds": "Juris",
-          "theme": "Article cité",
-          "date_texte": "2026-11-25",
-          "etiquettes": [
-            "Publiée au Bulletin"
-          ],
-          "formation": "F-B",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "M4 · DTE, prédiction santé et repos",
-              "fichiers": [
-                "module4/js/features/dte-scenarios.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1152-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/js/articles-loi.js",
-                "fox/js/combat.js",
-                "fox/js/scenarios-ai.js",
-                "fox/js/vue-pro.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1152-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "harcelement-moral-travail.html",
-                "harcelement-sexuel-travail-guide.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1152-1",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-18, n° 25-11.488 e.a. : applique des articles que tu cites : L3123-6, L3123-9, L3245-1",
-          "detail": "Décision du 2026-11-18 — Cour de cassation Chambre sociale · solution : Cassation · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-18, n° 25-11.488 e.a.\n\nElle applique des articles que tu cites : L3123-6, L3123-9, L3245-1.\n\nCe que la Cour a jugé : Selon ce texte, les heures complémentaires ne peuvent avoir pour effet de porter la durée du travail accomplie par un salarié à temps partiel au niveau de la durée légale du travail ou au niveau de la durée fixée conventionnellement. 13. Pour débouter la salariée de ses demandes en requalification de son contrat de travail à temps partiel en contrat de travail à temps plein et en paiement d'un rappel de salaire sur la base d'un temps plein, l'arrêt retient qu'un avenant n° 4 au contrat de…\n\n🕐 Temps partiel — « heures complémentaires » : …outre congés payés afférents, d'indemnité de licenciement et d'indemnité pour licenciement sans cause réelle et sérieuse, alors « que lorsque le recours à des heures complémentaires a pour effet de porter la durée du travail d'un salarié à temps partiel au niveau de la durée légale ou conventionnelle, le contrat de travail à temps partiel…\n🕘 Durée du travail — « durée du travail » : …enciement et d'indemnité pour licenciement sans cause réelle et sérieuse, alors « que lorsque le recours à des heures complémentaires a pour effet de porter la durée du travail d'un salarié à temps partiel au niveau de la durée légale ou conventionnelle, le contrat de travail à temps partiel doit, à compter de la première irrégularité…\n🏖️ Repos et congés — « congés payés » : …de en requalification de son contrat de travail à temps partiel en contrat à temps complet à compter du 24 janvier 2011 et en paiement de rappels de salaire et congés payés afférents de février 2019 à février 2022 sur la base d'un salaire de référence à temps plein et de limiter la condamnation de l'employeur à titre de dommages e…",
-          "lien": "https://www.courdecassation.fr/decision/6afd702e6c2e177812d4d775",
-          "fonds": "Juris",
-          "theme": "Temps partiel",
-          "date_texte": "2026-11-18",
-          "formation": "F-D",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "Fichiers communs (références de loi, glossaire, scripts)",
-              "fichiers": [
-                "legi-ref.js",
-                "js/bilan-annee.js",
-                "js/nouvel-exercice.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3123-6 · cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M5 · Mizuki, temps partiel",
-              "fichiers": [
-                "module5/js/features/glossaire.js",
-                "module5/js/features/mizuki.js",
-                "module5/js/features/pdf-report.js",
-                "module5/js/app.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3123-6 · cite L3123-9 · cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "Coquille de l'appli (menu, cache hors ligne, manifest)",
-              "fichiers": [
-                "nouveautes.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M4 · DTE, prédiction santé et repos",
-              "fichiers": [
-                "module4/js/features/dte-scenarios.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/index.html",
-                "fox/js/articles-loi.js",
-                "fox/js/vue-pro.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M6 · Zenji, cadres et forfaits",
-              "fichiers": [
-                "module6/js/views/view-forfait-heures.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M2 · Heures mensualisées (paye)",
-              "fichiers": [
-                "paye/index.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "mentions-obligatoires-contrat-travail-guide.html",
-                "action-de-groupe-hs-salaries-guide.html",
-                "convention-forfait-jours-validite-2026.html",
-                "depart-retraite-anticipe-penibilite-guide.html",
-                "heures-non-payees.html",
-                "heures-supplementaires-saint-martin-saint-barthelemy-guide.html",
-                "hs-non-pris-en-compte-entreprise-rachetee.html",
-                "index.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3123-6 · cite L3245-1",
-              "auto": false,
-              "plus": 5
-            }
-          ],
-          "zones": [
-            "app",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-18, n° 25-11.860 e.a. : applique des articles que tu cites : L1121-1, L1221-1, L3245-1",
-          "detail": "Décision du 2026-11-18 — Cour de cassation Chambre sociale · solution : Rejet · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-18, n° 25-11.860 e.a.\n\nElle applique des articles que tu cites : L1121-1, L1221-1, L3245-1.\n\nCe que la Cour a jugé : Il résulte de l'article L. 1121-1 du code du travail qu'une clause selon laquelle il est fait interdiction à un salarié d'entrer en relation, directement ou indirectement, et selon quelque procédé que ce soit, avec la clientèle auprès de laquelle il était intervenu lorsqu'il était au service de son ancien employeur est une clause de non-concurrence. 10. Une clause de non-concurrence n'est licite que si elle est indispensable à la protection des intérêts légitimes de l'entreprise, limitée dans…\n\n🏖️ Repos et congés — « congés payés » : …cé du moyen 5. L'employeur fait grief à l'arrêt de le condamner à payer au salarié des rappels de salaire pour la période de janvier 2020 à janvier 2023, outre congés payés afférents, de requalifier la démission en prise d'acte de la rupture du contrat de travail aux torts de l'employeur et de dire qu'elle produisait les effets d'…",
-          "lien": "https://www.courdecassation.fr/decision/6afd70276c2e177812d4d5ca",
-          "fonds": "Juris",
-          "theme": "Repos et congés",
-          "date_texte": "2026-11-18",
-          "formation": "F-D",
-          "vu_le": "2026-11-30",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/js/articles-loi.js",
-                "fox/index.html",
-                "fox/js/vue-pro.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1121-1 · cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "Coquille de l'appli (menu, cache hors ligne, manifest)",
-              "fichiers": [
-                "nouveautes.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M4 · DTE, prédiction santé et repos",
-              "fichiers": [
-                "module4/js/features/dte-scenarios.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "Fichiers communs (références de loi, glossaire, scripts)",
-              "fichiers": [
-                "js/bilan-annee.js",
-                "js/nouvel-exercice.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M6 · Zenji, cadres et forfaits",
-              "fichiers": [
-                "module6/js/views/view-forfait-heures.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M2 · Heures mensualisées (paye)",
-              "fichiers": [
-                "paye/index.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M5 · Mizuki, temps partiel",
-              "fichiers": [
-                "module5/js/app.js",
-                "module5/js/features/pdf-report.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "clause-non-concurrence-guide.html",
-                "surveillance-vie-privee-travail.html",
-                "interim-vs-cdd-vs-cdi-comparatif.html",
-                "action-de-groupe-hs-salaries-guide.html",
-                "convention-forfait-jours-validite-2026.html",
-                "depart-retraite-anticipe-penibilite-guide.html",
-                "heures-non-payees.html",
-                "heures-supplementaires-saint-martin-saint-barthelemy-guide.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1121-1 · cite L1221-1 · cite L3245-1",
-              "auto": false,
-              "plus": 8
-            }
-          ],
-          "zones": [
-            "app",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-18, n° 25-15.780 e.a. : applique des articles que tu cites : L1221-1",
-          "detail": "Décision du 2026-11-18 — Cour de cassation Chambre sociale · solution : Cassation · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-18, n° 25-15.780 e.a.\n\nElle applique des articles que tu cites : L1221-1.\n\nCe que la Cour a jugé : Aux termes de ce texte, celui qui réclame l'exécution d'une obligation doit la prouver. Réciproquement, celui qui se prétend libéré doit justifier le paiement ou le fait qui a produit l'extinction de son obligation. 14. Il en résulte que lorsque le calcul de la rémunération dépend d'éléments détenus par l'employeur, celui-ci est tenu de les produire en vue d'une discussion contradictoire. 15. Pour débouter le salarié de sa demande en paiement d'un rappel de rémunération variable pour l'année…\n\n⏱️ Heures supplémentaires — « majoration de salaire » : …s, la prime d'ancienneté, majoré de 30 %\" ; qu'en cas de privation d'effet de la convention de forfait, l'employeur est en droit d'obtenir la restitution de la majoration de salaire qui en représentait la contrepartie conventionnelle ; que pour décider le contraire, la cour d'appel a énoncé : \"Il ressort de la lecture de cet article que le…\n📆 Forfait jours — « forfait annuel en jours » : …récision que, conformément à l'article 14 de l'accord national de la métallurgie du 28 juillet 1998 modifié [...] son travail s'organiserait dans le cadre d'un forfait annuel en jours de 224 jours par année civile [...]. Ainsi, il ne ressort aucunement des mentions portées sur le contrat de travail de M. [L] que les parties auraient souhaité…\n🕘 Durée du travail — « durée légale » : …fiées au salarié dans le cadre de sa fonction. Elle ne peut être inférieure au salaire minimum conventionnel correspondant au classement de l'intéressé pour la durée légale du travail, y compris, le cas échéant pour les salariés non cadres, la prime d'ancienneté, majoré de 30 %\" ; qu'en cas de privation d'effet de la convention de…\n💶 Salaires minima — « salaire minimum conventionnel » : …res de la métallurgie, \"La rémunération doit tenir compte des responsabilités confiées au salarié dans le cadre de sa fonction. Elle ne peut être inférieure au salaire minimum conventionnel correspondant au classement de l'intéressé pour la durée légale du travail, y compris, le cas échéant pour les salariés non cadres, la prime d'ancienneté, majo…",
-          "lien": "https://www.courdecassation.fr/decision/6afd70206c2e177812d4d375",
-          "fonds": "Juris",
           "theme": "Heures supplémentaires",
-          "date_texte": "2026-11-18",
-          "formation": "F-D",
-          "vu_le": "2026-11-30",
+          "date_texte": "2026-11-28",
+          "vu_le": "2026-12-03",
           "nouveau": true,
           "cibles": [
             {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/js/articles-loi.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1221-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "interim-vs-cdd-vs-cdi-comparatif.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1221-1",
+              "zone": "veille",
+              "cible": "À trier",
+              "fichiers": [],
+              "action": "Aucune destination reconnue : lire et décider",
+              "raison": "non routé",
               "auto": false,
               "plus": 0
             }
           ],
           "zones": [
-            "app",
-            "guide"
+            "veille"
           ]
         },
         {
-          "categorie": "nouvelle-jurisprudence",
+          "categorie": "nouveau-texte-jorf",
           "gravite": "haute",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-25, n° 25-16.124 e.a. : applique des articles que tu cites : L1471-1, L3245-1",
-          "detail": "Décision du 2026-11-25 — Cour de cassation Chambre sociale · solution : Cassation · formation F-B · publiée (fait jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-25, n° 25-16.124 e.a.\n\nElle applique des articles que tu cites : L1471-1, L3245-1.\n\nCe que la Cour a jugé : En application de ces textes, le salarié protégé, dont l'annulation de l'autorisation de licenciement est devenue définitive, a droit, s'il ne demande pas sa réintégration, à une indemnité correspondant au préjudice subi au cours de la période écoulée entre son licenciement et l'expiration du délai de deux mois à compter de la notification de la décision qui emporte droit à réintégration. 24. Pour fixer le montant de l'indemnité due à la salariée en application de l'article L. 2422-4 du code du…\n\n🏖️ Repos et congés — « congés payés » : …la salariée et de condamner l'employeur à lui payer certaines sommes à titre d'indemnité de rupture pour la période du 23 octobre 2015 au 16 septembre 2018, de congés payés afférents et de dommages et intérêts pour licenciement sans cause réelle et sérieuse, alors : « 1°/ que le délai de deux ans dont dispose le salarié protégé po…",
-          "lien": "https://www.courdecassation.fr/decision/6b06af216c2e1778121e53f9",
-          "fonds": "Juris",
-          "theme": "Repos et congés",
-          "date_texte": "2026-11-25",
-          "etiquettes": [
-            "Publiée au Bulletin"
-          ],
-          "formation": "F-B",
-          "vu_le": "2026-11-30",
+          "titre": "Arrêté du 27 novembre 2026 portant extension d'accords régionaux (Ile-de-France, Hauts-de-France, Normandie, Nouvelle-Aquitaine, Grand Est)… : concerne une convention de l'appli (IDCC 3249) — Salaires minima",
+          "detail": "Paru au JO le 2026-11-28. Ce texte concerne une convention de l'appli (IDCC 3249) — Salaires minima.\n\nArrêté du 27 novembre 2026 portant extension d'accords régionaux (Ile-de-France, Hauts-de-France, Normandie, Nouvelle-Aquitaine, Grand Est) conclus dans le cadre de la convention collective nationale des industries de carrières et matériaux de construction applicable aux ouvriers, employés, techniciens, agents de maîtrise et aux cadres (n° 3249)\n\n💶 Salaires minima — « salaires minimaux » : …la construction, et dans leur propre champ d'application territorial, les stipulations de : - l'accord régional (Ile-de-France) du 3 septembre 2026 relatif aux salaires minimaux garantis des ouvriers et des ETAM, conclu dans le cadre de la convention collective nationale susvisée ; - l'accord régional (Hauts-de-France) du 9 septembre 2…",
+          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159579",
+          "fonds": "JORF",
+          "theme": "Salaires minima",
+          "date_texte": "2026-11-28",
+          "vu_le": "2026-12-03",
           "nouveau": true,
           "cibles": [
             {
-              "zone": "app",
-              "cible": "Coquille de l'appli (menu, cache hors ligne, manifest)",
+              "zone": "grilles",
+              "cible": "IDCC 3249 — Industries de carrières et matériaux de construc",
               "fichiers": [
-                "nouveautes.html"
+                "GrillePaye/ccn-data.json"
               ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M4 · DTE, prédiction santé et repos",
-              "fichiers": [
-                "module4/js/features/dte-scenarios.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/index.html",
-                "fox/js/articles-loi.js",
-                "fox/js/vue-pro.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "Fichiers communs (références de loi, glossaire, scripts)",
-              "fichiers": [
-                "js/bilan-annee.js",
-                "js/nouvel-exercice.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M6 · Zenji, cadres et forfaits",
-              "fichiers": [
-                "module6/js/views/view-forfait-heures.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M2 · Heures mensualisées (paye)",
-              "fichiers": [
-                "paye/index.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M5 · Mizuki, temps partiel",
-              "fichiers": [
-                "module5/js/app.js",
-                "module5/js/features/pdf-report.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Fichiers communs des outils (articles-loi.js, page loi, catalogue)",
-              "fichiers": [
-                "outils/articles-loi.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1471-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Conservation Documents RH",
-              "fichiers": [
-                "outils/module-archives.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1471-1",
+              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
+              "raison": "convention IDCC 3249, grille « real » dans l'appli",
               "auto": false,
               "plus": 0
             },
@@ -5309,191 +4164,40 @@
               "zone": "guide",
               "cible": "Pages du guide",
               "fichiers": [
-                "licenciement-nul-causes-guide.html",
-                "prud-hommes-procedure-guide.html",
-                "action-de-groupe-hs-salaries-guide.html",
-                "convention-forfait-jours-validite-2026.html",
-                "depart-retraite-anticipe-penibilite-guide.html",
-                "heures-non-payees.html",
-                "heures-supplementaires-saint-martin-saint-barthelemy-guide.html",
-                "hs-non-pris-en-compte-entreprise-rachetee.html"
+                "ardoises-marbre-materiaux-heures-supplementaires.html",
+                "minerais-carrieres-heures-supplementaires.html"
               ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1471-1 · cite L3245-1",
+              "action": "Relire les montants et règles cités pour l'IDCC 3249",
+              "raison": "parlent de l'IDCC 3249",
               "auto": false,
-              "plus": 6
+              "plus": 0
             }
           ],
           "zones": [
-            "app",
-            "outils",
+            "grilles",
             "guide"
           ]
         },
         {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-18, n° 25-19.334 e.a. : applique des articles que tu cites : L1226-9, L1232-1, L1234-1, L3121-18, L4121-1, L4121-2, R4624-31",
-          "detail": "Décision du 2026-11-18 — Cour de cassation Chambre sociale · solution : Rejet · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-18, n° 25-19.334 e.a.\n\nElle applique des articles que tu cites : L1226-9, L1232-1, L1234-1, L3121-18, L4121-1, L4121-2, R4624-31.\n\nCe que la Cour a jugé : La cour d'appel n'ayant pas statué au dispositif de sa décision sur les chefs de demandes qu'elle a examinés dans les motifs, les moyens dénoncent en réalité des omissions de statuer qui, pouvant être réparées par la procédure prévue à l'article 463 du code de procédure civile, ne donnent pas lieu ouverture à cassation. 6. Les moyens sont donc irrecevables. PAR CES MOTIFS, la Cour – REJETTE le pourvoi ; Condamne M. [Q] aux dépens ; En application de l'article 700 du code de procédure civile,…\n\n⏱️ Heures supplémentaires — « heures supplémentaires » : …sécurité aux motifs que \"s'agissant du grief relatif aux horaires excessifs, ce chef de demande repose sur le même fondement que celui relatif au paiement des heures supplémentaires et des repos compensateurs\" quand le salarié fondait la violation de l'obligation de sécurité sur la méconnaissance des dispositions relatives aux durées maxim…\n🕘 Durée du travail — « durées maximales de travail » : …plémentaires et des repos compensateurs\" quand le salarié fondait la violation de l'obligation de sécurité sur la méconnaissance des dispositions relatives aux durées maximales de travail hebdomadaires et aux temps de repos quotidien obligatoire, dont le fondement était différent de ses demandes afférentes aux heures supplémentaires et au dépass…\n🏖️ Repos et congés — « repos quotidien » : …fondait la violation de l'obligation de sécurité sur la méconnaissance des dispositions relatives aux durées maximales de travail hebdomadaires et aux temps de repos quotidien obligatoire, dont le fondement était différent de ses demandes afférentes aux heures supplémentaires et au dépassement du contingent annuel d'heures supplément…",
-          "lien": "https://www.courdecassation.fr/decision/6afd70426c2e177812d4dadd",
-          "fonds": "Juris",
-          "theme": "Heures supplémentaires",
-          "date_texte": "2026-11-18",
-          "formation": "F-D",
-          "vu_le": "2026-11-30",
+          "categorie": "nouveau-texte-jorf",
+          "gravite": "haute",
+          "titre": "Arrêté du 27 novembre 2026 portant extension d'un avenant à la convention collective nationale des exploitations frigorifiques (n° 200) : concerne une convention de l'appli (IDCC 200) — Salaires minima",
+          "detail": "Paru au JO le 2026-11-28. Ce texte concerne une convention de l'appli (IDCC 200) — Salaires minima.\n\nArrêté du 27 novembre 2026 portant extension d'un avenant à la convention collective nationale des exploitations frigorifiques (n° 200)\n\n💶 Salaires minima — « salaires minima » : …de la convention collective nationale des exploitations frigorifiques du 10 juillet 1956, les stipulations de l'avenant n° 104 du 17 septembre 2026 relatif aux salaires minima garantis, à la convention collective nationale susvisée. L'extension des effets et sanctions de l'avenant susvisé prend effet à compter de la date de publicati…",
+          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159590",
+          "fonds": "JORF",
+          "theme": "Salaires minima",
+          "date_texte": "2026-11-28",
+          "vu_le": "2026-12-03",
           "nouveau": true,
           "cibles": [
             {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
+              "zone": "grilles",
+              "cible": "IDCC 200 — Exploitations frigorifiques",
               "fichiers": [
-                "fox/js/articles-loi.js",
-                "fox/js/vue-pro.js",
-                "fox/index.html",
-                "fox/js/ai-integration.js",
-                "fox/js/combat.js",
-                "fox/js/legal-engine.js",
-                "fox/js/scenarios-ai.js"
+                "GrillePaye/ccn-data.json"
               ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1226-9 · cite L1232-1 · cite L3121-18 · cite L4121-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "Fichiers communs (références de loi, glossaire, scripts)",
-              "fichiers": [
-                "legi-ref.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3121-18",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "Coquille de l'appli (menu, cache hors ligne, manifest)",
-              "fichiers": [
-                "nouveautes.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3121-18",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "Taiko, plannings",
-              "fichiers": [
-                "taiko.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3121-18",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M4 · DTE, prédiction santé et repos",
-              "fichiers": [
-                "module4/app.js",
-                "module4/js/app.js",
-                "module4/js/features/dte-glossary.js",
-                "module4/js/features/schedule.js",
-                "module4/js/core/dte-engine.js",
-                "module4/js/core/dte-risks.js",
-                "module4/js/features/dte-scenarios.js",
-                "module4/js/features/lifestyle.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3121-18 · cite L4121-1",
-              "auto": false,
-              "plus": 1
-            },
-            {
-              "zone": "app",
-              "cible": "M5 · Mizuki, temps partiel",
-              "fichiers": [
-                "module5/js/app.js",
-                "module5/js/features/mizuki.js",
-                "module5/js/core/contrats.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3121-18",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M6 · Zenji, cadres et forfaits",
-              "fichiers": [
-                "module6/js/app.js",
-                "module6/js/views/view-cadre-dirigeant.js",
-                "module6/js/views/view-forfait-jours.js",
-                "module6/js/data/glossaire-cadres.js",
-                "module6/js/features/coach.js",
-                "module6/js/features/nullite-checker.js",
-                "module6/js/features/rupture-calculateur.js",
-                "module6/js/features/simulateur-nullite.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L4121-1",
-              "auto": false,
-              "plus": 5
-            },
-            {
-              "zone": "outils",
-              "cible": "Fichiers communs des outils (articles-loi.js, page loi, catalogue)",
-              "fichiers": [
-                "outils/articles-loi.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1234-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Comparatif Ruptures",
-              "fichiers": [
-                "outils/module-preavis-comp.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1234-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Préavis",
-              "fichiers": [
-                "outils/module-preavis.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1234-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Temps & Repos",
-              "fichiers": [
-                "outils/module-temps.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3121-18",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Inaptitude & Reclassement",
-              "fichiers": [
-                "outils/module-inaptitude.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite R4624-31",
+              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
+              "raison": "convention IDCC 200, grille « real » dans l'appli",
               "auto": false,
               "plus": 0
             },
@@ -5501,67 +4205,44 @@
               "zone": "guide",
               "cible": "Pages du guide",
               "fichiers": [
-                "licenciement-nul-causes-guide.html",
-                "preavis-dispense-indemnite.html",
-                "preavis-licenciement.html",
-                "durees-maximales-travail-guide.html",
-                "obligation-securite-employeur-guide.html",
-                "prevention-addictions-travail-guide.html",
-                "risque-routier-professionnel-guide.html",
-                "risques-psychosociaux-prevention-guide.html"
+                "cariste-frigorifique-heures-supplementaires.html",
+                "industrie-ceramique-verre-heures-supplementaires.html"
               ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1226-9 · cite L1234-1 · cite L3121-18 · cite L4121-1 · cite L4121-2",
+              "action": "Relire les montants et règles cités pour l'IDCC 200",
+              "raison": "parlent de l'IDCC 200",
               "auto": false,
-              "plus": 1
+              "plus": 0
             }
           ],
           "zones": [
-            "app",
-            "outils",
+            "grilles",
             "guide"
           ]
         },
         {
-          "categorie": "nouvelle-jurisprudence",
+          "categorie": "nouveau-texte-jorf",
           "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-18, n° 25-20.096 e.a. : applique des articles que tu cites : L1121-1",
-          "detail": "Décision du 2026-11-18 — Cour de cassation Chambre sociale · solution : Rejet · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-18, n° 25-20.096 e.a.\n\nElle applique des articles que tu cites : L1121-1.\n\nCe que la Cour a jugé : La cour d'appel qui a estimé que les circonstances de la rupture étaient vexatoires a caractérisé un comportement fautif et un préjudice distinct de celui résultant de la perte d'emploi et a ainsi légalement justifié sa décision. PAR CES MOTIFS, la Cour – REJETTE le pourvoi ; Condamne la société WKT conseil aux dépens ; En application de l'article 700 du code de procédure civile, rejette la demande formée par la société WKT conseil ; Ainsi fait et jugé par la Cour de cassation, chambre sociale,…",
-          "lien": "https://www.courdecassation.fr/decision/6afd701d6c2e177812d4d1d8",
-          "fonds": "Juris",
-          "theme": "Article cité",
-          "date_texte": "2026-11-18",
-          "formation": "F-D",
-          "vu_le": "2026-11-30",
+          "titre": "Arrêté du 25 novembre 2026 portant extension d'avenants salariaux à des conventions collectives de travail étendues relatives aux… : parle de : Salaires minima",
+          "detail": "Paru au JO le 2026-11-28. Ce texte parle de : Salaires minima.\n\nArrêté du 25 novembre 2026 portant extension d'avenants salariaux à des conventions collectives de travail étendues relatives aux professions agricoles\n\n💶 Salaires minima — « salaires minimaux » : …re concerné par l'extension N° du BOCC où l'avenant est publié Date de publication de l'avis au JORF Accord du 15 septembre 2020 sur les classifications et les salaires minimaux du personnel ouvrier/ACT/AM/Cadres dans les scieries agricoles et les exploitations forestières Avenant n° 10 du 22 septembre 2026 2026/46 5 novembre 2026 7026…",
+          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159611",
+          "fonds": "JORF",
+          "theme": "Salaires minima",
+          "date_texte": "2026-11-28",
+          "vu_le": "2026-12-03",
           "nouveau": true,
           "cibles": [
             {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/js/articles-loi.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1121-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "clause-non-concurrence-guide.html",
-                "surveillance-vie-privee-travail.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1121-1",
+              "zone": "veille",
+              "cible": "À trier",
+              "fichiers": [],
+              "action": "Aucune destination reconnue : lire et décider",
+              "raison": "non routé",
               "auto": false,
               "plus": 0
             }
           ],
           "zones": [
-            "app",
-            "guide"
+            "veille"
           ]
         },
         {
@@ -5723,6 +4404,60 @@
           ]
         },
         {
+          "categorie": "nouveau-texte-jorf",
+          "gravite": "haute",
+          "titre": "Arrêté du 19 octobre 2026 portant extension d'un avenant à la convention collective nationale des distributeurs conseils hors domicile (n°… : concerne une convention de l'appli (IDCC 1536) — Salaires minima",
+          "detail": "Paru au JO le 2026-10-22. Ce texte concerne une convention de l'appli (IDCC 1536) — Salaires minima.\n\nArrêté du 19 octobre 2026 portant extension d'un avenant à la convention collective nationale des distributeurs conseils hors domicile (n° 1536)\n\n💶 Salaires minima — « salaires minima » : …e la convention collective nationale des distributeurs conseils hors domicile du 15 décembre 1971, les stipulations de l'avenant 2026/3 du 29 juin 2026 sur les salaires minima conventionnels au 1 er juin 2026 portant révision de la grille des salaires minima visée par l'annexe 1 de la convention collective issue de l'accord 2021/2 du…",
+          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055006651",
+          "fonds": "JORF",
+          "theme": "Salaires minima",
+          "date_texte": "2026-10-22",
+          "vu_le": "2026-10-26",
+          "nouveau": true,
+          "cibles": [
+            {
+              "zone": "grilles",
+              "cible": "IDCC 1536 — Distributeurs conseils hors domicile (CHD)",
+              "fichiers": [
+                "GrillePaye/ccn-data.json"
+              ],
+              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
+              "raison": "convention IDCC 1536, grille « real » dans l'appli",
+              "auto": false,
+              "plus": 0
+            }
+          ],
+          "zones": [
+            "grilles"
+          ]
+        },
+        {
+          "categorie": "nouveau-texte-jorf",
+          "gravite": "moyenne",
+          "titre": "Arrêté du 22 octobre 2026 portant extension d'avenants salariaux à des conventions collectives de travail étendues relatives aux… : parle de : Salaires minima",
+          "detail": "Paru au JO le 2026-10-24. Ce texte parle de : Salaires minima.\n\nArrêté du 22 octobre 2026 portant extension d'avenants salariaux à des conventions collectives de travail étendues relatives aux professions agricoles\n\n💶 Salaires minima — « salaire minimum de croissance » : …ion professionnel et territorial dont ils relèvent, sous réserve, le cas échéant, de l'application des dispositions législatives et réglementaires relatives au salaire minimum de croissance. L'extension des effets et sanctions des avenants visés à l'article 1 er est applicable à compter de la date de publication du présent arrêté pour la durée res…",
+          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055012558",
+          "fonds": "JORF",
+          "theme": "Salaires minima",
+          "date_texte": "2026-10-24",
+          "vu_le": "2026-10-26",
+          "nouveau": true,
+          "cibles": [
+            {
+              "zone": "veille",
+              "cible": "À trier",
+              "fichiers": [],
+              "action": "Aucune destination reconnue : lire et décider",
+              "raison": "non routé",
+              "auto": false,
+              "plus": 0
+            }
+          ],
+          "zones": [
+            "veille"
+          ]
+        },
+        {
           "categorie": "nouvelle-jurisprudence",
           "gravite": "basse",
           "titre": "Cour de cassation Chambre sociale, 2026-10-07, n° 25-10.840 e.a. : parle de : Heures supplémentaires",
@@ -5821,91 +4556,171 @@
       "id": "sources",
       "titre": "🏛️ BOSS, Parlement, liste DARES",
       "module": "veille-sources-officielles",
+      "alertes": []
+    },
+    {
+      "id": "changements",
+      "titre": "Fichiers modifiés (app, guide, MonLegiTexte)",
+      "module": "changements-fichiers",
       "alertes": [
         {
-          "categorie": "parametre-social-modifie",
-          "gravite": "haute",
-          "titre": "Barème modifié — SMIC et minimum garanti (2 paramètre(s))",
-          "detail": "OpenFisca-France 177.1.4 → 177.1.6 : des paramètres officiels de « SMIC et minimum garanti » ont changé (nouvelle valeur avec une date d'effet).\n\n• smic/smic_b_horaire\n＋ à partir du 2026-12-01 : 12.51\n• smic/smic_b_mensuel\n＋ à partir du 2026-12-01 : 1897.35\n\nOutils de l'appli à revoir : alternance, bulletin, salaire-cout-employeur\n\nOpenFisca reprend les textes officiels (décrets, circulaires, délibérations) : vérifie la valeur à la source avant de modifier l'outil.",
-          "lien": "https://github.com/openfisca/openfisca-france/tree/master/openfisca_france/parameters/marche_travail/salaire_minimum/",
-          "date_texte": "2026-11-30",
-          "vu_le": "2026-11-30",
+          "categorie": "fichier-modifie",
+          "gravite": "basse",
+          "titre": "53 fichiers modifiés (2026-12-03) : app, guide, MonLegiTexte",
+          "detail": "Simple constat : ces fichiers ont changé depuis le passage précédent. Si c'est toi qui as travaillé dessus, rien à faire.\n\nAPP (14) : menu.html, nouveautes.html, sw.js, module:module5, grillepaye:index.html, grillepaye:ccn-data.json, outil:module-activite-partielle.html, outil:module-alternance.html, outil:module-archives.html, outil:module-arret.html, outil:module-avantages-nature.html, outil:module-convertisseur.html, outil:module-cumul-retraite.html, outil:module-rupture.html\n\nGUIDE (39) : apercu.html, assurance-heures-supplementaires.html, auxiliaire-vie-sociale-heures-supplementaires.html, banque-heures-supplementaires.html, btp-heures-supplementaires.html, bulletin-paie-comprendre.html, chiffres-cles-heures-supplementaires-france.html, contrat-apprentissage-guide.html, grande-distribution-heures-supplementaires.html, grille-salaire-convention.html, harcelement-moral-travail.html, heures-supplementaires-dom-guide.html, heures-supplementaires-guadeloupe-guide.html, heures-supplementaires-guide.html, heures-supplementaires-guyane-guide.html, heures-supplementaires-martinique-guide.html, heures-supplementaires-mayotte-guide.html, heures-supplementaires-reunion-guide.html, heures-supplementaires-saint-martin-saint-barthelemy-guide.html, heures-supplementaires-saint-pierre-miquelon-guide.html, hs-salaires-nets-bruts-guide.html, index.html, job-etudiant-cdd-etudiant-guide.html, lexique-sigles-rh-guide.html, loi-hs-2025-nouveautes-guide.html, metallurgie-heures-supplementaires.html, prime-anciennete-calcul-guide.html, questions-frequentes-hs-guide.html, reference-chiffres-cles-2026-guide.html, restauration-hcr.html, salaire-minimum-garanti-guide.html, salarie-detache-en-france-employeur-etranger-guide.html, salarie-saisonnier-double-activite-hs.html, service-civique-statut-guide.html, smic-outre-mer-particularites-guide.html, taux-cotisations-2026-guide.html, temps-partiel-heures-complementaires.html, transport-voyageurs-heures-supplementaires.html, travailleur-esat-statut-guide.html",
           "nouveau": true,
           "cibles": [
+            {
+              "zone": "app",
+              "cible": "Coquille de l'appli (menu, cache hors ligne, manifest)",
+              "fichiers": [
+                "menu.html",
+                "nouveautes.html",
+                "sw.js"
+              ],
+              "action": "Simple constat — rien à faire si c'est ton travail",
+              "raison": "",
+              "auto": true,
+              "plus": 0
+            },
+            {
+              "zone": "app",
+              "cible": "M5 · Mizuki, temps partiel",
+              "fichiers": [
+                "module5/index.html"
+              ],
+              "action": "Simple constat — rien à faire si c'est ton travail",
+              "raison": "",
+              "auto": true,
+              "plus": 0
+            },
+            {
+              "zone": "outils",
+              "cible": "Activité Partielle",
+              "fichiers": [
+                "outils/module-activite-partielle.html"
+              ],
+              "action": "Simple constat — rien à faire si c'est ton travail",
+              "raison": "",
+              "auto": true,
+              "plus": 0
+            },
             {
               "zone": "outils",
               "cible": "Alternance",
               "fichiers": [
                 "outils/module-alternance.html"
               ],
-              "action": "Mettre à jour la valeur ou la règle",
-              "raison": "désigné par la source",
-              "auto": false,
+              "action": "Simple constat — rien à faire si c'est ton travail",
+              "raison": "",
+              "auto": true,
               "plus": 0
             },
             {
               "zone": "outils",
-              "cible": "Bulletin de Paie Décrypté",
+              "cible": "Conservation Documents RH",
               "fichiers": [
-                "outils/module-bulletin.html"
+                "outils/module-archives.html"
               ],
-              "action": "Mettre à jour la valeur ou la règle",
-              "raison": "désigné par la source",
-              "auto": false,
+              "action": "Simple constat — rien à faire si c'est ton travail",
+              "raison": "",
+              "auto": true,
               "plus": 0
             },
             {
               "zone": "outils",
-              "cible": "Net · Brut · Coût employeur",
+              "cible": "Arrêt Maladie",
               "fichiers": [
-                "outils/module-salaire-cout-employeur.html"
+                "outils/module-arret.html"
               ],
-              "action": "Mettre à jour la valeur ou la règle",
-              "raison": "désigné par la source",
-              "auto": false,
+              "action": "Simple constat — rien à faire si c'est ton travail",
+              "raison": "",
+              "auto": true,
+              "plus": 0
+            },
+            {
+              "zone": "outils",
+              "cible": "Avantages en nature",
+              "fichiers": [
+                "outils/module-avantages-nature.html"
+              ],
+              "action": "Simple constat — rien à faire si c'est ton travail",
+              "raison": "",
+              "auto": true,
+              "plus": 0
+            },
+            {
+              "zone": "outils",
+              "cible": "Convertisseur Rémunération",
+              "fichiers": [
+                "outils/module-convertisseur.html"
+              ],
+              "action": "Simple constat — rien à faire si c'est ton travail",
+              "raison": "",
+              "auto": true,
+              "plus": 0
+            },
+            {
+              "zone": "outils",
+              "cible": "Cumul Emploi-Retraite",
+              "fichiers": [
+                "outils/module-cumul-retraite.html"
+              ],
+              "action": "Simple constat — rien à faire si c'est ton travail",
+              "raison": "",
+              "auto": true,
+              "plus": 0
+            },
+            {
+              "zone": "outils",
+              "cible": "Rupture Conventionnelle",
+              "fichiers": [
+                "outils/module-rupture.html"
+              ],
+              "action": "Simple constat — rien à faire si c'est ton travail",
+              "raison": "",
+              "auto": true,
               "plus": 0
             },
             {
               "zone": "grilles",
-              "cible": "Grilles de salaires (toutes conventions)",
+              "cible": "GrillePaye (données et page)",
               "fichiers": [
+                "GrillePaye/index.html",
                 "GrillePaye/ccn-data.json"
               ],
-              "action": "Vérifier les grilles concernées",
-              "raison": "thème : salaires minima",
-              "auto": false,
+              "action": "Simple constat — rien à faire si c'est ton travail",
+              "raison": "",
+              "auto": true,
               "plus": 0
             },
             {
               "zone": "guide",
               "cible": "Pages du guide",
               "fichiers": [
-                "grille-salaire-convention.html",
-                "smic-outre-mer-particularites-guide.html",
-                "formation-cpf.html",
-                "apprenti-alternant-hs-guide.html",
-                "contrat-apprentissage-guide.html",
-                "contrat-professionnalisation-guide.html"
+                "apercu.html",
+                "assurance-heures-supplementaires.html",
+                "auxiliaire-vie-sociale-heures-supplementaires.html",
+                "banque-heures-supplementaires.html",
+                "btp-heures-supplementaires.html",
+                "bulletin-paie-comprendre.html",
+                "chiffres-cles-heures-supplementaires-france.html",
+                "contrat-apprentissage-guide.html"
               ],
-              "action": "Relire les pages de fond sur ce thème",
-              "raison": "thème : salaires minima · thème : formation, alternance",
-              "auto": false,
-              "plus": 0
+              "action": "Simple constat — rien à faire si c'est ton travail",
+              "raison": "",
+              "auto": true,
+              "plus": 31
             }
           ],
           "zones": [
+            "app",
             "outils",
             "grilles",
             "guide"
           ]
         }
       ]
-    },
-    {
-      "id": "changements",
-      "titre": "Fichiers modifiés (app, guide, MonLegiTexte)",
-      "module": "changements-fichiers",
-      "alertes": []
     },
     {
       "id": "age",

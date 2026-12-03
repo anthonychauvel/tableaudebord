@@ -2299,5 +2299,49 @@
     "cle": "Cour de cassation Chambre sociale, 2026-11-18, n° 25-20.096",
     "date": "2026-12-01",
     "note": "Clause de non-concurrence (contrepartie dérisoire) et préjudice vexatoire : jurisprudence constante, rien à changer."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 27 novembre 2026 portant extension d'accords régionaux (Ile-de-France, Hauts-de-France, Normandie, Nouvelle-Aquitaine, Grand Est)",
+    "date": "2026-12-03",
+    "note": "IDCC 3249 : grilles régionales ouvriers/ETAM ajoutées le 03/12/2026 (12 onglets « Carrières — région », v10.31). Nouvelle-Aquitaine (accord du 15/09/2026) : montants pas encore publiés, onglet sur l'accord du 12/03/2026 en attendant. Guide : aucune page ne cite ces montants."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 27 novembre 2026 portant extension d'un avenant à la convention collective nationale des exploitations frigorifiques (n° 200)",
+    "date": "2026-12-03",
+    "note": "IDCC 200 : avenant n° 104 (effet 01/09/2026) noté dans la grille le 03/12/2026 ; montants pas encore au fonds Légifrance, à reporter. Guide : cariste-frigorifique ne cite pas de minimum conventionnel.",
+    "mode": "jusqu_au",
+    "expire": "2027-01-15"
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 19 octobre 2026 portant extension d'un avenant à la convention collective nationale des distributeurs conseils hors domicile",
+    "date": "2026-12-03",
+    "note": "IDCC 1536 : avenant 2026/3 (au 01/06/2026) noté dans la grille le 03/12/2026 ; montants pas encore au fonds Légifrance, à reporter. Les échelons sous le SMIC s'affichent au SMIC.",
+    "mode": "jusqu_au",
+    "expire": "2027-01-15"
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 24 novembre 2026 relatif aux cycles de travail et obligations de service des agents contractuels",
+    "date": "2026-12-03",
+    "note": "Agents contractuels publics des CFA/CFPPA agricoles (forfait 208 jours) : hors champ SimulHeures (salariés de droit privé)."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 25 novembre 2026 portant extension d'avenants salariaux à des conventions collectives de travail étendues relatives aux",
+    "date": "2026-12-03",
+    "note": "Professions agricoles : scieries agricoles (accord sans IDCC, hors appli) et IDCC 7026 avenant n° 13 noté dans la grille le 03/12/2026 (montants à reporter).",
+    "mode": "jusqu_au",
+    "expire": "2027-01-15"
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 22 octobre 2026 portant extension d'avenants salariaux à des conventions collectives de travail étendues relatives aux",
+    "date": "2026-12-03",
+    "note": "IDCC 7005 : avenant n° 101 reporté le 03/12/2026 (grille au 01/06/2026). IDCC 7028 avenants 6 et 7 notés (montants à reporter). 8212 (scieries Champagne-Ardenne) : pas de grille dans l'appli.",
+    "mode": "jusqu_au",
+    "expire": "2027-01-15"
   }
 ]

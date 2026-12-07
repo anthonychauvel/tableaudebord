@@ -15,7 +15,7 @@
      "Mesures exceptionnelles et dispositifs temporaires",
      "Recueil des rescrits sociaux de portée générale"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/rescrits.html": {
@@ -33,7 +33,7 @@
      "Un nouvel environnement dédié aux Rescrits sociaux de portée générale est intégré au Bulletin officiel de la Sécurité sociale",
      "Des rescrits opposables seront progressivement ajoutés dans le but de renforcer l’accessibilité au droit en matière de cotisations et de contributions sociales."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration.html": {
@@ -42,15 +42,24 @@
     "paragraphes": [
      "Autres éléments de rémunération"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/actualites.html": {
     "titre": "Toutes les actualités du Boss",
-    "empreinte": "1a1b697bfb9288a1",
+    "empreinte": "4d9b5ca30f7d465b",
     "paragraphes": [
      "Toutes les actualités du Boss",
      "Filtrer l’actualité du Boss",
+     "Revalorisation du SMIC à compter du 1er décembre 2026",
+     "Le SMIC a été revalorisé de manière anticipée à hauteur de 1,6 % à compter du 1er décembre 2026, ce qui porte son montant horaire brut à 12,51 euros, et mensuel brut à 1 897,35 euros. A Mayotte, le montant horaire brut s’élève pour décembre 2026 à 9,71 euros et le montant mensuel brut à 1 472,68 euros.",
+     "Par conséquent, les rubriques",
+     "Exonération aide à domicile,",
+     "Exonérations heures supplémentaires et complémentaires,",
+     "Jeunes entreprises innovantes, jeunes entreprises universitaires et jeunes entreprises de croissance ,",
+     "Exonération contrat d’apprentissage et",
+     "Contributions à la formation professionnelle et à l’apprentissage",
+     "La rubrique Données générales de la Table des paramètres a été intégralement actualisée, enfin le fichier CSV inclut désormais les montants du SMIC au 1er décembre 2026.",
      "Les rubriques Exonérations zonées et Exonérations heures supplémentaires et complémentaires ont été actualisées.",
      "Paragraphe 950 : Correction de la liste des dispositifs non cumulables avec l’exonération BER pour l’emploi d’un même salarié.",
      "Paragraphes 700 et 1 000 : modification du plafond d’octroi des aides de minimis d’après le règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis et mise à jour des textes de référence.",
@@ -192,15 +201,9 @@
      "Le BOSS comprend désormais une nouvelle rubrique relative aux régimes professionnels de retraite supplémentaire, dits de « retraite chapeau ». Les informations apportées portent sur l’application de la législation et de la réglementation relative à ces régimes fermés.",
      "La rubrique comporte deux chapitres :",
      "Chapitre 1 – Fermeture des régimes de retraite conditionnant la constitution de droits à prestations à l'achèvement de la carrière du bénéficiaire dans l'entreprise en application de l'ordonnance n° 2019-697 du 3 juillet 2019 ;",
-     "Chapitre 2 – Conditions de mise en place des régimes de retraite supplémentaire à prestations définies à droits certains.",
-     "Ce contenu fait l’objet d’une consultation publique. La date limite d’envoi des observations formulées dans le cadre de la phase de consultation est fixée le 17 mars 2026, date après laquelle la consultation publique sera close. Une version tenant compte, le cas échéant, de certaines observations pourra être publiée.",
-     "Sous cette réserve, le contenu de cette rubrique sera opposable à l’administration à compter du 4 mai 2026. À cette date, les circulaires dont les dispositions sont reprises ou modifiées par le Bulletin officiel de la sécurité sociale seront abrogées.",
-     "Mise à jour au 1er janvier 2026 des données paramétriques",
-     "Les rubriques suivantes ont été actualisées :",
-     "• Contributions à la formation professionnelle et à l’apprentissage ,",
-     "• Exonération aide à domicile ,"
+     "Chapitre 2 – Conditions de mise en place des régimes de retraite supplémentaire à prestations définies à droits certains."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/bulletin-de-paie/montant-net-social.html": {
@@ -330,7 +333,7 @@
      "26. Pour les salariés bénéficiant de la déduction forfaitaire spécifique pour frais professionnels (DFS), faut-il déduire le montant de l’abattement dans le calcul du montant net social ?",
      "Comme précisé dans le tableau du A du 1 de la partie II, l’ensemble de la rémunération brute du salarié est pris en compte, indépendamment des abattements applicables. Seules les cotisations et contributions sociales à la charge du salarié sont à déduire du montant net social. Le montant net social ne doit donc pas être diminué du montant de l’abattement pour les salariés bénéficiant de la déduction forfaitaire spécifique (DFS)."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/regles-dassujettissement.html": {
@@ -339,7 +342,7 @@
     "paragraphes": [
      "Règles d'assujettissement"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/regles-dassujettissement/contribution-sociale-generalisee.html": {
@@ -419,12 +422,12 @@
      "Ainsi, sont soumis à la CFA en tant que revenus non « professionnels », au sens des prélèvements sociaux, les revenus tirés de la location de biens meublés, dès lors que cette activité génère moins de 23 000 euros de recettes annuelles (2° du 2 du IV de l’article 155 du code général des impôts). A ce titre, ils sont donc assujettis à un taux qui cumule CSG et CFA à hauteur de 10,6 %.",
      "Les personnes dont les revenus sont supérieurs à ce seuil sont assujetties à la CSG portant sur les revenus d’activité, sous réserve, s’agissant des locations meublées de longue durée, que ces revenus excèdent les revenus du foyer fiscal soumis à l’impôt sur le revenu dans les autres catégories de revenus d’activité listées au 3° du 2 du IV de l’article 155 CGI."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/exonerations/exonerations-zonees.html": {
     "titre": "Exonérations zonées",
-    "empreinte": "0199d2e56c9f3645",
+    "empreinte": "168d9f3fa6d6df20",
     "paragraphes": [
      "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
      "ACTIVITES SOCIALES ET CULTURELLES [ASC] 330",
@@ -593,12 +596,12 @@
      "La rémunération mensuelle brute correspond au montant des revenus d'activité versés au salarié au titre du mois civil tels qu'ils sont pris en compte pour la détermination de l'assiette des cotisations définie aux articles L. 242-1 du code de la sécurité sociale et L. 741-10 du code rural et de la pêche maritime .",
      "Les heures rémunérées correspondent à celles rémunérées au cours du mois, quelle qu’en soit la nature, qu’elles correspondent à du temps de travail effectif ou non.",
      "Le résultat obtenu par application de cette formule est arrondi à trois décimales, au millième le plus proche. S'il est supérieur à T, il est pris en compte pour une valeur égale à T.",
-     "Pour un salarié rémunéré au niveau du salaire horaire minimum de croissance majoré de 100 % (24,62 € au 1er juin 2026), le coefficient de réduction est égal à : (21,11 % / 0,9) x (2,4 x ((1,5 x 12,31 x 151,67) / (24,62 x 151,67)) -1,5) = 7,04 %.",
+     "Pour un salarié rémunéré au niveau du salaire horaire minimum de croissance majoré de 100 % (25,02 € au 1er décembre 2026) , le coefficient de réduction est égal à : (21,11 % / 0,9) x (2,4 x ((1,5 x 12,51 x 151,67) / (25,02 x 151,67)) -1,5) = 7,04 %.",
      "Article 6 du décret n° 97-127 du 12 février 1997 , Article L. 241-15 du code de la sécurité sociale",
      "Pour les salariés dont la rémunération n’est pas déterminée selon un nombre d’heures, des modalités de reconstitution des heures rémunérées sont prévues à l’article D. 241-27 du code de la sécurité sociale . Sont concernés :",
      "les salariés titulaires d’une convention individuelle de forfait en jours sur l’année : le nombre d’heures rémunérées au cours du mois est égal au produit de la durée légale de travail calculée sur le mois par le rapport entre le nombre de jours prévus au forfait du salarié et 218 jours ;"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/protection-sociale-complementair.html": {
@@ -749,7 +752,7 @@
      "Les prestations de prévoyance sont, quelle que soit leur dénomination, les capitaux décès et les allocations d’obsèques, les rentes de conjoint survivant, les rentes d’orphelin, les rentes ou capitaux d’invalidité, les remboursements de frais de santé, et les indemnités journalières qui interviennent à la suite de la prise en charge par l’employeur du maintien de salaire en application des articles L. 1226-1 et suivants du code du travail ou d’un accord collectif ayant le même objet.",
      "Pour déterminer si les garanties sont des prestations de prévoyance complémentaire, il convient de considérer prioritairement si un lien avec les risques couverts par les régimes de base de sécurité sociale peut être établi."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/bulletin-de-paie/'+data.fiches.valeurs[i].url+'": {
@@ -759,7 +762,7 @@
      "Le fichier que vous avez demandé est introuvable sur ce serveur.",
      "Cliquez ici pour revenir à la page d'accueil : Page d'accueil"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/indemnites-de-rupture.html": {
@@ -769,7 +772,7 @@
      "Le fichier que vous avez demandé est introuvable sur ce serveur.",
      "Cliquez ici pour revenir à la page d'accueil : Page d'accueil"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/protection-sociale-complementair.html": {
@@ -920,12 +923,12 @@
      "Les prestations de prévoyance sont, quelle que soit leur dénomination, les capitaux décès et les allocations d’obsèques, les rentes de conjoint survivant, les rentes d’orphelin, les rentes ou capitaux d’invalidité, les remboursements de frais de santé, et les indemnités journalières qui interviennent à la suite de la prise en charge par l’employeur du maintien de salaire en application des articles L. 1226-1 et suivants du code du travail ou d’un accord collectif ayant le même objet.",
      "Pour déterminer si les garanties sont des prestations de prévoyance complémentaire, il convient de considérer prioritairement si un lien avec les risques couverts par les régimes de base de sécurité sociale peut être établi."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/exonerations/exoneration-contrat-dapprentissa.html": {
     "titre": "Exonération contrat d'apprentissage",
-    "empreinte": "5538fa736de797ce",
+    "empreinte": "c08eedcc4203f98d",
     "paragraphes": [
      "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
      "Exonération contrat d'apprentissage",
@@ -984,7 +987,7 @@
      "La rémunération mensuelle brute correspond au montant des revenus d'activité versés à l’apprenti au titre du mois civil tels qu'ils sont pris en compte pour la détermination de l'assiette des cotisations définie aux articles L. 242-1 du code de la sécurité sociale et L. 741-10 du code rural et de la pêche maritime.",
      "Les heures rémunérées correspondent à celles rémunérées au cours du mois, quelle qu’en soit la nature, qu’elles correspondent à du temps de travail effectif ou non.",
      "Un employeur de moins de 50 salariés se situe à Montélimar, il applique un taux de versement mobilité de 0,80 % (valeur 2026) et a adhéré à l’assurance chômage.",
-     "Il embauche un apprenti payé 61 % du SMIC, soit 1 139 € de rémunération mensuelle brute (valeur au 1er juin 2026). Le montant de l’exonération sera alors égal à l’intégralité du montant dû soit 1 139 x 34,426 % (T), soit un montant de 392,11 €.",
+     "Il embauche un apprenti payé 61 % du SMIC, soit 1 157 € de rémunération mensuelle brute (valeur au 1er décembre 2026). Le montant de l’exonération sera alors égal à l’intégralité du montant dû soit 1 157 x 34,426 % (T), soit un montant de 398,31 €.",
      "C - Règles d'articulation et de cumul",
      "L’exonération de cotisations patronales est cumulable avec toute autre mesure d’exonération à la condition que celle-ci ne fasse pas l’objet elle-même d’une règle de non cumul. Le dispositif est cumulable avec les réductions du taux de la cotisation d’assurance maladie ou du taux de la cotisation d’allocations familiales.",
      "Comme pour l'ensemble des salariés, le bénéfice de la déduction forfaitaire spécifique pour frais professionnels est conditionné au respect de l'assiette minimum des cotisations pour les apprentis (voir rubrique Remboursements de frais professionnels ).",
@@ -994,9 +997,9 @@
      "L’apprenti est exonéré de la totalité des cotisations salariales d'origine légale et conventionnelle dans la limite de 50 % du SMIC.",
      "L’exonération couvre l’ensemble des cotisations salariales de retraite complémentaire, quel que soit leur niveau, y compris les cotisations salariales calculées au taux supplémentaire conventionnel.",
      "L’exonération de cotisations salariales n’intègre pas les cotisations et contributions au titre de la prévoyance et de l’Association pour l’emploi des cadres (APEC), ni au titre de la complémentaire santé, les accords de prévoyance et de mutuelle.",
-     "Par ailleurs, la fraction de la rémunération de l’apprenti supérieure à 50 % du SMIC est assujettie à la CSG et à la CRDS, après application de l’abattement de 1,75 % pour frais professionnels. La rémunération à prendre en compte pour vérifier le dépassement du seuil de 50 % du SMIC (valeur au 1er juin 2026) correspond à l'assiette des cotisations définie aux articles L. 242-1 du code de la sécurité sociale et L. 741-10 du code rural et de la pêche maritime (voir le B de la section 1 du chapitre 2 de la rubrique Assiette générale ).",
-     "Un employeur embauche un apprenti à compter du 1er juin 2026. Il est rémunéré 1 200 € par mois et ne perçoit ni participation ni intéressement. Sa rémunération excède donc de 266 € le plafond de 50 % du SMIC (934 € en valeur au 1er juin 2026).",
-     "L’assiette de cotisations sociales correspond donc à 266 € (1200-934 = 266) et celle de CSG-CRDS à 261 € ((1200-934) * 98,25 %). En appliquant le taux de CSG-CRDS de 9,7 %, le montant dû est donc de 25 € (9,7% * 261).",
+     "Par ailleurs, la fraction de la rémunération de l’apprenti supérieure à 50 % du SMIC est assujettie à la CSG et à la CRDS, après application de l’abattement de 1,75 % pour frais professionnels. La rémunération à prendre en compte pour vérifier le dépassement du seuil de 50 % du SMIC (valeur au 1er décembre 2026) correspond à l'assiette des cotisations définie aux articles L. 242-1 du code de la sécurité sociale et L. 741-10 du code rural et de la pêche maritime (voir le B de la section 1 du chapitre 2 de la rubrique Assiette générale ).",
+     "Un employeur embauche un apprenti à compter du 1er décembre 2026. Il est rémunéré 1 200 € par mois et ne perçoit ni participation ni intéressement. Sa rémunération excède donc de 266 € le plafond de 50 % du SMIC (949 € en valeur au 1er décembre 2026).",
+     "L’assiette de cotisations sociales correspond donc à 251 € (1 200 - 949 = 251) et celle de CSG-CRDS à 247 € ((1 200 - 949) * 98,25 %). En appliquant le taux de CSG-CRDS de 9,7 %, le montant dû est donc de 24 € (9,7% * 247).",
      "Pour les apprentis ayant conclu un contrat d’apprentissage avec leur employeur dont le premier jour d’exécution a lieu avant le 1er mars 2025 :",
      "Une exonération de la totalité des cotisations salariales d'origine légale et conventionnelle s’applique à leur rémunération dans la limite de 79 % du SMIC ;",
      "La totalité de leur rémunération est exclue de l'assiette de la CSG et de la CRDS.",
@@ -1012,23 +1015,23 @@
      "En cas d’absence de l’apprenti ou de temps partiel, le plafond de l’exonération n’est pas modifié.",
      "Le plafond est modifié en cas d’embauche ou de fin de contrat de l’apprenti en cours de mois. La proratisation du plafond se calcule selon la formule suivante :",
      "SMIC mensuel x 50 % x (nombre de jours de la période d'emploi / nombre de jours calendaires du mois).",
-     "Un apprenti, embauché à compter du 1er juin 2026, est rémunéré 1 100 € par mois, dont 1 000 € de rémunération de base et 100 € de prime. Il n’effectue aucune heure supplémentaire et son contrat de travail s’achève le 15 juillet. Si sa rémunération de base lors de ce mois est de 500 € et qu’il ne touche pas de prime, le plafond au-delà duquel l’exonération des cotisations salariales ne s’applique plus est égal pour ce mois à (SMIC mensuel x 50 %) x (15 / 31).",
+     "Un apprenti, embauché à compter du 1er décembre 2026, est rémunéré 1 100 € par mois, dont 1 000 € de rémunération de base et 100 € de prime. Il n’effectue aucune heure supplémentaire et son contrat de travail s’achève le 15 juillet. Si sa rémunération de base lors de ce mois est de 500 € et qu’il ne touche pas de prime, le plafond au-delà duquel l’exonération des cotisations salariales ne s’applique plus est égal pour ce mois à (SMIC mensuel x 50 %) x (15 / 31).",
      "Article L.6243-2 du code du travail , article D.6243-5 du code du travail",
      "Section 3 - Calcul de l'exonération",
      "Le montant de l’exonération est calculé par apprenti. La fraction de la rémunération de l’apprenti qui est inférieure ou égale à 50 % du SMIC est exonérée des cotisations salariales d'origine légale et conventionnelle.",
-     "Pour un apprenti payé 49 % du SMIC, soit 915 € (valeur au 1er juin 2026) de rémunération mensuelle brute par une entreprise de moins de 50 salariés, l’exonération de cotisations salariales sera appliquée sur la totalité de sa rémunération et le calcul de l’exonération sera donc égal à 915 x 11,31 %.",
+     "Pour un apprenti payé 49 % du SMIC, soit 930 € (valeur au 1er décembre 2026) de rémunération mensuelle brute par une entreprise de moins de 50 salariés, l’exonération de cotisations salariales sera appliquée sur la totalité de sa rémunération et le calcul de l’exonération sera donc égal à 930 x 11,31 %.",
      "Section 4 - Règles d'articulation et de cumul",
      "L’exonération de cotisations salariales, de CSG et de CRDS est cumulable avec la réduction de cotisations salariales sur les heures supplémentaires selon les modalités définies à l’article L. 241-17 du code de la sécurité sociale.",
      "Pour les apprentis dont la part de rémunération inférieure ou égale à 50 % du SMIC est déjà exonérée de l’ensemble des cotisations salariales, la réduction au titre des heures supplémentaires ou complémentaires ne s’applique que sur la part de la rémunération supérieure à ce plafond, à proportion de la part de la rémunération due au titre de ces heures supplémentaires dans le total de la rémunération.(voir la rubrique Exonérations heures supplémentaires et complémentaires )",
-     "En 2026, pour un apprenti rémunéré mensuellement à hauteur de 1 652,46 € dont 114,11 € sont liés à la réalisation de 9 heures supplémentaires (majorées au taux légal de 25 %), la rémunération de ces heures représente 114,11 € / 1 652,46 € = 6,91 % de la rémunération totale de ce mois et cette rémunération excède de 718,46 € le plafond de 50 % du SMIC (934 € au 1er juin 2026). La réduction ne s’appliquera donc que sur 6,91 % de la rémunération excédant 50 % du SMIC, soit 49,65 €.",
+     "En 2026, pour un apprenti rémunéré mensuellement à hauteur de 1 652,46 € dont 114,11 € sont liés à la réalisation de 9 heures supplémentaires (majorées au taux légal de 25 %), la rémunération de ces heures représente 114,11 € / 1 652,46 € = 6,91 % de la rémunération totale de ce mois et cette rémunération excède de 703,46 € le plafond de 50 % du SMIC (949 € au 1er décembre 2026). La réduction ne s’appliquera donc que sur 6,91 % de la rémunération excédant 50 % du SMIC, soit 48,61 €.",
      "Ces dispositifs sont cumulables également avec les autres dispositifs de soutien à l’apprentissage, tels que l’aide unique à l’embauche ou l’exonération d’impôt sur le revenu à hauteur du montant du SMIC annuel."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/exonerations/exonerations-heures-supplementai.html": {
     "titre": "Exonérations heures supplémentaires et complémentaires",
-    "empreinte": "1a86622ee815582f",
+    "empreinte": "a6b443da3b524f60",
     "paragraphes": [
      "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
      "ABSENCE (ABSENTEISME) 240",
@@ -1151,14 +1154,14 @@
      "Pour un salarié ayant un forfait de 175 heures par mois, rémunéré 2700 € sur un mois, la rémunération horaire prenant en compte la majoration des 23,33 heures supplémentaires incluses dans le forfait s’élève, si le taux de majoration applicable est de 25 %, à 2700 / (151,67 + (23,33 × 1,25) = 14,93 €. La rémunération à prendre en compte pour la réduction s’élève donc à 23,33 × 14,93 × 1,25 = 435,40 €.",
      "Pour les apprentis dont la part de rémunération inférieure ou égale à 50 % du SMIC est déjà exonérée de l’ensemble des cotisations salariales, la réduction au titre des heures supplémentaires ou complémentaires ne s’applique que sur la part de la rémunération supérieure à ce seuil, à proportion de la part de la rémunération au titre de ces heures supplémentaires dans le total de la rémunération.",
      "Pour les apprentis ayant conclu un contrat d’apprentissage avec leur employeur dont le premier jour d’exécution a lieu avant le 1er mars 2025, les règles en vigueur avant le 1er janvier 2025 continuent de s’appliquer. Le plafond de rémunération éligible à l’exonération reste dans ce cas fixé à 79 % du SMIC (voir la rubrique Exonération contrat d’apprentissage ).",
-     "Un apprenti conclut un contrat d'apprentissage qui débute le 1er juin 2026. Ce mois-ci, il est rémunéré 1 804,96 € dont 124,64 € sont liés à la réalisation de 9 heures supplémentaires faites sur le mois (majorées au taux légal de 25 %), la rémunération de ces heures représente 124,64 / 1 804,96 = 6,91 % de la rémunération totale de ce mois et cette rémunération excède de 870,96 € le seuil de 50 % du SMIC (933,51 €). La réduction ne s’appliquera donc que sur 6,91 % de la rémunération excédant 50 % du SMIC, soit 60,18 €.",
+     "Un apprenti conclut un contrat d'apprentissage qui débute le 1er décembre 2026. Ce mois-ci, il est rémunéré 1 834,28 € dont 126,66 € sont liés à la réalisation de 9 heures supplémentaires faites sur le mois (majorées au taux légal de 25 %), la rémunération de ces heures représente 126,66 / 1 834,28 = 6,91 % de la rémunération totale de ce mois et cette rémunération excède de 885,28 € le seuil de 50 % du SMIC (948,68 €). La réduction ne s’appliquera donc que sur 6,91 % de la rémunération excédant 50 % du SMIC, soit 61,17 €.",
      "En ce qui concerne les heures complémentaires et supplémentaires ou les temps supplémentaires effectués par les salariés relevant de régimes spéciaux et par les agents publics titulaires ou non titulaires, la réduction s’applique dans la limite des dispositions et des taux qui leurs sont applicables.",
      "Ainsi, lorsque le taux est inférieur, le niveau de l’exonération est inférieur.",
      "II. Calcul du montant de la réduction",
      "Le taux de réduction est égal à la somme des taux de chacune des cotisations salariales d’assurance vieillesse due par le salarié. Dans le cas d’un salarié affilié au régime général et dont la rémunération est inférieure au plafond de la sécurité sociale, ce taux est égal à 11,31 % (soit 7,3 % d’assurance vieillesse de base et 4,01 % de retraite complémentaire).",
      "Pour les salariés soumis à un taux spécifique soit du fait de leur affiliation à un régime spécial, soit du fait de l’application de taux réduits sur les cotisations de retraite de base ou complémentaire, soit du fait d’une répartition dérogatoire des cotisations de retraite complémentaire dues à l’AGIRC-ARRCO, le taux de réduction est ajusté en fonction des taux effectivement applicables au salarié, dans la limite du taux de droit commun de 11,31 %.",
      "Lorsque la rémunération excède le plafond de la sécurité sociale, le taux de réduction est le taux moyen de cotisations salariales d’assurance vieillesse applicable sur l’ensemble de la rémunération, calculé en rapportant le montant total des cotisations salariales d’assurance vieillesse dues au titre de la totalité de la rémunération à cette même rémunération, dans la limite de 11,31 %.",
-     "En juin 2026, pour un salarié cadre rémunéré 5 013,77 € sur ce mois, dont 346,22 € est lié à la réalisation de 9 heures supplémentaires (majorées au taux légal de 25 %), le montant des cotisations salariales sur l’ensemble de la rémunération est égal à 562,07 €, dont 458,57 € pour la part de la rémunération inférieure ou égale au plafond de la sécurité sociale (4 005 x 11,45 %) et 103,50 € pour la part de la rémunération supérieure à ce plafond (1 008,77 × 10,26 %). En plus des cotisations salariales d’assurance vieillesse, ce salarié est également soumis à la cotisation APEC, qui ne fait pas l’objet d’une réduction. Le taux moyen de cotisation effectif est donc de 562,07/ 5 013,77 = 11,21 %. Le montant de la réduction applicable sur les heures supplémentaires est en conséquence égal à 346,22 € x 11,21 % = 38,81 €.",
+     "En décembre 2026, pour un salarié cadre rémunéré 5 095,22 € sur ce mois, dont 351,84 € est lié à la réalisation de 9 heures supplémentaires (majorées au taux légal de 25 %), le montant des cotisations salariales sur l’ensemble de la rémunération est égal à 570,43 €, dont 458,57 € pour la part de la rémunération inférieure ou égale au plafond de la sécurité sociale (4 008 x 11,45 %) et 111,86 € pour la part de la rémunération supérieure à ce plafond (1 090,22 × 10,26 %). En plus des cotisations salariales d’assurance vieillesse, ce salarié est également soumis à la cotisation APEC, qui ne fait pas l’objet d’une réduction. Le taux moyen de cotisation effectif est donc de 570,43/ 4 743,38 = 11,21 %. Le montant de la réduction applicable sur les heures supplémentaires est en conséquence égal à 351,84 € x 11,21 % = 39,41 €.",
      "À Mayotte, compte tenu du fait que la convention AGIRC-ARRCO ne couvre pas ce territoire, le taux de réduction est égal, dans le cas général, à 5,54 % en 2026 (le taux de la cotisation salariale d’assurance vieillesse évoluant chaque année jusqu’en 2036, pour assurer la convergence du barème mahorais avec le droit commun).",
      "À Saint-Pierre-et-Miquelon, le taux de réduction est égal à 11,01 % au 1er janvier 2026.",
      "Section 3 - Modalités d’application",
@@ -1166,7 +1169,7 @@
      "A. Affichage sur le bulletin de paie",
      "Le montant de la réduction doit être affiché sur une ligne distincte du bulletin de paie, après les lignes relatives aux cotisations et contributions sociales salariales et patronales."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/regles-dassujettissement/effectif.html": {
@@ -1415,7 +1418,7 @@
      "Les titulaires d’un contrat de soutien et d’aide par le travail,",
      "Les titulaires d’un contrat d’appui au projet d’entreprise (CAPE),"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/exonerations/reductions-proportionnelles-du-t.html": {
@@ -1535,7 +1538,7 @@
      "La régularisation peut également être effectuée en une seule fois lors du calcul des cotisations déclarées pour le dernier mois ou le dernier trimestre de l’année.",
      "Pour les contrats qui prennent fin en cours d’année, la régularisation est opérée lors du calcul des cotisations afférentes à la dernière période d’emploi."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/regimes-de-retraites-supplementa.html": {
@@ -1617,7 +1620,7 @@
      "En cas de départ du bénéficiaire du contrat de l'entreprise, les droits à retraite restent acquis à ce dernier ;",
      "L'adhésion au contrat peut être subordonnée à une durée de présence minimale du bénéficiaire dans l'entreprise. L'acquisition des droits à retraite du même contrat peut être soumise à une condition de durée de cotisations. La somme de ces deux durées ne peut pas excéder trois ans ;"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/exonerations/allegements-generaux.html": {
@@ -1773,12 +1776,12 @@
      "Section 1. Détermination du montant de la réduction",
      "Pour les rémunérations éligibles telles que définies au chapitre 1, le montant de la réduction est égal au produit du montant de la rémunération et d’un coefficient de réduction présenté à la section 2 du présent chapitre, qui rapporte la rémunération annuelle du salarié au SMIC calculé pour un an."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/regles-dassujettissement/formationpro-apprentissage.html": {
     "titre": "Contributions servant au financement de la formation professionnelle et de l’apprentissage",
-    "empreinte": "8429899e97b3a405",
+    "empreinte": "1431bfed8e4b0883",
     "paragraphes": [
      "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
      "BATIMENT ET TRAVAUX PUBLICS [BTP]",
@@ -1868,12 +1871,12 @@
      "ils occupent au moins un apprenti ;",
      "et que la masse salariale mensuelle, telle qu'elle est prise en compte pour la détermination de l'assiette des cotisations définie à l'article L. 242-1 du code de la sécurité sociale, n'excède pas 6 fois le montant du SMIC en vigueur au cours de la période d'emploi au titre de laquelle les rémunérations sont dues.",
      "Ces conditions de bénéfice de l’exonération sont appréciées chaque mois. Pour bénéficier de l’exonération au titre d’un mois considéré l’entreprise doit satisfaire ces deux conditions cumulatives sur le mois précédent.",
-     "Une entreprise soumise à l’impôt sur les sociétés emploie en juin 2026 :",
+     "Une entreprise soumise à l’impôt sur les sociétés emploie en décembre 2026 :",
      "3 salariés en CDI à temps plein qui perçoivent une rémunération de 2 000 € brut chacun,",
-     "1 apprenti âgé de 17 ans qui perçoit une rémunération à hauteur de 27 % du SMIC soit 504,10 € (valeur au 1er juin 2026),",
-     "1 stagiaire qui perçoit une gratification égale à 15 % du plafond horaire de la sécurité sociale (gratification légale), soit 659,44 € en juin 2026 pour 147 heures travaillées (valeur plafond 2026),",
-     "1 stagiaire qui perçoit une gratification égale à 20 % du plafond horaire de sécurité sociale (supérieure à la gratification légale), soit 879,26 € en juin 2026 pour 147 heures travaillées (valeur plafond 2026).",
-     "Sur ce mois, la masse salariale brute de cette entreprise, laquelle inclut les rémunérations des salariés en CDI et de l’apprenti, ainsi que la gratification versée au second stagiaire pour sa part supérieure à 15 % du plafond horaire de la sécurité sociale est égale à 8 042,79 € et n’excède donc pas 6 fois le SMIC mensuel (11 202,12 € au 1er juin 2026), bien qu’assujettie à la TA, l’entreprise en est exonérée au titre du mois de juillet 2026.",
+     "1 apprenti âgé de 17 ans qui perçoit une rémunération à hauteur de 27 % du SMIC soit 512,28 € (valeur au 1er décembre 2026),",
+     "1 stagiaire qui perçoit une gratification égale à 15 % du plafond horaire de la sécurité sociale (gratification légale), soit 661,50 € en décembre 2026 pour 147 heures travaillées (valeur plafond 2026),",
+     "1 stagiaire qui perçoit une gratification égale à 20 % du plafond horaire de sécurité sociale (supérieure à la gratification légale), soit 882 € en décembre 2026 pour 147 heures travaillées (valeur plafond 2026).",
+     "Sur ce mois, la masse salariale brute de cette entreprise, laquelle inclut les rémunérations des salariés en CDI et de l’apprenti, ainsi que la gratification versée au second stagiaire pour sa part supérieure à 15 % du plafond horaire de la sécurité sociale est égale à 6 732,78 € et n’excède donc pas 6 fois le SMIC mensuel (11 384,10 € au 1er décembre 2026), bien qu’assujettie à la TA, l’entreprise en est exonérée au titre du mois de janvier 2027.",
      "articles L. 6241-1 , et D. 6241-8 du code du travail",
      "La taxe d’apprentissage est due même si l’entreprise cesse son activité en cours d’année au titre de l’année de cessation de l’activité, dans les mêmes conditions que la contribution à la formation professionnelle (voir la section 1. I. A. du présent chapitre 1).",
      "Ne sont pas redevables de la taxe d’apprentissage :",
@@ -1945,7 +1948,7 @@
      "articles L. 6241-2 , D. 6241-29 à D. 6241-32 du code du travail",
      "L'employeur peut déduire du solde de la TA les subventions en nature versées au centre de formation d'apprentis sous forme d'équipements et de matériels conformes aux besoins des formations dispensées."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/mesures-exceptionnelles/sapeurs-pompiers-volontaires.html": {
@@ -2008,12 +2011,12 @@
      "Chapitre 3 - Modalités de contrôle",
      "En cas de contrôle, la condition d’engagement et de réalisation de la mission opérationnelle est démontrée par la présentation par l'employeur d’une attestation délivrée par le service d'incendie et de secours dont relève le sapeur-pompier volontaire."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/exonerations-heures-supplementai.html": {
     "titre": "Exonérations heures supplémentaires et complémentaires",
-    "empreinte": "1a86622ee815582f",
+    "empreinte": "a6b443da3b524f60",
     "paragraphes": [
      "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
      "ABSENCE (ABSENTEISME) 240",
@@ -2136,14 +2139,14 @@
      "Pour un salarié ayant un forfait de 175 heures par mois, rémunéré 2700 € sur un mois, la rémunération horaire prenant en compte la majoration des 23,33 heures supplémentaires incluses dans le forfait s’élève, si le taux de majoration applicable est de 25 %, à 2700 / (151,67 + (23,33 × 1,25) = 14,93 €. La rémunération à prendre en compte pour la réduction s’élève donc à 23,33 × 14,93 × 1,25 = 435,40 €.",
      "Pour les apprentis dont la part de rémunération inférieure ou égale à 50 % du SMIC est déjà exonérée de l’ensemble des cotisations salariales, la réduction au titre des heures supplémentaires ou complémentaires ne s’applique que sur la part de la rémunération supérieure à ce seuil, à proportion de la part de la rémunération au titre de ces heures supplémentaires dans le total de la rémunération.",
      "Pour les apprentis ayant conclu un contrat d’apprentissage avec leur employeur dont le premier jour d’exécution a lieu avant le 1er mars 2025, les règles en vigueur avant le 1er janvier 2025 continuent de s’appliquer. Le plafond de rémunération éligible à l’exonération reste dans ce cas fixé à 79 % du SMIC (voir la rubrique Exonération contrat d’apprentissage ).",
-     "Un apprenti conclut un contrat d'apprentissage qui débute le 1er juin 2026. Ce mois-ci, il est rémunéré 1 804,96 € dont 124,64 € sont liés à la réalisation de 9 heures supplémentaires faites sur le mois (majorées au taux légal de 25 %), la rémunération de ces heures représente 124,64 / 1 804,96 = 6,91 % de la rémunération totale de ce mois et cette rémunération excède de 870,96 € le seuil de 50 % du SMIC (933,51 €). La réduction ne s’appliquera donc que sur 6,91 % de la rémunération excédant 50 % du SMIC, soit 60,18 €.",
+     "Un apprenti conclut un contrat d'apprentissage qui débute le 1er décembre 2026. Ce mois-ci, il est rémunéré 1 834,28 € dont 126,66 € sont liés à la réalisation de 9 heures supplémentaires faites sur le mois (majorées au taux légal de 25 %), la rémunération de ces heures représente 126,66 / 1 834,28 = 6,91 % de la rémunération totale de ce mois et cette rémunération excède de 885,28 € le seuil de 50 % du SMIC (948,68 €). La réduction ne s’appliquera donc que sur 6,91 % de la rémunération excédant 50 % du SMIC, soit 61,17 €.",
      "En ce qui concerne les heures complémentaires et supplémentaires ou les temps supplémentaires effectués par les salariés relevant de régimes spéciaux et par les agents publics titulaires ou non titulaires, la réduction s’applique dans la limite des dispositions et des taux qui leurs sont applicables.",
      "Ainsi, lorsque le taux est inférieur, le niveau de l’exonération est inférieur.",
      "II. Calcul du montant de la réduction",
      "Le taux de réduction est égal à la somme des taux de chacune des cotisations salariales d’assurance vieillesse due par le salarié. Dans le cas d’un salarié affilié au régime général et dont la rémunération est inférieure au plafond de la sécurité sociale, ce taux est égal à 11,31 % (soit 7,3 % d’assurance vieillesse de base et 4,01 % de retraite complémentaire).",
      "Pour les salariés soumis à un taux spécifique soit du fait de leur affiliation à un régime spécial, soit du fait de l’application de taux réduits sur les cotisations de retraite de base ou complémentaire, soit du fait d’une répartition dérogatoire des cotisations de retraite complémentaire dues à l’AGIRC-ARRCO, le taux de réduction est ajusté en fonction des taux effectivement applicables au salarié, dans la limite du taux de droit commun de 11,31 %.",
      "Lorsque la rémunération excède le plafond de la sécurité sociale, le taux de réduction est le taux moyen de cotisations salariales d’assurance vieillesse applicable sur l’ensemble de la rémunération, calculé en rapportant le montant total des cotisations salariales d’assurance vieillesse dues au titre de la totalité de la rémunération à cette même rémunération, dans la limite de 11,31 %.",
-     "En juin 2026, pour un salarié cadre rémunéré 5 013,77 € sur ce mois, dont 346,22 € est lié à la réalisation de 9 heures supplémentaires (majorées au taux légal de 25 %), le montant des cotisations salariales sur l’ensemble de la rémunération est égal à 562,07 €, dont 458,57 € pour la part de la rémunération inférieure ou égale au plafond de la sécurité sociale (4 005 x 11,45 %) et 103,50 € pour la part de la rémunération supérieure à ce plafond (1 008,77 × 10,26 %). En plus des cotisations salariales d’assurance vieillesse, ce salarié est également soumis à la cotisation APEC, qui ne fait pas l’objet d’une réduction. Le taux moyen de cotisation effectif est donc de 562,07/ 5 013,77 = 11,21 %. Le montant de la réduction applicable sur les heures supplémentaires est en conséquence égal à 346,22 € x 11,21 % = 38,81 €.",
+     "En décembre 2026, pour un salarié cadre rémunéré 5 095,22 € sur ce mois, dont 351,84 € est lié à la réalisation de 9 heures supplémentaires (majorées au taux légal de 25 %), le montant des cotisations salariales sur l’ensemble de la rémunération est égal à 570,43 €, dont 458,57 € pour la part de la rémunération inférieure ou égale au plafond de la sécurité sociale (4 008 x 11,45 %) et 111,86 € pour la part de la rémunération supérieure à ce plafond (1 090,22 × 10,26 %). En plus des cotisations salariales d’assurance vieillesse, ce salarié est également soumis à la cotisation APEC, qui ne fait pas l’objet d’une réduction. Le taux moyen de cotisation effectif est donc de 570,43/ 4 743,38 = 11,21 %. Le montant de la réduction applicable sur les heures supplémentaires est en conséquence égal à 351,84 € x 11,21 % = 39,41 €.",
      "À Mayotte, compte tenu du fait que la convention AGIRC-ARRCO ne couvre pas ce territoire, le taux de réduction est égal, dans le cas général, à 5,54 % en 2026 (le taux de la cotisation salariale d’assurance vieillesse évoluant chaque année jusqu’en 2036, pour assurer la convergence du barème mahorais avec le droit commun).",
      "À Saint-Pierre-et-Miquelon, le taux de réduction est égal à 11,01 % au 1er janvier 2026.",
      "Section 3 - Modalités d’application",
@@ -2151,7 +2154,7 @@
      "A. Affichage sur le bulletin de paie",
      "Le montant de la réduction doit être affiché sur une ligne distincte du bulletin de paie, après les lignes relatives aux cotisations et contributions sociales salariales et patronales."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/avantages-en-nature-et-frais-pro/frais-professionnels.html": {
@@ -2289,12 +2292,12 @@
      "Le régime social des frais de repas des salariés en mission dans l’entreprise cliente est, dans ce cas, celui applicable aux salariés sédentaires.",
      "ETT : Cour de cassation, chambre sociale, 6 mai 1985, Sté Soloprest c/Urssaf de Meurthe et Moselle, n°83-15748 , SSII : Cour de cassation, 2ème chambre civile, 21 février 2008, Urssaf de Lyon c/Société Altran Technologie, n°07-12230"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/regles-dassujettissement/assiette-generale.html": {
     "titre": "Assiette générale",
-    "empreinte": "cb52a661ffe5f5cc",
+    "empreinte": "3e9230a8cc731cb5",
     "paragraphes": [
      "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
      "ACTIVITE PARTIELLE (TEMPS PARTIEL) 1050",
@@ -2414,10 +2417,10 @@
      "les prestations de subsistance, d’équipement et de logement et l'indemnité forfaitaire d’entretien allouées au personnel accomplissant le service national actif dans le service de la coopération ou dans le service de l’aide technique ;",
      "les jetons de présence perçues par les administrateurs et membres des conseils de surveillance de sociétés anonymes et des sociétés d'exercice libéral à forme anonyme.",
      "Pour les apprentis, la vérification du dépassement du seuil de 50 % du SMIC s’établit sur les éléments de rémunération pris en compte pour la détermination de l’assiette des cotisations sociales.",
-     "Un employeur embauche un apprenti à compter du 1er mars 2026. Il est rémunéré 1 200 € par mois. En septembre, il perçoit 500 € au titre de l’intéressement.",
-     "Ce mois-ci ses éléments de rémunération pris en compte pour déterminer l’assiette de cotisations excèdent de 266 € le plafond de 50 % du SMIC (934 € en valeur au 1er juin 2026). Sa rémunération doit donc être assujettie à l’ensemble des prélèvements sociaux.",
-     "L’assiette de cotisations sociales correspond à 266 € (1200 - 934 = 266).",
-     "L’assiette de CSG-CRDS correspond à 761 € (1 200-934) * 98,25% + 500.",
+     "Un employeur embauche un apprenti à compter du 1er novembre 2026. Il est rémunéré 1 200 € par mois. En septembre, il perçoit 500 € au titre de l’intéressement.",
+     "Ce mois-ci ses éléments de rémunération pris en compte pour déterminer l’assiette de cotisations excèdent de 251 € le plafond de 50 % du SMIC (949 € en valeur au 1er décembre 2026). Sa rémunération doit donc être assujettie à l’ensemble des prélèvements sociaux.",
+     "L’assiette de cotisations sociales correspond à 251 € (1 200 - 949 = 251).",
+     "L’assiette de CSG-CRDS correspond à 747 € (1 200 - 949) * 98,25% + 500.",
      "b. Les indemnités liées à la rupture du contrat de travail",
      "Sont exclues de l’assiette de la CSG les indemnités liées à la rupture du contrat de travail et de mise à la retraite dans les conditions présentées dans la rubrique du bulletin officiel de la sécurité sociale relative au régime social des indemnités de rupture.",
      "c. Les contributions des employeurs",
@@ -2472,7 +2475,7 @@
      "Lorsqu’il est applicable en matière d’assiette de la CSG, l’abattement de 1,75 % au titre des frais professionnels s’applique pour la détermination de l’assiette de la CRDS.",
      "Ordonnance n° 96-50 du 24 janvier 1996 relative au remboursement de la dette sociale, Article 14"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/exonerations/exonerations-aide-a-domicile.html": {
@@ -2643,7 +2646,7 @@
      "et à l’exclusion de la rémunération afférente aux autres activités (hors champ de l’aide à domicile telles que les tâches administratives).",
      "Le nombre d'heures d’aide à domicile effectuées auprès d'un public dit « fragile » correspond à l'ensemble des heures d’aide à domicile effectuées auprès des publics entrant dans le champ d'application de l'exonération aide à domicile mentionnés au C de la section 2 du chapitre 1."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/rescrits/impatries.html": {
@@ -2652,12 +2655,12 @@
     "paragraphes": [
      "S’agissant du versement par l’employeur de la contribution minimale de 20 000 € par an sur des produits d’assurance vieillesse français ou étrangers, comment s’apprécie la durée d’un an ?"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/jeunes-entreprises-innovantes.html": {
     "titre": "Jeunes entreprises innovantes",
-    "empreinte": "2ae0b88b749dd662",
+    "empreinte": "cccfac329b6527d9",
     "paragraphes": [
      "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
      "ADMINISTRATION FISCALE 280",
@@ -2761,10 +2764,10 @@
      "Section 3 - Modalités de calcul du nombre d’heures rémunérées pour la détermination du plafond mensuel de l’exonération",
      "L’assiette de calcul s'entend de la rémunération versée au salarié éligible, proratisée en fonction de la durée de travail prévue par son contrat.",
      "Un salarié a effectué 151,67 heures rémunérées au cours du mois. La limite d’exonération pour ce salarié est ainsi déterminée : SMIC horaire x 4,5 x nombre d’heures rémunérées soit :",
-     "12,31 € x 4,5 x 151,67 h = 8 401,76 € (valeur au 1er juin 2026)",
+     "12,51 € x 4,5 x 151,67 h = 8 538,26 € (valeur au 1er décembre 2026)",
      "L’exonération peut être appliquée à la part de rémunération du salarié éligible inférieure à ce plafond.",
      "Un salarié a effectué 75,84 heures rémunérées au cours du mois. La limite d’exonération pour ce salarié est ainsi déterminée : SMIC horaire x 4,5 x nombre d’heures rémunérées soit :",
-     "12,31 € x 4,5 x 75,84 h = 4 201,16 € (valeur au 1er juin 2026)",
+     "12,51 € x 4,5 x 75,84 h = 4 269,41 € (valeur au 1er décembre 2026 )",
      "L’exonération peut être appliquée à la part de rémunération du salarié éligible inférieure à ce plafond.",
      "En cas de suspension du contrat de travail avec maintien total ou partiel de la rémunération par l’employeur, le nombre d’heures rémunérées prises en compte pour l’exonération au titre de ce mois est égal au produit de la durée de travail que le salarié aurait effectuée s’il avait continué de travailler par un coefficient égal au rapport entre la rémunération du mois soumise à cotisations demeurant à la charge de l’employeur et la rémunération soumise à cotisations qui aurait été versée si le contrat de travail avait continué à être exécuté.",
      "Décret n°2004-581 du 21 juin 2004 – Article 2-2",
@@ -2790,12 +2793,11 @@
      "Si la rémunération du mandataire est supérieure ou égale à cette rémunération de référence, le nombre d’heures rémunérées à prendre en compte est égal à la durée collective du travail mensuelle applicable dans l’établissement ou la partie d’établissement où il est rattaché.",
      "Si la rémunération est inférieure à cette rémunération de référence, le nombre d’heures déterminé selon les mêmes modalités est réduit selon le rapport entre la rémunération versée et cette rémunération de référence.",
      "Dans une entreprise, la durée collective de travail est égale à 36 heures hebdomadaires.",
-     "La rémunération mensuelle de référence dans cette entreprise est égale, au 1er juin 2026, à :",
-     "12,31 € x 36 h x 52/12 = 1 920,36 €",
-     "Si le mandataire est rémunéré 3 000 € sur le mois, soit une rémunération supérieure ou égale à la rémunération de référence, le nombre d’heures pris en compte pour le calcul de l’exonération est égal à :",
-     "36 h x 52/12 = 156 heures"
+     "La rémunération mensuelle de référence dans cette entreprise est égale, au 1er décembre 2026, à :",
+     "12,51 € x 36 h x 52/12 = 1 951,56 €",
+     "Si le mandataire est rémunéré 3 000 € sur le mois, soit une rémunération supérieure ou égale à la rémunération de référence, le nombre d’heures pris en compte pour le calcul de l’exonération est égal à :"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/allegements-generaux.html": {
@@ -2951,12 +2953,12 @@
      "Section 1. Détermination du montant de la réduction",
      "Pour les rémunérations éligibles telles que définies au chapitre 1, le montant de la réduction est égal au produit du montant de la rémunération et d’un coefficient de réduction présenté à la section 2 du présent chapitre, qui rapporte la rémunération annuelle du salarié au SMIC calculé pour un an."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/avantages-en-nature-et-frais-pro/avantages-en-nature.html": {
     "titre": "Avantages en nature",
-    "empreinte": "53009f78c0f1fa0f",
+    "empreinte": "bb04b24b94e61548",
     "paragraphes": [
      "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
      "BORNE DE RECHARGE ELECTRIQUE 930",
@@ -3066,13 +3068,13 @@
      "Dans le cas d’espèce, l’employeur n’a pas à verser d’indemnité compensatrice de nourriture à un apprenti lorsqu’il est en période de formation au CFA. En revanche, puisque le temps consacré par l'apprenti à la formation dispensée dans les CFA est compris dans l'horaire de travail (hors modules complémentaires auxquels l’apprenti s’inscrit librement), l’apprenti qui se rend au CFA pour participer à des sessions de formation prévues au cycle de formation, peut être considéré en situation de déplacement professionnel dès lors qu’il est empêché de regagner sa résidence ou son lieu habituel de travail pour le repas. Il peut donc bénéficier d’un remboursement de frais de nourriture exclu de l’assiette des cotisations et contributions sociales dans les limites fixées par l’arrêté du 4 septembre 2025.",
      "Cour de Cassation - 2ème chambre civile - 10/10/2013 Centre hospitalier général de Longjumeau c/Urssaf de Paris",
      "D. Personnes handicapées accueillies dans des établissements et services d’aide par le travail (ESAT)",
-     "Les personnes handicapées accueillies dans des établissements et services d’aide par le travail (ESAT) sont susceptibles d’être redevables d’une participation pour le financement des repas que les ESAT leur fournissent dont le montant est fixé par l’arrêté du 13 juillet 1978 à une fois le revenu minimum garanti soit 4,35 euros à compter du 1er juin 2026.",
+     "Les personnes handicapées accueillies dans des établissements et services d’aide par le travail (ESAT) sont susceptibles d’être redevables d’une participation pour le financement des repas que les ESAT leur fournissent dont le montant est fixé par l’arrêté du 13 juillet 1978 à une fois le revenu minimum garanti soit 4,39 euros à compter du 1er décembre 2026.",
      "Lorsque l’intéressé nourri en cantine paie cette participation, aucun avantage en nature ne doit être réintégré puisque sa participation est au moins égale à la moitié du forfait (soit 2,75 euros au 1er janvier 2026), soit le niveau permettant d’appliquer la tolérance décrite au B de la section 2 du présent chapitre.",
      "En revanche, lorsque l’intéressé ne participe pas au financement de l’avantage dont il bénéficie, il est considéré comme étant nourri gratuitement et l’avantage en nature doit être évalué à 5,50 euros (valeur au 1er janvier 2026).",
      "E. Salariés des hôtels, cafés et restaurants",
      "Pour les salariés et les titulaires d’un mandat social relevant des conventions collectives nationales des hôtels-cafés-restaurants, de restauration des collectivités, de la restauration rapide, des chaînes de cafétérias et assimilés et des casinos, lorsque l’employeur a l’obligation de fournir gratuitement la nourriture, la valeur de l'avantage en nature est fixée à :",
-     "2 fois le minimum garanti soit 8,70 € au 1er juin 2026 par journée,",
-     "1 fois le minimum garanti soit 4,35 euros au 1er juin 2026 pour un repas.",
+     "2 fois le minimum garanti soit 8,78 € au 1er décembre 2026 par journée,",
+     "1 fois le minimum garanti soit 4,39 € au 1er décembre 2026 pour un repas.",
      "Ces valeurs sont indexées sur l’évolution du salaire minimum de croissance et arrondies à la dizaine de centimes d’euro la plus proche.",
      "Article L. 3231-9 , D.3231-10 du code du travail , arrêté du 28 avril 2003",
      "Chapitre 3 - Avantage en nature sous forme de mise à disposition d’un logement",
@@ -3104,7 +3106,7 @@
      "Article R.111-1 du code de la construction et de l’habitation",
      "L’avantage logement est évalué par semaine ou par mois. Selon l’article 2 de l’arrêté du 25 février 2025, l’évaluation par semaine ou par mois s’entend des semaines ou mois complets, quel que soit le nombre de jours ouvrables qu’ils contiennent. Toute semaine incomplète doit être comptabilisée comme une semaine entière. En cas de mois incomplet, c’est le nombre de semaines qui est pris en compte, dans la limite de 4."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/frais-professionnels.html": {
@@ -3242,12 +3244,12 @@
      "Le régime social des frais de repas des salariés en mission dans l’entreprise cliente est, dans ce cas, celui applicable aux salariés sédentaires.",
      "ETT : Cour de cassation, chambre sociale, 6 mai 1985, Sté Soloprest c/Urssaf de Meurthe et Moselle, n°83-15748 , SSII : Cour de cassation, 2ème chambre civile, 21 février 2008, Urssaf de Lyon c/Société Altran Technologie, n°07-12230"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/exoneration-contrat-dapprentissa.html": {
     "titre": "Exonération contrat d'apprentissage",
-    "empreinte": "5538fa736de797ce",
+    "empreinte": "c08eedcc4203f98d",
     "paragraphes": [
      "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
      "Exonération contrat d'apprentissage",
@@ -3306,7 +3308,7 @@
      "La rémunération mensuelle brute correspond au montant des revenus d'activité versés à l’apprenti au titre du mois civil tels qu'ils sont pris en compte pour la détermination de l'assiette des cotisations définie aux articles L. 242-1 du code de la sécurité sociale et L. 741-10 du code rural et de la pêche maritime.",
      "Les heures rémunérées correspondent à celles rémunérées au cours du mois, quelle qu’en soit la nature, qu’elles correspondent à du temps de travail effectif ou non.",
      "Un employeur de moins de 50 salariés se situe à Montélimar, il applique un taux de versement mobilité de 0,80 % (valeur 2026) et a adhéré à l’assurance chômage.",
-     "Il embauche un apprenti payé 61 % du SMIC, soit 1 139 € de rémunération mensuelle brute (valeur au 1er juin 2026). Le montant de l’exonération sera alors égal à l’intégralité du montant dû soit 1 139 x 34,426 % (T), soit un montant de 392,11 €.",
+     "Il embauche un apprenti payé 61 % du SMIC, soit 1 157 € de rémunération mensuelle brute (valeur au 1er décembre 2026). Le montant de l’exonération sera alors égal à l’intégralité du montant dû soit 1 157 x 34,426 % (T), soit un montant de 398,31 €.",
      "C - Règles d'articulation et de cumul",
      "L’exonération de cotisations patronales est cumulable avec toute autre mesure d’exonération à la condition que celle-ci ne fasse pas l’objet elle-même d’une règle de non cumul. Le dispositif est cumulable avec les réductions du taux de la cotisation d’assurance maladie ou du taux de la cotisation d’allocations familiales.",
      "Comme pour l'ensemble des salariés, le bénéfice de la déduction forfaitaire spécifique pour frais professionnels est conditionné au respect de l'assiette minimum des cotisations pour les apprentis (voir rubrique Remboursements de frais professionnels ).",
@@ -3316,9 +3318,9 @@
      "L’apprenti est exonéré de la totalité des cotisations salariales d'origine légale et conventionnelle dans la limite de 50 % du SMIC.",
      "L’exonération couvre l’ensemble des cotisations salariales de retraite complémentaire, quel que soit leur niveau, y compris les cotisations salariales calculées au taux supplémentaire conventionnel.",
      "L’exonération de cotisations salariales n’intègre pas les cotisations et contributions au titre de la prévoyance et de l’Association pour l’emploi des cadres (APEC), ni au titre de la complémentaire santé, les accords de prévoyance et de mutuelle.",
-     "Par ailleurs, la fraction de la rémunération de l’apprenti supérieure à 50 % du SMIC est assujettie à la CSG et à la CRDS, après application de l’abattement de 1,75 % pour frais professionnels. La rémunération à prendre en compte pour vérifier le dépassement du seuil de 50 % du SMIC (valeur au 1er juin 2026) correspond à l'assiette des cotisations définie aux articles L. 242-1 du code de la sécurité sociale et L. 741-10 du code rural et de la pêche maritime (voir le B de la section 1 du chapitre 2 de la rubrique Assiette générale ).",
-     "Un employeur embauche un apprenti à compter du 1er juin 2026. Il est rémunéré 1 200 € par mois et ne perçoit ni participation ni intéressement. Sa rémunération excède donc de 266 € le plafond de 50 % du SMIC (934 € en valeur au 1er juin 2026).",
-     "L’assiette de cotisations sociales correspond donc à 266 € (1200-934 = 266) et celle de CSG-CRDS à 261 € ((1200-934) * 98,25 %). En appliquant le taux de CSG-CRDS de 9,7 %, le montant dû est donc de 25 € (9,7% * 261).",
+     "Par ailleurs, la fraction de la rémunération de l’apprenti supérieure à 50 % du SMIC est assujettie à la CSG et à la CRDS, après application de l’abattement de 1,75 % pour frais professionnels. La rémunération à prendre en compte pour vérifier le dépassement du seuil de 50 % du SMIC (valeur au 1er décembre 2026) correspond à l'assiette des cotisations définie aux articles L. 242-1 du code de la sécurité sociale et L. 741-10 du code rural et de la pêche maritime (voir le B de la section 1 du chapitre 2 de la rubrique Assiette générale ).",
+     "Un employeur embauche un apprenti à compter du 1er décembre 2026. Il est rémunéré 1 200 € par mois et ne perçoit ni participation ni intéressement. Sa rémunération excède donc de 266 € le plafond de 50 % du SMIC (949 € en valeur au 1er décembre 2026).",
+     "L’assiette de cotisations sociales correspond donc à 251 € (1 200 - 949 = 251) et celle de CSG-CRDS à 247 € ((1 200 - 949) * 98,25 %). En appliquant le taux de CSG-CRDS de 9,7 %, le montant dû est donc de 24 € (9,7% * 247).",
      "Pour les apprentis ayant conclu un contrat d’apprentissage avec leur employeur dont le premier jour d’exécution a lieu avant le 1er mars 2025 :",
      "Une exonération de la totalité des cotisations salariales d'origine légale et conventionnelle s’applique à leur rémunération dans la limite de 79 % du SMIC ;",
      "La totalité de leur rémunération est exclue de l'assiette de la CSG et de la CRDS.",
@@ -3334,18 +3336,18 @@
      "En cas d’absence de l’apprenti ou de temps partiel, le plafond de l’exonération n’est pas modifié.",
      "Le plafond est modifié en cas d’embauche ou de fin de contrat de l’apprenti en cours de mois. La proratisation du plafond se calcule selon la formule suivante :",
      "SMIC mensuel x 50 % x (nombre de jours de la période d'emploi / nombre de jours calendaires du mois).",
-     "Un apprenti, embauché à compter du 1er juin 2026, est rémunéré 1 100 € par mois, dont 1 000 € de rémunération de base et 100 € de prime. Il n’effectue aucune heure supplémentaire et son contrat de travail s’achève le 15 juillet. Si sa rémunération de base lors de ce mois est de 500 € et qu’il ne touche pas de prime, le plafond au-delà duquel l’exonération des cotisations salariales ne s’applique plus est égal pour ce mois à (SMIC mensuel x 50 %) x (15 / 31).",
+     "Un apprenti, embauché à compter du 1er décembre 2026, est rémunéré 1 100 € par mois, dont 1 000 € de rémunération de base et 100 € de prime. Il n’effectue aucune heure supplémentaire et son contrat de travail s’achève le 15 juillet. Si sa rémunération de base lors de ce mois est de 500 € et qu’il ne touche pas de prime, le plafond au-delà duquel l’exonération des cotisations salariales ne s’applique plus est égal pour ce mois à (SMIC mensuel x 50 %) x (15 / 31).",
      "Article L.6243-2 du code du travail , article D.6243-5 du code du travail",
      "Section 3 - Calcul de l'exonération",
      "Le montant de l’exonération est calculé par apprenti. La fraction de la rémunération de l’apprenti qui est inférieure ou égale à 50 % du SMIC est exonérée des cotisations salariales d'origine légale et conventionnelle.",
-     "Pour un apprenti payé 49 % du SMIC, soit 915 € (valeur au 1er juin 2026) de rémunération mensuelle brute par une entreprise de moins de 50 salariés, l’exonération de cotisations salariales sera appliquée sur la totalité de sa rémunération et le calcul de l’exonération sera donc égal à 915 x 11,31 %.",
+     "Pour un apprenti payé 49 % du SMIC, soit 930 € (valeur au 1er décembre 2026) de rémunération mensuelle brute par une entreprise de moins de 50 salariés, l’exonération de cotisations salariales sera appliquée sur la totalité de sa rémunération et le calcul de l’exonération sera donc égal à 930 x 11,31 %.",
      "Section 4 - Règles d'articulation et de cumul",
      "L’exonération de cotisations salariales, de CSG et de CRDS est cumulable avec la réduction de cotisations salariales sur les heures supplémentaires selon les modalités définies à l’article L. 241-17 du code de la sécurité sociale.",
      "Pour les apprentis dont la part de rémunération inférieure ou égale à 50 % du SMIC est déjà exonérée de l’ensemble des cotisations salariales, la réduction au titre des heures supplémentaires ou complémentaires ne s’applique que sur la part de la rémunération supérieure à ce plafond, à proportion de la part de la rémunération due au titre de ces heures supplémentaires dans le total de la rémunération.(voir la rubrique Exonérations heures supplémentaires et complémentaires )",
-     "En 2026, pour un apprenti rémunéré mensuellement à hauteur de 1 652,46 € dont 114,11 € sont liés à la réalisation de 9 heures supplémentaires (majorées au taux légal de 25 %), la rémunération de ces heures représente 114,11 € / 1 652,46 € = 6,91 % de la rémunération totale de ce mois et cette rémunération excède de 718,46 € le plafond de 50 % du SMIC (934 € au 1er juin 2026). La réduction ne s’appliquera donc que sur 6,91 % de la rémunération excédant 50 % du SMIC, soit 49,65 €.",
+     "En 2026, pour un apprenti rémunéré mensuellement à hauteur de 1 652,46 € dont 114,11 € sont liés à la réalisation de 9 heures supplémentaires (majorées au taux légal de 25 %), la rémunération de ces heures représente 114,11 € / 1 652,46 € = 6,91 % de la rémunération totale de ce mois et cette rémunération excède de 703,46 € le plafond de 50 % du SMIC (949 € au 1er décembre 2026). La réduction ne s’appliquera donc que sur 6,91 % de la rémunération excédant 50 % du SMIC, soit 48,61 €.",
      "Ces dispositifs sont cumulables également avec les autres dispositifs de soutien à l’apprentissage, tels que l’aide unique à l’embauche ou l’exonération d’impôt sur le revenu à hauteur du montant du SMIC annuel."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/exonerations-aide-a-domicile.html": {
@@ -3516,12 +3518,12 @@
      "et à l’exclusion de la rémunération afférente aux autres activités (hors champ de l’aide à domicile telles que les tâches administratives).",
      "Le nombre d'heures d’aide à domicile effectuées auprès d'un public dit « fragile » correspond à l'ensemble des heures d’aide à domicile effectuées auprès des publics entrant dans le champ d'application de l'exonération aide à domicile mentionnés au C de la section 2 du chapitre 1."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/exonerations/jeunes-entreprises-innovantes.html": {
     "titre": "Jeunes entreprises innovantes",
-    "empreinte": "2ae0b88b749dd662",
+    "empreinte": "cccfac329b6527d9",
     "paragraphes": [
      "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
      "ADMINISTRATION FISCALE 280",
@@ -3625,10 +3627,10 @@
      "Section 3 - Modalités de calcul du nombre d’heures rémunérées pour la détermination du plafond mensuel de l’exonération",
      "L’assiette de calcul s'entend de la rémunération versée au salarié éligible, proratisée en fonction de la durée de travail prévue par son contrat.",
      "Un salarié a effectué 151,67 heures rémunérées au cours du mois. La limite d’exonération pour ce salarié est ainsi déterminée : SMIC horaire x 4,5 x nombre d’heures rémunérées soit :",
-     "12,31 € x 4,5 x 151,67 h = 8 401,76 € (valeur au 1er juin 2026)",
+     "12,51 € x 4,5 x 151,67 h = 8 538,26 € (valeur au 1er décembre 2026)",
      "L’exonération peut être appliquée à la part de rémunération du salarié éligible inférieure à ce plafond.",
      "Un salarié a effectué 75,84 heures rémunérées au cours du mois. La limite d’exonération pour ce salarié est ainsi déterminée : SMIC horaire x 4,5 x nombre d’heures rémunérées soit :",
-     "12,31 € x 4,5 x 75,84 h = 4 201,16 € (valeur au 1er juin 2026)",
+     "12,51 € x 4,5 x 75,84 h = 4 269,41 € (valeur au 1er décembre 2026 )",
      "L’exonération peut être appliquée à la part de rémunération du salarié éligible inférieure à ce plafond.",
      "En cas de suspension du contrat de travail avec maintien total ou partiel de la rémunération par l’employeur, le nombre d’heures rémunérées prises en compte pour l’exonération au titre de ce mois est égal au produit de la durée de travail que le salarié aurait effectuée s’il avait continué de travailler par un coefficient égal au rapport entre la rémunération du mois soumise à cotisations demeurant à la charge de l’employeur et la rémunération soumise à cotisations qui aurait été versée si le contrat de travail avait continué à être exécuté.",
      "Décret n°2004-581 du 21 juin 2004 – Article 2-2",
@@ -3654,12 +3656,11 @@
      "Si la rémunération du mandataire est supérieure ou égale à cette rémunération de référence, le nombre d’heures rémunérées à prendre en compte est égal à la durée collective du travail mensuelle applicable dans l’établissement ou la partie d’établissement où il est rattaché.",
      "Si la rémunération est inférieure à cette rémunération de référence, le nombre d’heures déterminé selon les mêmes modalités est réduit selon le rapport entre la rémunération versée et cette rémunération de référence.",
      "Dans une entreprise, la durée collective de travail est égale à 36 heures hebdomadaires.",
-     "La rémunération mensuelle de référence dans cette entreprise est égale, au 1er juin 2026, à :",
-     "12,31 € x 36 h x 52/12 = 1 920,36 €",
-     "Si le mandataire est rémunéré 3 000 € sur le mois, soit une rémunération supérieure ou égale à la rémunération de référence, le nombre d’heures pris en compte pour le calcul de l’exonération est égal à :",
-     "36 h x 52/12 = 156 heures"
+     "La rémunération mensuelle de référence dans cette entreprise est égale, au 1er décembre 2026, à :",
+     "12,51 € x 36 h x 52/12 = 1 951,56 €",
+     "Si le mandataire est rémunéré 3 000 € sur le mois, soit une rémunération supérieure ou égale à la rémunération de référence, le nombre d’heures pris en compte pour le calcul de l’exonération est égal à :"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/exonerations/exoneration-stagiaires.html": {
@@ -3772,7 +3773,7 @@
      "• à la contribution au versement mobilité.",
      "Arrêté du 24 janvier 1980 relatif aux cotisations forfaitaires de sécurité sociale dues pour les stagiaires de la formation professionnelle continue non rémunérés ou rémunérés par l'Etat"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/rescrits/effectif.html": {
@@ -3781,7 +3782,7 @@
     "paragraphes": [
      "Les vendeurs à domicile indépendants (VDI) sont-ils pris en compte dans l’effectif d’assujettissement au versement mobilité ? Leurs rémunérations sont-elles à prendre en compte dans l’assiette du versement mobilité dès lors que le seuil d’assujettissement d’au moins 11 salariés est atteint ?"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/exoneration-stagiaires.html": {
@@ -3894,7 +3895,7 @@
      "• à la contribution au versement mobilité.",
      "Arrêté du 24 janvier 1980 relatif aux cotisations forfaitaires de sécurité sociale dues pour les stagiaires de la formation professionnelle continue non rémunérés ou rémunérés par l'Etat"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/indemnites-de-rupture.html": {
@@ -4083,7 +4084,7 @@
      "La part non imposable de l’indemnité (50 000 €) est inférieure au plafonnement de l’exonération sociale de 2 PASS (le montant des 2 PASS étant de 48 060 € x 2 = 96 120 €, en retenant un montant du PASS 2026 de 48 060 €).",
      "La limite maximale d’exclusion de l’assiette des cotisations de sécurité sociale de 2 PASS n’étant pas atteinte, l’indemnité contractuelle de licenciement sera exonérée à hauteur de la part non imposable, soit à concurrence de 50 000 €."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/rescrits/frais-professionnels.html": {
@@ -4095,12 +4096,12 @@
      "La déduction forfaitaire spécifique (DFS) est-elle cumulable avec l’indemnité de transport prévue par une convention collective nationale (CCN), y compris pour sa fraction excédant la limite de 4 euros ?",
      "Les salariés mis à disposition par une entreprise peuvent-ils bénéficier du remboursement de leurs frais de repas lorsqu’ils travaillent au sein de l’entreprise utilisatrice ?"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/avantages-en-nature.html": {
     "titre": "Avantages en nature",
-    "empreinte": "53009f78c0f1fa0f",
+    "empreinte": "bb04b24b94e61548",
     "paragraphes": [
      "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
      "BORNE DE RECHARGE ELECTRIQUE 930",
@@ -4210,13 +4211,13 @@
      "Dans le cas d’espèce, l’employeur n’a pas à verser d’indemnité compensatrice de nourriture à un apprenti lorsqu’il est en période de formation au CFA. En revanche, puisque le temps consacré par l'apprenti à la formation dispensée dans les CFA est compris dans l'horaire de travail (hors modules complémentaires auxquels l’apprenti s’inscrit librement), l’apprenti qui se rend au CFA pour participer à des sessions de formation prévues au cycle de formation, peut être considéré en situation de déplacement professionnel dès lors qu’il est empêché de regagner sa résidence ou son lieu habituel de travail pour le repas. Il peut donc bénéficier d’un remboursement de frais de nourriture exclu de l’assiette des cotisations et contributions sociales dans les limites fixées par l’arrêté du 4 septembre 2025.",
      "Cour de Cassation - 2ème chambre civile - 10/10/2013 Centre hospitalier général de Longjumeau c/Urssaf de Paris",
      "D. Personnes handicapées accueillies dans des établissements et services d’aide par le travail (ESAT)",
-     "Les personnes handicapées accueillies dans des établissements et services d’aide par le travail (ESAT) sont susceptibles d’être redevables d’une participation pour le financement des repas que les ESAT leur fournissent dont le montant est fixé par l’arrêté du 13 juillet 1978 à une fois le revenu minimum garanti soit 4,35 euros à compter du 1er juin 2026.",
+     "Les personnes handicapées accueillies dans des établissements et services d’aide par le travail (ESAT) sont susceptibles d’être redevables d’une participation pour le financement des repas que les ESAT leur fournissent dont le montant est fixé par l’arrêté du 13 juillet 1978 à une fois le revenu minimum garanti soit 4,39 euros à compter du 1er décembre 2026.",
      "Lorsque l’intéressé nourri en cantine paie cette participation, aucun avantage en nature ne doit être réintégré puisque sa participation est au moins égale à la moitié du forfait (soit 2,75 euros au 1er janvier 2026), soit le niveau permettant d’appliquer la tolérance décrite au B de la section 2 du présent chapitre.",
      "En revanche, lorsque l’intéressé ne participe pas au financement de l’avantage dont il bénéficie, il est considéré comme étant nourri gratuitement et l’avantage en nature doit être évalué à 5,50 euros (valeur au 1er janvier 2026).",
      "E. Salariés des hôtels, cafés et restaurants",
      "Pour les salariés et les titulaires d’un mandat social relevant des conventions collectives nationales des hôtels-cafés-restaurants, de restauration des collectivités, de la restauration rapide, des chaînes de cafétérias et assimilés et des casinos, lorsque l’employeur a l’obligation de fournir gratuitement la nourriture, la valeur de l'avantage en nature est fixée à :",
-     "2 fois le minimum garanti soit 8,70 € au 1er juin 2026 par journée,",
-     "1 fois le minimum garanti soit 4,35 euros au 1er juin 2026 pour un repas.",
+     "2 fois le minimum garanti soit 8,78 € au 1er décembre 2026 par journée,",
+     "1 fois le minimum garanti soit 4,39 € au 1er décembre 2026 pour un repas.",
      "Ces valeurs sont indexées sur l’évolution du salaire minimum de croissance et arrondies à la dizaine de centimes d’euro la plus proche.",
      "Article L. 3231-9 , D.3231-10 du code du travail , arrêté du 28 avril 2003",
      "Chapitre 3 - Avantage en nature sous forme de mise à disposition d’un logement",
@@ -4248,7 +4249,7 @@
      "Article R.111-1 du code de la construction et de l’habitation",
      "L’avantage logement est évalué par semaine ou par mois. Selon l’article 2 de l’arrêté du 25 février 2025, l’évaluation par semaine ou par mois s’entend des semaines ou mois complets, quel que soit le nombre de jours ouvrables qu’ils contiennent. Toute semaine incomplète doit être comptabilisée comme une semaine entière. En cas de mois incomplet, c’est le nombre de semaines qui est pris en compte, dans la limite de 4."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/bulletin-de-paie/regles-generales-relatives-au-bu.html": {
@@ -4378,12 +4379,12 @@
      "22. Comment renseigner le montant des rémunérations des heures supplémentaires nettes en cas de dépassement du plafond d’exonération en cours de mois ?",
      "Pour le cas de personnel rémunéré bénéficiant sur le même mois d’heures supplémentaires et/ou complémentaires exonérées et non exonérées, il convient de ventiler sur le bulletin de paie chacune des parts dans les rubriques « montant net imposable » pour le montant des heures non exonérées et « montant net des HC/HS/RTT exonérées » pour la seule part du montant des heures exonérées."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/exonerations-zonees.html": {
     "titre": "Exonérations zonées",
-    "empreinte": "0199d2e56c9f3645",
+    "empreinte": "168d9f3fa6d6df20",
     "paragraphes": [
      "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
      "ACTIVITES SOCIALES ET CULTURELLES [ASC] 330",
@@ -4552,12 +4553,12 @@
      "La rémunération mensuelle brute correspond au montant des revenus d'activité versés au salarié au titre du mois civil tels qu'ils sont pris en compte pour la détermination de l'assiette des cotisations définie aux articles L. 242-1 du code de la sécurité sociale et L. 741-10 du code rural et de la pêche maritime .",
      "Les heures rémunérées correspondent à celles rémunérées au cours du mois, quelle qu’en soit la nature, qu’elles correspondent à du temps de travail effectif ou non.",
      "Le résultat obtenu par application de cette formule est arrondi à trois décimales, au millième le plus proche. S'il est supérieur à T, il est pris en compte pour une valeur égale à T.",
-     "Pour un salarié rémunéré au niveau du salaire horaire minimum de croissance majoré de 100 % (24,62 € au 1er juin 2026), le coefficient de réduction est égal à : (21,11 % / 0,9) x (2,4 x ((1,5 x 12,31 x 151,67) / (24,62 x 151,67)) -1,5) = 7,04 %.",
+     "Pour un salarié rémunéré au niveau du salaire horaire minimum de croissance majoré de 100 % (25,02 € au 1er décembre 2026) , le coefficient de réduction est égal à : (21,11 % / 0,9) x (2,4 x ((1,5 x 12,51 x 151,67) / (25,02 x 151,67)) -1,5) = 7,04 %.",
      "Article 6 du décret n° 97-127 du 12 février 1997 , Article L. 241-15 du code de la sécurité sociale",
      "Pour les salariés dont la rémunération n’est pas déterminée selon un nombre d’heures, des modalités de reconstitution des heures rémunérées sont prévues à l’article D. 241-27 du code de la sécurité sociale . Sont concernés :",
      "les salariés titulaires d’une convention individuelle de forfait en jours sur l’année : le nombre d’heures rémunérées au cours du mois est égal au produit de la durée légale de travail calculée sur le mois par le rapport entre le nombre de jours prévus au forfait du salarié et 218 jours ;"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/epargne-salariale.html": {
@@ -4684,7 +4685,7 @@
      "Si une entreprise verse une prime à la fois aux salariés dont la rémunération est inférieure à 3 SMIC et aux salariés dont la rémunération est supérieure ou égale à 3 SMIC :",
      "Pour tous les salariés, la prime bénéficie, à compter du 1er juillet 2022, des exonérations précisées au A de la présente section,"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/exonerations/Article L. 541-1 du code de l’action sociale et des familles": {
@@ -4694,7 +4695,7 @@
      "Le fichier que vous avez demandé est introuvable sur ce serveur.",
      "Cliquez ici pour revenir à la page d'accueil : Page d'accueil"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/exonerations/'+data.fiches.valeurs[i].url+'": {
@@ -4704,7 +4705,7 @@
      "Le fichier que vous avez demandé est introuvable sur ce serveur.",
      "Cliquez ici pour revenir à la page d'accueil : Page d'accueil"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/rescrits/avantages-en-nature/autres-avantages-en-nature.html": {
@@ -4716,7 +4717,7 @@
      "Dans une entreprise de travail temporaire, est-il possible d’exclure les intérimaires du bénéfice de l’avantage sport en entreprise ?",
      "L'octroi par l'employeur d'un budget de 50 € par salarié et par an, pour l'organisation de moments conviviaux internes à l’entreprise peut-il être considéré comme un avantage en nature à assujettir à cotisations et contributions sociales ?"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/Article L. 541-1 du code de l’action sociale et des familles": {
@@ -4726,7 +4727,7 @@
      "Le fichier que vous avez demandé est introuvable sur ce serveur.",
      "Cliquez ici pour revenir à la page d'accueil : Page d'accueil"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/regles-dassujettissement/'+data.fiches.valeurs[i].url+'": {
@@ -4736,7 +4737,7 @@
      "Le fichier que vous avez demandé est introuvable sur ce serveur.",
      "Cliquez ici pour revenir à la page d'accueil : Page d'accueil"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/exonerations/Article L. 245-3 du code de l’action sociale et des familles": {
@@ -4746,7 +4747,7 @@
      "Le fichier que vous avez demandé est introuvable sur ce serveur.",
      "Cliquez ici pour revenir à la page d'accueil : Page d'accueil"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/Article L. 245-3 du code de l’action sociale et des familles": {
@@ -4756,7 +4757,7 @@
      "Le fichier que vous avez demandé est introuvable sur ce serveur.",
      "Cliquez ici pour revenir à la page d'accueil : Page d'accueil"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/rescrits/frais-professionnels/boss-res-000002.html": {
@@ -4769,7 +4770,7 @@
      "Les ouvriers des entreprises de nettoyage de locaux ont été admis par tolérance dans le champ de la DFS applicable aux ouvriers du bâtiment. La tolérance étant d’application stricte, les salariés occupés à l'entretien des espaces verts ne sont pas éligibles à la DFS, ces derniers n’exerçant pas une activité de nettoyage de locaux",
      "Le rescrit BOSS-RES-000003 est intégré à la rubrique \" Frais professionnels \"."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/'+data.fiches.valeurs[i].url+'": {
@@ -4779,7 +4780,7 @@
      "Le fichier que vous avez demandé est introuvable sur ce serveur.",
      "Cliquez ici pour revenir à la page d'accueil : Page d'accueil"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/rescrits/effectif/boss-res-000006.html": {
@@ -4790,7 +4791,7 @@
      "Les VDI sont exclus du décompte de l'effectif puisqu'ils ne sont pas titulaires d'un contrat de travail. En revanche, leurs rémunérations sont incluses dans l'assiette du versement mobilité dans les conditions de droit commun dès lors que le seuil d'assujettissement est atteint sur la zone.",
      "Le rescrit BOSS-RES-000006 est intégré à la rubrique \" Effectif \"."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/rescrits/'+data.fiches.valeurs[i].url+'": {
@@ -4800,7 +4801,7 @@
      "Le fichier que vous avez demandé est introuvable sur ce serveur.",
      "Cliquez ici pour revenir à la page d'accueil : Page d'accueil"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/files/Avantages en nature/2024 Modèle dattestation micro-crèches.docx": {
@@ -4810,7 +4811,7 @@
      "Le fichier que vous avez demandé est introuvable sur ce serveur.",
      "Cliquez ici pour revenir à la page d'accueil : Page d'accueil"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/avantages-en-nature-et-frais-pro/'+data.fiches.valeurs[i].url+'": {
@@ -4820,7 +4821,7 @@
      "Le fichier que vous avez demandé est introuvable sur ce serveur.",
      "Cliquez ici pour revenir à la page d'accueil : Page d'accueil"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/rescrits/impatries/boss-res-000009.html": {
@@ -4830,17 +4831,17 @@
      "S’agissant du versement par l’employeur de la contribution minimale de 20 000 € par an sur des produits d’assurance vieillesse français ou étrangers, comment s’apprécie la durée d’un an ?",
      "La condition relative au versement de la contribution annuelle minimale est vérifiée pour chaque année civile. La proratisation du montant de la contribution annuelle est admise lorsqu’un salarié arrive en cours d’année."
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/rescrits/avantages-en-nature/nourriture.html": {
     "titre": "Nourriture",
-    "empreinte": "9299875d25e4131d",
+    "empreinte": "acf135f07bbddbb8",
     "paragraphes": [
-     "Les salariés mis à disposition par une entreprise peuvent-ils bénéficier d’une prise en charge de leurs frais de repas lorsqu’ils travaillent au sein de l’entreprise utilisatrice ?",
-     "L’apprenti d’une entreprise qui relève de la convention collective nationale (CCN) des HCR doit-il percevoir une indemnité compensatrice de nourriture durant les périodes de formation au CFA ?"
+     "L’apprenti d’une entreprise qui relève de la convention collective nationale (CCN) des HCR doit-il percevoir une indemnité compensatrice de nourriture durant les périodes de formation au CFA ?",
+     "Les salariés mis à disposition par une entreprise peuvent-ils bénéficier d’une prise en charge de leurs frais de repas lorsqu’ils travaillent au sein de l’entreprise utilisatrice ?"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    },
    "https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/'+data.fiches.valeurs[i].url+'": {
@@ -4850,14 +4851,14 @@
      "Le fichier que vous avez demandé est introuvable sur ce serveur.",
      "Cliquez ici pour revenir à la page d'accueil : Page d'accueil"
     ],
-    "vu_le": "2026-12-03",
+    "vu_le": "2026-12-07",
     "format": "html"
    }
   },
   "echecs": 1,
-  "capture_empreinte": "e6793f4501924981",
-  "capture_recue": "2026-11-30",
-  "dernier": "2026-12-03"
+  "capture_empreinte": "db895ac3f2f0ca3c",
+  "capture_recue": "2026-12-07",
+  "dernier": "2026-12-07"
  },
  "parlement": {
   "vus": {
@@ -5507,28 +5508,148 @@
    "https://www.assemblee-nationale.fr/17/europe/resolutions/ppe3473.asp": "2026-12-03",
    "https://www.assemblee-nationale.fr/17/ta/ta0386.asp": "2026-12-03",
    "https://www.assemblee-nationale.fr/17/propositions/pion3504.asp": "2026-12-03",
-   "https://www.assemblee-nationale.fr/17/ta/ta0383.asp": "2026-12-03"
+   "https://www.assemblee-nationale.fr/17/ta/ta0383.asp": "2026-12-03",
+   "http://www.senat.fr/leg/ppl26-237.html": "2026-12-07",
+   "http://www.senat.fr/leg/ppl26-181.html": "2026-12-07",
+   "http://www.senat.fr/leg/ppl26-201.html": "2026-12-07",
+   "http://www.senat.fr/leg/ppl26-209.html": "2026-12-07",
+   "http://www.senat.fr/leg/ppl26-208.html": "2026-12-07",
+   "http://www.senat.fr/leg/ppl26-220.html": "2026-12-07",
+   "http://www.senat.fr/leg/ppl26-215.html": "2026-12-07",
+   "http://www.senat.fr/leg/pjl26-228.html": "2026-12-07",
+   "http://www.senat.fr/leg/pjl26-225.html": "2026-12-07",
+   "http://www.senat.fr/rap/l26-194/l26-194.html": "2026-12-07",
+   "https://www.assemblee-nationale.fr/17/rapports/r3556.asp": "2026-12-07",
+   "https://www.assemblee-nationale.fr/17/propositions/pion2454.asp": "2026-12-07",
+   "https://www.assemblee-nationale.fr/17/rapports/r3541.asp": "2026-12-07",
+   "https://www.assemblee-nationale.fr/17/ta/ta0385.asp": "2026-12-07",
+   "https://www.assemblee-nationale.fr/17/ta/ta0384.asp": "2026-12-07",
+   "https://www.assemblee-nationale.fr/17/cr-soc/26-27/c2627035.asp": "2026-12-07",
+   "https://www.assemblee-nationale.fr/17/cr-soc/26-27/c2627033.asp": "2026-12-07",
+   "https://www.assemblee-nationale.fr/17/cr-soc/26-27/c2627032.asp": "2026-12-07",
+   "https://www.assemblee-nationale.fr/17/cr-soc/26-27/c2627031.asp": "2026-12-07",
+   "https://www.assemblee-nationale.fr/17/cr-soc/26-27/c2627030.asp": "2026-12-07"
   },
   "flux": {
    "https://www.senat.fr/rss/textes.rss": {
     "echecs": 0,
-    "lu": "2026-12-03"
+    "lu": "2026-12-07"
    },
    "https://www.senat.fr/themes/rss/therss20.rss": {
     "echecs": 0,
-    "lu": "2026-12-03"
+    "lu": "2026-12-07"
    },
    "https://www2.assemblee-nationale.fr/feeds/detail/documents-parlementaires": {
     "echecs": 0,
-    "lu": "2026-12-03"
+    "lu": "2026-12-07"
    },
    "https://www2.assemblee-nationale.fr/feeds/detail/ID_420120/(type)/instance": {
     "echecs": 0,
-    "lu": "2026-12-03"
+    "lu": "2026-12-07"
    }
   }
  },
  "detectes": [
+  {
+   "categorie": "boss-modifie",
+   "gravite": "haute",
+   "titre": "BOSS — Toutes les actualités du Boss : 15 paragraphe(s) modifié(s)",
+   "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ Ce contenu fait l’objet d’une consultation publique. La date limite d’envoi des observations formulées dans le cadre de la phase de consultation est fixée le 17 mars 2026, date après laquelle la consultation publique sera close. Une version tenant compte, le cas échéant, de certaines observations…\n－ Sous cette réserve, le contenu de cette rubrique sera opposable à l’administration à compter du 4 mai 2026. À cette date, les circulaires dont les dispositions sont reprises ou modifiées par le Bulletin officiel de la sécurité sociale seront abrogées.\n－ Mise à jour au 1er janvier 2026 des données paramétriques\n－ Les rubriques suivantes ont été actualisées :\n－ • Contributions à la formation professionnelle et à l’apprentissage ,\n＋ Revalorisation du SMIC à compter du 1er décembre 2026\n＋ Le SMIC a été revalorisé de manière anticipée à hauteur de 1,6 % à compter du 1er décembre 2026, ce qui porte son montant horaire brut à 12,51 euros, et mensuel brut à 1 897,35 euros. A Mayotte, le montant horaire brut s’élève pour décembre 2026 à 9,71 euros et le montant mensuel brut à 1 472,68…\n＋ Par conséquent, les rubriques\n＋ Exonération aide à domicile,\n＋ Exonérations heures supplémentaires et complémentaires,\n(… 6 paragraphe(s) retiré(s), 9 ajouté(s) au total)",
+   "lien": "https://boss.gouv.fr/portail/accueil/actualites.html",
+   "date_texte": "2026-12-07",
+   "_id": "boss:https://boss.gouv.fr/portail/accueil/actualites.html:4d9b5ca30f7d465b",
+   "vu_le": "2026-12-07"
+  },
+  {
+   "categorie": "boss-modifie",
+   "gravite": "moyenne",
+   "titre": "BOSS — Exonérations zonées : 2 paragraphe(s) modifié(s)",
+   "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ Pour un salarié rémunéré au niveau du salaire horaire minimum de croissance majoré de 100 % (24,62 € au 1er juin 2026), le coefficient de réduction est égal à : (21,11 % / 0,9) x (2,4 x ((1,5 x 12,31 x 151,67) / (24,62 x 151,67)) -1,5) = 7,04 %.\n＋ Pour un salarié rémunéré au niveau du salaire horaire minimum de croissance majoré de 100 % (25,02 € au 1er décembre 2026) , le coefficient de réduction est égal à : (21,11 % / 0,9) x (2,4 x ((1,5 x 12,51 x 151,67) / (25,02 x 151,67)) -1,5) = 7,04 %.",
+   "lien": "https://boss.gouv.fr/portail/accueil/exonerations/exonerations-zonees.html",
+   "date_texte": "2026-12-07",
+   "_id": "boss:https://boss.gouv.fr/portail/accueil/exonerations/exonerations-zonees.html:168d9f3fa6d6df20",
+   "vu_le": "2026-12-07"
+  },
+  {
+   "categorie": "boss-modifie",
+   "gravite": "haute",
+   "titre": "BOSS — Exonération contrat d'apprentissage : 14 paragraphe(s) modifié(s)",
+   "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ Il embauche un apprenti payé 61 % du SMIC, soit 1 139 € de rémunération mensuelle brute (valeur au 1er juin 2026). Le montant de l’exonération sera alors égal à l’intégralité du montant dû soit 1 139 x 34,426 % (T), soit un montant de 392,11 €.\n－ Par ailleurs, la fraction de la rémunération de l’apprenti supérieure à 50 % du SMIC est assujettie à la CSG et à la CRDS, après application de l’abattement de 1,75 % pour frais professionnels. La rémunération à prendre en compte pour vérifier le dépassement du seuil de 50 % du SMIC (valeur au 1er…\n－ Un employeur embauche un apprenti à compter du 1er juin 2026. Il est rémunéré 1 200 € par mois et ne perçoit ni participation ni intéressement. Sa rémunération excède donc de 266 € le plafond de 50 % du SMIC (934 € en valeur au 1er juin 2026).\n－ L’assiette de cotisations sociales correspond donc à 266 € (1200-934 = 266) et celle de CSG-CRDS à 261 € ((1200-934) * 98,25 %). En appliquant le taux de CSG-CRDS de 9,7 %, le montant dû est donc de 25 € (9,7% * 261).\n－ Un apprenti, embauché à compter du 1er juin 2026, est rémunéré 1 100 € par mois, dont 1 000 € de rémunération de base et 100 € de prime. Il n’effectue aucune heure supplémentaire et son contrat de travail s’achève le 15 juillet. Si sa rémunération de base lors de ce mois est de 500 € et qu’il ne…\n＋ Il embauche un apprenti payé 61 % du SMIC, soit 1 157 € de rémunération mensuelle brute (valeur au 1er décembre 2026). Le montant de l’exonération sera alors égal à l’intégralité du montant dû soit 1 157 x 34,426 % (T), soit un montant de 398,31 €.\n＋ Par ailleurs, la fraction de la rémunération de l’apprenti supérieure à 50 % du SMIC est assujettie à la CSG et à la CRDS, après application de l’abattement de 1,75 % pour frais professionnels. La rémunération à prendre en compte pour vérifier le dépassement du seuil de 50 % du SMIC (valeur au 1er…\n＋ Un employeur embauche un apprenti à compter du 1er décembre 2026. Il est rémunéré 1 200 € par mois et ne perçoit ni participation ni intéressement. Sa rémunération excède donc de 266 € le plafond de 50 % du SMIC (949 € en valeur au 1er décembre 2026).\n＋ L’assiette de cotisations sociales correspond donc à 251 € (1 200 - 949 = 251) et celle de CSG-CRDS à 247 € ((1 200 - 949) * 98,25 %). En appliquant le taux de CSG-CRDS de 9,7 %, le montant dû est donc de 24 € (9,7% * 247).\n＋ Un apprenti, embauché à compter du 1er décembre 2026, est rémunéré 1 100 € par mois, dont 1 000 € de rémunération de base et 100 € de prime. Il n’effectue aucune heure supplémentaire et son contrat de travail s’achève le 15 juillet. Si sa rémunération de base lors de ce mois est de 500 € et qu’il…\n(… 7 paragraphe(s) retiré(s), 7 ajouté(s) au total)",
+   "lien": "https://boss.gouv.fr/portail/accueil/exonerations/exoneration-contrat-dapprentissa.html",
+   "date_texte": "2026-12-07",
+   "_id": "boss:https://boss.gouv.fr/portail/accueil/exonerations/exoneration-contrat-dapprentissa.html:c08eedcc4203f98d",
+   "vu_le": "2026-12-07"
+  },
+  {
+   "categorie": "boss-modifie",
+   "gravite": "haute",
+   "titre": "BOSS — Exonérations heures supplémentaires et complémentaires : 4 paragraphe(s) modifié(s)",
+   "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ Un apprenti conclut un contrat d'apprentissage qui débute le 1er juin 2026. Ce mois-ci, il est rémunéré 1 804,96 € dont 124,64 € sont liés à la réalisation de 9 heures supplémentaires faites sur le mois (majorées au taux légal de 25 %), la rémunération de ces heures représente 124,64 / 1 804,96 =…\n－ En juin 2026, pour un salarié cadre rémunéré 5 013,77 € sur ce mois, dont 346,22 € est lié à la réalisation de 9 heures supplémentaires (majorées au taux légal de 25 %), le montant des cotisations salariales sur l’ensemble de la rémunération est égal à 562,07 €, dont 458,57 € pour la part de la…\n＋ Un apprenti conclut un contrat d'apprentissage qui débute le 1er décembre 2026. Ce mois-ci, il est rémunéré 1 834,28 € dont 126,66 € sont liés à la réalisation de 9 heures supplémentaires faites sur le mois (majorées au taux légal de 25 %), la rémunération de ces heures représente 126,66 / 1 834,28…\n＋ En décembre 2026, pour un salarié cadre rémunéré 5 095,22 € sur ce mois, dont 351,84 € est lié à la réalisation de 9 heures supplémentaires (majorées au taux légal de 25 %), le montant des cotisations salariales sur l’ensemble de la rémunération est égal à 570,43 €, dont 458,57 € pour la part de la…",
+   "lien": "https://boss.gouv.fr/portail/accueil/exonerations/exonerations-heures-supplementai.html",
+   "date_texte": "2026-12-07",
+   "_id": "boss:https://boss.gouv.fr/portail/accueil/exonerations/exonerations-heures-supplementai.html:a6b443da3b524f60",
+   "vu_le": "2026-12-07"
+  },
+  {
+   "categorie": "boss-modifie",
+   "gravite": "haute",
+   "titre": "BOSS — Contributions servant au financement de la formation professionnelle et de l’apprentissage : 10 paragraphe(s) modifié(s)",
+   "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ Une entreprise soumise à l’impôt sur les sociétés emploie en juin 2026 :\n－ 1 apprenti âgé de 17 ans qui perçoit une rémunération à hauteur de 27 % du SMIC soit 504,10 € (valeur au 1er juin 2026),\n－ 1 stagiaire qui perçoit une gratification égale à 15 % du plafond horaire de la sécurité sociale (gratification légale), soit 659,44 € en juin 2026 pour 147 heures travaillées (valeur plafond 2026),\n－ 1 stagiaire qui perçoit une gratification égale à 20 % du plafond horaire de sécurité sociale (supérieure à la gratification légale), soit 879,26 € en juin 2026 pour 147 heures travaillées (valeur plafond 2026).\n－ Sur ce mois, la masse salariale brute de cette entreprise, laquelle inclut les rémunérations des salariés en CDI et de l’apprenti, ainsi que la gratification versée au second stagiaire pour sa part supérieure à 15 % du plafond horaire de la sécurité sociale est égale à 8 042,79 € et n’excède donc…\n＋ Une entreprise soumise à l’impôt sur les sociétés emploie en décembre 2026 :\n＋ 1 apprenti âgé de 17 ans qui perçoit une rémunération à hauteur de 27 % du SMIC soit 512,28 € (valeur au 1er décembre 2026),\n＋ 1 stagiaire qui perçoit une gratification égale à 15 % du plafond horaire de la sécurité sociale (gratification légale), soit 661,50 € en décembre 2026 pour 147 heures travaillées (valeur plafond 2026),\n＋ 1 stagiaire qui perçoit une gratification égale à 20 % du plafond horaire de sécurité sociale (supérieure à la gratification légale), soit 882 € en décembre 2026 pour 147 heures travaillées (valeur plafond 2026).\n＋ Sur ce mois, la masse salariale brute de cette entreprise, laquelle inclut les rémunérations des salariés en CDI et de l’apprenti, ainsi que la gratification versée au second stagiaire pour sa part supérieure à 15 % du plafond horaire de la sécurité sociale est égale à 6 732,78 € et n’excède donc…",
+   "lien": "https://boss.gouv.fr/portail/accueil/regles-dassujettissement/formationpro-apprentissage.html",
+   "date_texte": "2026-12-07",
+   "_id": "boss:https://boss.gouv.fr/portail/accueil/regles-dassujettissement/formationpro-apprentissage.html:1431bfed8e4b0883",
+   "vu_le": "2026-12-07"
+  },
+  {
+   "categorie": "boss-modifie",
+   "gravite": "haute",
+   "titre": "BOSS — Assiette générale : 8 paragraphe(s) modifié(s)",
+   "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ Un employeur embauche un apprenti à compter du 1er mars 2026. Il est rémunéré 1 200 € par mois. En septembre, il perçoit 500 € au titre de l’intéressement.\n－ Ce mois-ci ses éléments de rémunération pris en compte pour déterminer l’assiette de cotisations excèdent de 266 € le plafond de 50 % du SMIC (934 € en valeur au 1er juin 2026). Sa rémunération doit donc être assujettie à l’ensemble des prélèvements sociaux.\n－ L’assiette de cotisations sociales correspond à 266 € (1200 - 934 = 266).\n－ L’assiette de CSG-CRDS correspond à 761 € (1 200-934) * 98,25% + 500.\n＋ Un employeur embauche un apprenti à compter du 1er novembre 2026. Il est rémunéré 1 200 € par mois. En septembre, il perçoit 500 € au titre de l’intéressement.\n＋ Ce mois-ci ses éléments de rémunération pris en compte pour déterminer l’assiette de cotisations excèdent de 251 € le plafond de 50 % du SMIC (949 € en valeur au 1er décembre 2026). Sa rémunération doit donc être assujettie à l’ensemble des prélèvements sociaux.\n＋ L’assiette de cotisations sociales correspond à 251 € (1 200 - 949 = 251).\n＋ L’assiette de CSG-CRDS correspond à 747 € (1 200 - 949) * 98,25% + 500.",
+   "lien": "https://boss.gouv.fr/portail/accueil/regles-dassujettissement/assiette-generale.html",
+   "date_texte": "2026-12-07",
+   "_id": "boss:https://boss.gouv.fr/portail/accueil/regles-dassujettissement/assiette-generale.html:3e9230a8cc731cb5",
+   "vu_le": "2026-12-07"
+  },
+  {
+   "categorie": "boss-modifie",
+   "gravite": "moyenne",
+   "titre": "BOSS — Jeunes entreprises innovantes : 9 paragraphe(s) modifié(s)",
+   "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ 12,31 € x 4,5 x 151,67 h = 8 401,76 € (valeur au 1er juin 2026)\n－ 12,31 € x 4,5 x 75,84 h = 4 201,16 € (valeur au 1er juin 2026)\n－ La rémunération mensuelle de référence dans cette entreprise est égale, au 1er juin 2026, à :\n－ 12,31 € x 36 h x 52/12 = 1 920,36 €\n－ 36 h x 52/12 = 156 heures\n＋ 12,51 € x 4,5 x 151,67 h = 8 538,26 € (valeur au 1er décembre 2026)\n＋ 12,51 € x 4,5 x 75,84 h = 4 269,41 € (valeur au 1er décembre 2026 )\n＋ La rémunération mensuelle de référence dans cette entreprise est égale, au 1er décembre 2026, à :\n＋ 12,51 € x 36 h x 52/12 = 1 951,56 €",
+   "lien": "https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/jeunes-entreprises-innovantes.html",
+   "date_texte": "2026-12-07",
+   "_id": "boss:https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/jeunes-entreprises-innovantes.html:cccfac329b6527d9",
+   "vu_le": "2026-12-07"
+  },
+  {
+   "categorie": "boss-modifie",
+   "gravite": "moyenne",
+   "titre": "BOSS — Avantages en nature : 6 paragraphe(s) modifié(s)",
+   "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ Les personnes handicapées accueillies dans des établissements et services d’aide par le travail (ESAT) sont susceptibles d’être redevables d’une participation pour le financement des repas que les ESAT leur fournissent dont le montant est fixé par l’arrêté du 13 juillet 1978 à une fois le revenu…\n－ 2 fois le minimum garanti soit 8,70 € au 1er juin 2026 par journée,\n－ 1 fois le minimum garanti soit 4,35 euros au 1er juin 2026 pour un repas.\n＋ Les personnes handicapées accueillies dans des établissements et services d’aide par le travail (ESAT) sont susceptibles d’être redevables d’une participation pour le financement des repas que les ESAT leur fournissent dont le montant est fixé par l’arrêté du 13 juillet 1978 à une fois le revenu…\n＋ 2 fois le minimum garanti soit 8,78 € au 1er décembre 2026 par journée,\n＋ 1 fois le minimum garanti soit 4,39 € au 1er décembre 2026 pour un repas.",
+   "lien": "https://boss.gouv.fr/portail/accueil/avantages-en-nature-et-frais-pro/avantages-en-nature.html",
+   "date_texte": "2026-12-07",
+   "_id": "boss:https://boss.gouv.fr/portail/accueil/avantages-en-nature-et-frais-pro/avantages-en-nature.html:bb04b24b94e61548",
+   "vu_le": "2026-12-07"
+  },
+  {
+   "categorie": "texte-parlement",
+   "gravite": "haute",
+   "titre": "🏛️ Financement de la sécurité sociale pour 2027 - Rapport n° 194",
+   "detail": "Sénat — affaires sociales — Wed,25 Nov 2026 23:00:00 GMT.\n\nFinancement de la sécurité sociale pour 2027 - Rapport n° 194\n\nRapport\n\nCe texte n'est PAS encore une loi : il peut être modifié ou rejeté. À suivre pour anticiper ce que l'appli devra changer s'il est adopté.",
+   "lien": "http://www.senat.fr/rap/l26-194/l26-194.html",
+   "date_texte": "2026-12-07",
+   "_id": "parl:http://www.senat.fr/rap/l26-194/l26-194.html",
+   "vu_le": "2026-12-07"
+  },
+  {
+   "categorie": "texte-parlement",
+   "gravite": "haute",
+   "titre": "🏛️ N° 3556 rapport - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard, en…",
+   "detail": "Assemblée — documents parlementaires — Wed, 02 Dec 2026 00:00:00 +0000.\n\nN° 3556 rapport - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard, en nouvelle lecture, sur le projet de loi de financement de la sécurité sociale, modifié par le Sénat, pour 2027 (n°3488).\n\nN° 3556 rapport - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard, en nouvelle lecture, sur le projet de loi de financement de la sécurité sociale, modifié par le Sénat, pour 2027 (n°3488).\n\nCe texte n'est PAS encore une loi : il peut être modifié ou rejeté. À suivre pour anticiper ce que l'appli devra changer s'il est adopté.",
+   "lien": "https://www.assemblee-nationale.fr/17/rapports/r3556.asp",
+   "date_texte": "2026-12-07",
+   "_id": "parl:https://www.assemblee-nationale.fr/17/rapports/r3556.asp",
+   "vu_le": "2026-12-07"
+  },
   {
    "categorie": "decision-haute-juridiction",
    "gravite": "moyenne",
@@ -6808,409 +6929,9 @@
    "date_texte": "2026-10-26",
    "_id": "parl:https://www.assemblee-nationale.fr/17/ta/ta0358.asp",
    "vu_le": "2026-10-26"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — Conseil d'État, 3ème et 8ème chambres réunies, 12/10/2026, 500877",
-   "detail": "Conseil d'État — Conseil d'État — n° 500877 — 2026-10-12.\n\nConseil d'État, 3ème et 8ème chambres réunies, 12/10/2026, 500877\n\nSolution : Renvoi après cassation\n\nExtrait : Vu la procédure suivante : Mme U... Z... a demandé au tribunal administratif de Montpellier, d’une part, d’annuler la décision du 23 septembre 2021 par laquelle le maire de Saint-Clément-de-Rivière (Hérault) a retenu le 24 avril 2021 comme date de point de départ du versement de l’allocation d’aide au retour à l’emploi (ARE) à laquelle elle a droit ainsi que la décision du 11 décembre 2021 rejetant implicitement son recours gracieux et, d’autre part, d’enjoindre à la commune de…\n\n📟 Astreintes — « astreinte »",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054978975",
-   "date_texte": "2026-10-12",
-   "_id": "dila:jade:CETATEXT000054978975",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — Conseil d'État, 8ème et 3ème chambres réunies, 09/10/2026, 505306, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — Conseil d'État — n° 505306 — 2026-10-09.\n\nConseil d'État, 8ème et 3ème chambres réunies, 09/10/2026, 505306, Inédit au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : La société par actions simplifiée (SAS) CP Services a demandé au tribunal administratif de Paris de prononcer la décharge des rappels de taxe sur la valeur ajoutée qui lui ont été réclamés au titre de la période du 1er septembre 2015 au 31 décembre 2018, ainsi que des pénalités correspondantes. Par un jugement n° 2014400 du 21 mars 2023, le tribunal a fait droit à cette demande. Par un arrêt n° 23PA02940 du 30 avril 2025, la cour administrative d’appel de Paris a, sur…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054978980",
-   "date_texte": "2026-10-09",
-   "_id": "dila:jade:CETATEXT000054978980",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — Conseil d'État, 8ème et 3ème chambres réunies, 09/10/2026, 505622, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — Conseil d'État — n° 505622 — 2026-10-09.\n\nConseil d'État, 8ème et 3ème chambres réunies, 09/10/2026, 505622, Inédit au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : La société par actions simplifiée (SAS) Dalex 11 a demandé au tribunal administratif de Paris de prononcer la décharge des rappels de taxe sur la valeur ajoutée qui lui ont été réclamés au titre de la période du 1er septembre 2015 au 31 août 2019, ainsi que des pénalités correspondantes. Par un jugement n° 2110268 du 5 mars 2024, le tribunal a fait droit à sa demande. Par un arrêt n° 24PA02845 du 30 avril 2025, la cour administrative d’appel de Paris a, sur appel du…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054978982",
-   "date_texte": "2026-10-09",
-   "_id": "dila:jade:CETATEXT000054978982",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — Conseil d'État, 8ème et 3ème chambres réunies, 09/10/2026, 505626, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — Conseil d'État — n° 505626 — 2026-10-09.\n\nConseil d'État, 8ème et 3ème chambres réunies, 09/10/2026, 505626, Inédit au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : L’entreprise unipersonnelle à responsabilité limitée (EURL) Epione a demandé au tribunal administratif de Paris de prononcer la décharge des rappels de taxe sur la valeur ajoutée qui lui ont été réclamés au titre de la période du 1er janvier 2016 au 31 juillet 2018, ainsi que des pénalités correspondantes. Par un jugement nos 2109312, 2116810 du 5 octobre 2023, le tribunal a fait droit à ses demandes. Par un arrêt n° 23PA04533 du 30 avril 2025, la cour administrative…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054978983",
-   "date_texte": "2026-10-09",
-   "_id": "dila:jade:CETATEXT000054978983",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — Conseil d'État, 8ème et 3ème chambres réunies, 09/10/2026, 505671, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — Conseil d'État — n° 505671 — 2026-10-09.\n\nConseil d'État, 8ème et 3ème chambres réunies, 09/10/2026, 505671, Inédit au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : La société par actions simplifiée unipersonnelle (SASU) HEV Services a demandé au tribunal administratif de Melun de prononcer la décharge des rappels de taxe sur la valeur ajoutée qui lui ont été réclamés au titre de la période du 1er septembre 2015 au 31 décembre 2018 ainsi que des pénalités correspondantes. Par un jugement n° 2006008 du 6 juin 2024, le tribunal a rejeté sa demande. Par un arrêt n° 24PA03305 du 30 avril 2025, la cour administrative d’appel de Paris…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054978984",
-   "date_texte": "2026-10-09",
-   "_id": "dila:jade:CETATEXT000054978984",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de VERSAILLES, 1ère Chambre, 06/10/2026, 24VE01248, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de VERSAILLES — n° 24VE01248 — 2026-10-06.\n\nCAA de VERSAILLES, 1ère Chambre, 06/10/2026, 24VE01248, Inédit au recueil Lebon\n\nSolution : Satisfaction partielle\n\n⚠️ Articles que l'écosystème cite : L1221-10\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : M. Q... J... a demandé au tribunal administratif de Cergy-Pontoise d’annuler la décision du 1er septembre 2022 par laquelle le directeur général de l’Office français de l’immigration et de l’intégration (OFII) lui a appliqué la contribution spéciale prévue à l’article L. 8253-1 du code du travail pour un montant de 18 250 euros et la contribution forfaitaire prévue à l’article L. 822-2 du code de l’entrée et du séjour des étrangers…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054982514",
-   "date_texte": "2026-10-06",
-   "_id": "dila:jade:CETATEXT000054982514",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — CAA de VERSAILLES, 2ème Chambre, 08/10/2026, 24VE03353, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de VERSAILLES — n° 24VE03353 — 2026-10-08.\n\nCAA de VERSAILLES, 2ème Chambre, 08/10/2026, 24VE03353, Inédit au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : Mme O... D... a demandé au tribunal administratif de Cergy-Pontoise d’annuler la décision du 8 janvier 2021 par laquelle le maire de la commune de Boulogne-Billancourt a refusé de reconnaître l’imputabilité au service de l’accident survenu le 25 mars 2019, la décision implicite rejetant son recours gracieux contre cette décision et la décision du 15 mars 2021 par laquelle le maire de Boulogne-Billancourt a refusé de reconnaître sa…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054982521",
-   "date_texte": "2026-10-08",
-   "_id": "dila:jade:CETATEXT000054982521",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — CAA de NANTES, 4ème chambre, 09/10/2026, 24NT01010, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANTES — n° 24NT01010 — 2026-10-09.\n\nCAA de NANTES, 4ème chambre, 09/10/2026, 24NT01010, Inédit au recueil Lebon\n\nSolution : Satisfaction partielle\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : La société Vert Marine a demandé au tribunal administratif de Rennes, à titre principal, de condamner L... aux Fées Communauté à lui verser une somme de 275 000 euros, avec intérêts au taux légal et capitalisation de ces derniers, au titre du préjudice résultant de son éviction irrégulière de la procédure d’attribution du contrat de concession pour l’exploitation du centre aquatique « Les Ondines » situé sur le territoire de la…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054982526",
-   "date_texte": "2026-10-09",
-   "_id": "dila:jade:CETATEXT000054982526",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — CAA de NANTES, 4ème chambre, 09/10/2026, 24NT01012, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANTES — n° 24NT01012 — 2026-10-09.\n\nCAA de NANTES, 4ème chambre, 09/10/2026, 24NT01012, Inédit au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : La société Vert Marine a demandé au tribunal administratif de Nantes, à titre principal, de condamner la communauté de communes Loir-Lucé-Bercé à lui verser une somme de 100 000 euros, avec intérêts au taux légal et capitalisation de ces intérêts, au titre du manque à gagner résultant de son éviction irrégulière de la procédure d’attribution du contrat de concession pour l’exploitation du centre aquatique situé sur la commune de…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054982527",
-   "date_texte": "2026-10-09",
-   "_id": "dila:jade:CETATEXT000054982527",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — CAA de NANTES, 4ème chambre, 09/10/2026, 24NT01016, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANTES — n° 24NT01016 — 2026-10-09.\n\nCAA de NANTES, 4ème chambre, 09/10/2026, 24NT01016, Inédit au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : La société Vert Marine a demandé au tribunal administratif de Rennes, à titre principal, de condamner la communauté d’agglomération du pays de Saint-Malo à lui verser une somme de 700 000 euros, avec intérêts au taux légal et capitalisation de ces intérêts, au titre du manque à gagner résultant de son éviction irrégulière de la procédure d’attribution du contrat de concession pour l’exploitation du centre aquatique « Aquamalo »…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054982528",
-   "date_texte": "2026-10-09",
-   "_id": "dila:jade:CETATEXT000054982528",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — CAA de NANTES, 4ème chambre, 09/10/2026, 24NT01018, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANTES — n° 24NT01018 — 2026-10-09.\n\nCAA de NANTES, 4ème chambre, 09/10/2026, 24NT01018, Inédit au recueil Lebon\n\nSolution : Satisfaction partielle\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : La société Vert Marine a demandé au tribunal administratif de Nantes, à titre principal, de condamner la commune de Beaufort-en-Anjou (Maine-et-Loire) à lui verser une somme de 300 000 euros, avec intérêts au taux légal et capitalisation de ces intérêts, au titre du manque à gagner résultant de son éviction irrégulière de la procédure d’attribution du contrat de concession pour l’exploitation du centre aquatique « Phareo », et, à…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054982529",
-   "date_texte": "2026-10-09",
-   "_id": "dila:jade:CETATEXT000054982529",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — CAA de NANTES, 3ème Chambre, 13/10/2026, 25NT02354, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANTES — n° 25NT02354 — 2026-10-13.\n\nCAA de NANTES, 3ème Chambre, 13/10/2026, 25NT02354, Inédit au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : M. Q... Z... a demandé au tribunal administratif de Nantes, d’abord, d’annuler la décision du 10 novembre 2021 par laquelle la ministre chargée du travail a autorisé la société Solutions 30 Euro Energy à le licencier, ensuite, de mettre à la charge de de la société Solutions 30 Euro Energy une somme de 2 500 euros au titre des dispositions de l’article L. 761-1 du code de justice administrative. Par un jugement n° 2200430 du 4…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054982548",
-   "date_texte": "2026-10-13",
-   "_id": "dila:jade:CETATEXT000054982548",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — CAA de MARSEILLE, 6ème chambre - formation à 3, 12/10/2026, 25MA02537, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de MARSEILLE — n° 25MA02537 — 2026-10-12.\n\nCAA de MARSEILLE, 6ème chambre - formation à 3, 12/10/2026, 25MA02537, Inédit au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : Mme Z... B... a demandé au tribunal administratif de Nice d’annuler la décision du 31 mai 2022 par laquelle l’inspecteur d’académie directeur académique des services de l’éducation nationale des Alpes-Maritimes a refusé de renouveler son contrat à durée déterminée. Par un jugement n° 2204915 du 27 juin 2025, le tribunal administratif de Nice a rejeté sa demande. Procédure devant la cour : Par une requête enregistrée le 27 août 2025,…\n\n📟 Astreintes — « astreinte »",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054982569",
-   "date_texte": "2026-10-12",
-   "_id": "dila:jade:CETATEXT000054982569",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — Conseil d'État, 9ème chambre jugeant seule, 13/10/2026, 508135, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — Conseil d'État — n° 508135 — 2026-10-13.\n\nConseil d'État, 9ème chambre jugeant seule, 13/10/2026, 508135, Inédit au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : Par une décision du 17 mars 2026, le Conseil d’Etat, statuant au contentieux a prononcé l’admission des conclusions du pourvoi de la société Caval Concept et de M. et Mme V... et Q... T... dirigées contre l’arrêt nos 23VE01193, 23VE01194 du 10 juillet 2025 de la cour administrative d’appel de Versailles en tant qu’il s’est prononcé sur les cotisations supplémentaires de contributions sociales auxquelles ont été assujettis M. et Mme T... au titre des années 2012 à…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054982583",
-   "date_texte": "2026-10-13",
-   "_id": "dila:jade:CETATEXT000054982583",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — CAA de NANTES, 3ème Chambre, 13/10/2026, 25NT01879",
-   "detail": "Conseil d'État — CAA de NANTES — n° 25NT01879 — 2026-10-13.\n\nCAA de NANTES, 3ème Chambre, 13/10/2026, 25NT01879\n\nSolution : Satisfaction partielle\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : La société Solubusiness a demandé au tribunal administratif de Rennes, tout d’abord, d’annuler la décision du 24 juillet 2023 par laquelle la directrice adjointe des politiques sociales, de la formation professionnelle et des compétences de la Caisse des dépôts et consignations a prononcé son déréférencement de la plateforme « Mon compte formation » pour une durée de douze mois et a ordonné le recouvrement des sommes versées, le…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054987834",
-   "date_texte": "2026-10-13",
-   "_id": "dila:jade:CETATEXT000054987834",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — CAA de NANTES, 3ème Chambre, 13/10/2026, 25NT02204, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANTES — n° 25NT02204 — 2026-10-13.\n\nCAA de NANTES, 3ème Chambre, 13/10/2026, 25NT02204, Inédit au recueil Lebon\n\nSolution : Satisfaction partielle\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : Mme B... U... a demandé au tribunal administratif de Caen, d’abord, d’annuler, les décisions du 22 décembre 2022 et du 1er septembre 2023 par lesquelles le président du conseil départemental du Q... a notamment refusé de reconnaître l’imputabilité de sa pathologie au service, ensuite, d’enjoindre à cette collectivité de reconnaître l’imputabilité au service de ses arrêts de travail ou, subsidiairement, de statuer à nouveau sur cette…\n\n📟 Astreintes — « astreinte »",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054987835",
-   "date_texte": "2026-10-13",
-   "_id": "dila:jade:CETATEXT000054987835",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — Conseil d'État, 4ème et 1ère chambres réunies, 02/10/2026, 511609, Publié au recueil Lebon",
-   "detail": "Conseil d'État — Conseil d'État — n° 511609 — 2026-10-02.\n\nConseil d'État, 4ème et 1ère chambres réunies, 02/10/2026, 511609, Publié au recueil Lebon\n\nSolution : Satisfaction partielle\n\n⚠️ Articles que l'écosystème cite : L1233-3, L1233-61, L2312-8, L4121-1, L4121-2\n\nExtrait : Vu la procédure suivante : La Fédération CGT des personnels du commerce, de la distribution et des services, d’une part, le comité social et économique (CSE) de la société Auchan E-Commerce France, M. Z... T..., M. F... D..., M. K... R..., Mme P... W... et M. J... L..., d’autre part, ont demandé au tribunal administratif de Lille d’annuler pour excès de pouvoir la décision du 29 avril 2025 par laquelle le directeur régional de l’économie, de l’emploi, du travail et des solidarités des…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054987857",
-   "date_texte": "2026-10-02",
-   "_id": "dila:jade:CETATEXT000054987857",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — Conseil d'État, 1ère et 4ème chambres réunies, 14/10/2026, 517850, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — Conseil d'État — n° 517850 — 2026-10-14.\n\nConseil d'État, 1ère et 4ème chambres réunies, 14/10/2026, 517850, Inédit au recueil Lebon\n\nSolution : QPC T-Refus transmission (définitif)\n\nExtrait : Vu les procédures suivantes : 1° La société Pharma Lab, en défense à la requête d’appel formée par la ministre de la santé, des familles, de l’autonomie et des personnes handicapées devant la cour administrative d’appel de Paris contre le jugement n° 2313933 du 17 juillet 2025 par lequel le tribunal administratif de Paris a fait droit à la demande de la société tendant à l’annulation des décisions des 9 décembre 2022 et 26 janvier 2023 par lesquelles le comité économique des produits de santé a…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054987868",
-   "date_texte": "2026-10-14",
-   "_id": "dila:jade:CETATEXT000054987868",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de VERSAILLES, 5ème chambre, 08/10/2026, 24VE02990, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de VERSAILLES — n° 24VE02990 — 2026-10-08.\n\nCAA de VERSAILLES, 5ème chambre, 08/10/2026, 24VE02990, Inédit au recueil Lebon\n\nSolution : Rejet\n\n⚠️ Articles que l'écosystème cite : L6211-1\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : Mme X..., Mme V..., Mme I..., Mme A..., Mme J..., Mme F..., Mme S..., Mme Y..., M. O..., M. W..., Mme C..., Mme E... née R..., Mme N..., Mme U..., Mme Z..., Mme T..., Mme D..., Mme G..., Mme K..., Mme B... Q..., Mme H..., Mme QQ..., Mme QX..., Mme QV..., Mme QI..., Mme QA..., Mme QJ..., Mme QF..., M. QS..., Mme QY..., Mme QO..., Mme QW... née QC..., Mme QE..., Mme QR..., Mme QP... épouse QN..., Mme QU..., M. QL..., Mme QZ..., M.…\n\n📟 Astreintes — « astreinte »",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054990979",
-   "date_texte": "2026-10-08",
-   "_id": "dila:jade:CETATEXT000054990979",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de PARIS, 8ème chambre, 13/10/2026, 25PA02135, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de PARIS — n° 25PA02135 — 2026-10-13.\n\nCAA de PARIS, 8ème chambre, 13/10/2026, 25PA02135, Inédit au recueil Lebon\n\nSolution : Rejet\n\n⚠️ Articles que l'écosystème cite : L1235-1\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : La société à responsabilité limitée (SARL) Aménagement Rénovation Construction a demandé au tribunal administratif de Montreuil d’annuler la décision du 24 octobre 2022 par laquelle le ministre du travail, du plein emploi et de l’insertion a, premièrement, retiré la décision implicite rejetant son recours hiérarchique formé contre la décision implicite de l’inspecteur du travail lui refusant l’autorisation de licencier Mme X... Y...…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054990981",
-   "date_texte": "2026-10-13",
-   "_id": "dila:jade:CETATEXT000054990981",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — CAA de PARIS, 8ème chambre, 13/10/2026, 25PA03676, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de PARIS — n° 25PA03676 — 2026-10-13.\n\nCAA de PARIS, 8ème chambre, 13/10/2026, 25PA03676, Inédit au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : Mme C... P... a demandé au tribunal administratif de la Polynésie française d’annuler la décision du 26 novembre 2024 par laquelle l’inspecteur du travail a autorisé la société Toa Moorea à la licencier pour motif disciplinaire. Par un jugement n° 2500002 du 10 juin 2025, le tribunal administratif de la Polynésie française a rejeté sa demande. Procédure devant la cour : Par une requête et un mémoire, enregistrés les 21 juillet et 5…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054990984",
-   "date_texte": "2026-10-13",
-   "_id": "dila:jade:CETATEXT000054990984",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — CAA de NANTES, 3ème Chambre, 13/10/2026, 25NT01958",
-   "detail": "Conseil d'État — CAA de NANTES — n° 25NT01958 — 2026-10-13.\n\nCAA de NANTES, 3ème Chambre, 13/10/2026, 25NT01958\n\nSolution : Satisfaction partielle\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : La société a demandé au tribunal administratif de Caen, tout d’abord, d’annuler la décision du 26 janvier 2023 par laquelle le préfet de la région Normandie a prononcé le rejet de diverses dépenses au titre de son activité de dispensateur de formation professionnelle et lui a prescrit de verser au Trésor public la somme de 74 203,15 euros correspondant à l’ensemble de ces dépenses, ensuite, d’annuler la décision du 11 mai 2023 par…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054991011",
-   "date_texte": "2026-10-13",
-   "_id": "dila:jade:CETATEXT000054991011",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de BORDEAUX, 3ème chambre (formation à 3), 08/10/2026, 24BX00904, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de BORDEAUX — n° 24BX00904 — 2026-10-08.\n\nCAA de BORDEAUX, 3ème chambre (formation à 3), 08/10/2026, 24BX00904, Inédit au recueil Lebon\n\nSolution : Rejet\n\n⚠️ Articles que l'écosystème cite : L1332-4\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : Mme D... U... a demandé au tribunal administratif de Bordeaux d’annuler la décision du 23 mai 2022 par laquelle la ministre du travail, de l’emploi et de l’insertion a annulé la décision du 25 novembre 2021 de l’inspectrice du travail de la 7ème section de l’unité de contrôle sud-ouest de la Gironde et a autorisé l’association pour le développement, l’insertion et l’accompagnement des personnes handicapées (ADIAPH) à prononcer son…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993038",
-   "date_texte": "2026-10-08",
-   "_id": "dila:jade:CETATEXT000054993038",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de BORDEAUX, 3ème chambre (formation à 3), 08/10/2026, 24BX02057",
-   "detail": "Conseil d'État — CAA de BORDEAUX — n° 24BX02057 — 2026-10-08.\n\nCAA de BORDEAUX, 3ème chambre (formation à 3), 08/10/2026, 24BX02057\n\nSolution : Satisfaction partielle\n\n⚠️ Articles que l'écosystème cite : L1222-4, L2312-38, L2411-1\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : L’Office public de l’habitat (OPH) de L..., dénommé Ekidom, a demandé au tribunal administratif de Poitiers d’annuler la décision du 20 mai 2022 par laquelle l’inspectrice du travail a refusé d’autoriser le licenciement de M. BrunN...tD...d’enjoindre à l’inspectrice du travail d’autoriser le licenciement de ce salarié. Par un jugement n° 2201707 du 2 juillet 2024, le tribunal administratif de Poitiers a rejeté sa demande. Procédure…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993050",
-   "date_texte": "2026-10-08",
-   "_id": "dila:jade:CETATEXT000054993050",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de BORDEAUX, 3ème chambre (formation à 3), 08/10/2026, 25BX01495, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de BORDEAUX — n° 25BX01495 — 2026-10-08.\n\nCAA de BORDEAUX, 3ème chambre (formation à 3), 08/10/2026, 25BX01495, Inédit au recueil Lebon\n\nSolution : Rejet\n\n⚠️ Articles que l'écosystème cite : L1242-2, L411-1\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : M. C... I... a demandé au tribunal administratif de Bordeaux d’annuler l’arrêté du 14 août 2024 par lequel le préfet de Lot-et-Garonne a refusé de lui délivrer un titre de séjour, lui a fait obligation de quitter le territoire français dans un délai de trente jours et a fixé le pays de renvoi. Par un jugement nos 2407136, 2407138 du 15 mai 2025, le tribunal administratif de Bordeaux a rejeté sa demande. Procédure devant la cour :…\n\n📟 Astreintes — « astreinte »",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993056",
-   "date_texte": "2026-10-08",
-   "_id": "dila:jade:CETATEXT000054993056",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — CAA de NANTES, 2ème Chambre, 16/10/2026, 25NT02638, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANTES — n° 25NT02638 — 2026-10-16.\n\nCAA de NANTES, 2ème Chambre, 16/10/2026, 25NT02638, Inédit au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : M. E... V... a demandé au tribunal administratif de Rennes d’annuler l’arrêté du 11 février 2025 par lequel le préfet du Finistère a refusé de lui délivrer un titre de séjour, l’a obligé à quitter le territoire français dans un délai de trente jours, a fixé le pays de destination et lui a interdit le retour sur le territoire français pour une durée d’un an. Par un jugement n° 2503023 du 19 septembre 2025, le tribunal administratif…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993079",
-   "date_texte": "2026-10-16",
-   "_id": "dila:jade:CETATEXT000054993079",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02014, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANCY — n° 24NC02014 — 2026-10-16.\n\nCAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02014, Inédit au recueil Lebon\n\nSolution : Rejet\n\n⚠️ Articles que l'écosystème cite : L1224-1, L1233-4\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : M. J... E... a demandé au tribunal administratif de Châlons en Champagne d’annuler pour excès de pouvoir la décision du 23 juin 2022 par laquelle l’inspecteur du travail par intérim de la première unité de contrôle de la Marne a autorisé son licenciement pour motif économique. Par un jugement n° 2201659 du 14 juin 2024, le tribunal administratif de Châlons en Champagne a annulé la décision du 23 juin 2022. Procédure devant la cour :…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993080",
-   "date_texte": "2026-10-16",
-   "_id": "dila:jade:CETATEXT000054993080",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02015, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANCY — n° 24NC02015 — 2026-10-16.\n\nCAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02015, Inédit au recueil Lebon\n\nSolution : Rejet\n\n⚠️ Articles que l'écosystème cite : L1224-1, L1233-4\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : Mme D... K... a demandé au tribunal administratif de Châlons en Champagne d’annuler pour excès de pouvoir la décision du 23 juin 2022 par laquelle l’inspecteur du travail par intérim de la première unité de contrôle de la Marne a autorisé son licenciement pour motif économique. Par un jugement n° 2201658 du 14 juin 2024, le tribunal administratif de Châlons en Champagne a annulé la décision du 23 juin 2022. Procédure devant la cour…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993081",
-   "date_texte": "2026-10-16",
-   "_id": "dila:jade:CETATEXT000054993081",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02016, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANCY — n° 24NC02016 — 2026-10-16.\n\nCAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02016, Inédit au recueil Lebon\n\nSolution : Rejet\n\n⚠️ Articles que l'écosystème cite : L1224-1, L1233-4\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : Mme F... épouse S... a demandé au tribunal administratif de Châlons en Champagne d’annuler pour excès de pouvoir la décision du 23 juin 2022 par laquelle l’inspecteur du travail par intérim de la première unité de contrôle de la Marne a autorisé son licenciement pour motif économique. Par un jugement n° 2201661 du 14 juin 2024, le tribunal administratif de Châlons en Champagne a annulé la décision du 23 juin 2022. Procédure devant…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993082",
-   "date_texte": "2026-10-16",
-   "_id": "dila:jade:CETATEXT000054993082",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02017, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANCY — n° 24NC02017 — 2026-10-16.\n\nCAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02017, Inédit au recueil Lebon\n\nSolution : Rejet\n\n⚠️ Articles que l'écosystème cite : L1224-1, L1233-4\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : Mme D... X... a demandé au tribunal administratif de Châlons en Champagne d’annuler pour excès de pouvoir la décision du 23 juin 2022 par laquelle l’inspecteur du travail par intérim de la première unité de contrôle de la Marne a autorisé son licenciement pour motif économique. Par un jugement n° 2201657 du 14 juin 2024, le tribunal administratif de Châlons en Champagne a annulé la décision du 23 juin 2022. Procédure devant la cour…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993083",
-   "date_texte": "2026-10-16",
-   "_id": "dila:jade:CETATEXT000054993083",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02018, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANCY — n° 24NC02018 — 2026-10-16.\n\nCAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02018, Inédit au recueil Lebon\n\nSolution : Rejet\n\n⚠️ Articles que l'écosystème cite : L1224-1, L1233-4\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : M. K... L... a demandé au tribunal administratif de Châlons en Champagne d’annuler pour excès de pouvoir la décision du 23 juin 2022 par laquelle l’inspecteur du travail par intérim de la première unité de contrôle de la Marne a autorisé son licenciement pour motif économique. Par un jugement n° 2201656 du 14 juin 2024, le tribunal administratif de Châlons en Champagne a annulé la décision du 23 juin 2022. Procédure devant la cour :…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993084",
-   "date_texte": "2026-10-16",
-   "_id": "dila:jade:CETATEXT000054993084",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02019, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANCY — n° 24NC02019 — 2026-10-16.\n\nCAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02019, Inédit au recueil Lebon\n\nSolution : Rejet\n\n⚠️ Articles que l'écosystème cite : L1224-1, L1233-4\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : Mme V... D... a demandé au tribunal administratif de Châlons en Champagne d’annuler pour excès de pouvoir la décision du 23 juin 2022 par laquelle l’inspecteur du travail par intérim de la première unité de contrôle de la Marne a autorisé son licenciement pour motif économique. Par un jugement n° 2201651 du 14 juin 2024, le tribunal administratif de Châlons en Champagne a annulé la décision du 23 juin 2022. Procédure devant la cour…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993085",
-   "date_texte": "2026-10-16",
-   "_id": "dila:jade:CETATEXT000054993085",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02020, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANCY — n° 24NC02020 — 2026-10-16.\n\nCAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC02020, Inédit au recueil Lebon\n\nSolution : Rejet\n\n⚠️ Articles que l'écosystème cite : L1224-1, L1233-4\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : M. T... A... a demandé au tribunal administratif de Châlons en Champagne d’annuler pour excès de pouvoir la décision du 23 juin 2022 par laquelle l’inspecteur du travail par intérim de la première unité de contrôle de la Marne a autorisé son licenciement pour motif économique. Par un jugement n° 2201888 du 14 juin 2024, le tribunal administratif de Châlons en Champagne a annulé la décision du 23 juin 2022. Procédure devant la cour :…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993086",
-   "date_texte": "2026-10-16",
-   "_id": "dila:jade:CETATEXT000054993086",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC03027, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANCY — n° 24NC03027 — 2026-10-16.\n\nCAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 24NC03027, Inédit au recueil Lebon\n\nSolution : Rejet\n\n⚠️ Articles que l'écosystème cite : L1121-1, L2411-1\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : Mme A... E... a demandé au tribunal administratif de Besançon d’annuler la décision du 23 février 2023 par laquelle l’inspectrice du travail de l’unité de contrôle du Doubs Centre a autorisé son licenciement. Par un jugement n° 2300703 du 17 octobre 2024, le tribunal administratif de Besançon a annulé la décision du 23 février 2023. Procédure devant la cour : Par une requête et des mémoires, enregistrés le 13 décembre 2024, le 23…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993088",
-   "date_texte": "2026-10-16",
-   "_id": "dila:jade:CETATEXT000054993088",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "moyenne",
-   "titre": "🏛️ Conseil d'État — CAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 25NC02801, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANCY — n° 25NC02801 — 2026-10-16.\n\nCAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 25NC02801, Inédit au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : La société à responsabilité limitée Le Fournil de Lorraine a demandé au tribunal administratif de Nancy d’annuler pour excès de pouvoir la décision implicite née du silence gardé par le préfet de Meurthe-et-Moselle sur sa demande tendant à l’abrogation de l’arrêté du 15 mars 1999 de fermeture hebdomadaire des points de vente de pain. Par un jugement n° 1902653 du 10 mars 2020, ce tribunal a admis l’intervention de la société à…\n\n📟 Astreintes — « astreinte »",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993092",
-   "date_texte": "2026-10-16",
-   "_id": "dila:jade:CETATEXT000054993092",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "decision-haute-juridiction",
-   "gravite": "haute",
-   "titre": "🏛️ Conseil d'État — CAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 26NC00109, Inédit au recueil Lebon",
-   "detail": "Conseil d'État — CAA de NANCY — n° 26NC00109 — 2026-10-16.\n\nCAA de NANCY, 2ème chambre - formation à 3, 16/10/2026, 26NC00109, Inédit au recueil Lebon\n\nSolution : Rejet\n\n⚠️ Articles que l'écosystème cite : L2411-1\n\nExtrait : Vu la procédure suivante : Procédure contentieuse antérieure : L’association Groupe SOS Seniors a demandé au tribunal administratif de Strasbourg d’annuler, pour excès de pouvoir, la décision du 6 décembre 2022 par laquelle l’inspecteur du travail de l’unité de contrôle n° 3 de Moselle Sud lui a refusé l’autorisation de licencier M. X... R... ainsi que la décision implicite par laquelle le ministre chargé du travail et de l’emploi a rejeté son recours hiérarchique et d’enjoindre à…",
-   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054993094",
-   "date_texte": "2026-10-16",
-   "_id": "dila:jade:CETATEXT000054993094",
-   "vu_le": "2026-10-21"
-  },
-  {
-   "categorie": "texte-parlement",
-   "gravite": "haute",
-   "titre": "🏛️ N° 3345 tome III - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard sur le…",
-   "detail": "Assemblée — documents parlementaires — Mon, 19 Oct 2026 23:20:00 +0000.\n\nN° 3345 tome III - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211).\n\nN° 3345 tome III - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211).\n\nCe texte n'est PAS encore une loi : il peut être modifié ou rejeté. À suivre pour anticiper ce que l'appli devra changer s'il est adopté.",
-   "lien": "https://www.assemblee-nationale.fr/17/rapports/r3345-tIII.asp",
-   "date_texte": "2026-10-20",
-   "_id": "parl:https://www.assemblee-nationale.fr/17/rapports/r3345-tIII.asp",
-   "vu_le": "2026-10-20"
-  },
-  {
-   "categorie": "texte-parlement",
-   "gravite": "haute",
-   "titre": "🏛️ N° 3345 tome I - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard sur le…",
-   "detail": "Assemblée — documents parlementaires — Fri, 16 Oct 2026 00:00:00 +0000.\n\nN° 3345 tome I - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211).\n\nN° 3345 tome I - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211).\n\nCe texte n'est PAS encore une loi : il peut être modifié ou rejeté. À suivre pour anticiper ce que l'appli devra changer s'il est adopté.",
-   "lien": "https://www.assemblee-nationale.fr/17/rapports/r3345-tI.asp",
-   "date_texte": "2026-10-20",
-   "_id": "parl:https://www.assemblee-nationale.fr/17/rapports/r3345-tI.asp",
-   "vu_le": "2026-10-20"
-  },
-  {
-   "categorie": "boss-modifie",
-   "gravite": "haute",
-   "titre": "BOSS — Toutes les actualités du Boss : 12 paragraphe(s) modifié(s)",
-   "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-10-17.\n\n－ La rubrique dédiée au Montant net social a été mise à jour d’après les dispositions prévues par un projet de décret en Conseil d’Etat dont les caisses de sécurité sociale ont été saisies. Les modifications visées s’appliquent aux revenus dus à compter du 1er janvier 2027.\n－ 40,21% pour les entreprises de plus de 50 salariés\n－ 3. Fixation des seuils d’éligibilité aux réductions proportionnelles d’assurance maladie et d’allocations familiales résiduellement maintenues pour certaines entreprises. La LFSS pour 2025 a supprimé, pour l’essentiel des rémunérations, les réductions proportionnelles de taux « maladie » et «…\n－ Rémunérations sur lesquelles l’employeur bénéficie d’une réduction dégressive de cotisations patronales spécifique (Lodeom, TO-DE, AAD et les exonérations zonées - ZRD, ZFRR et ZFU.) : 2,5 fois la valeur du SMIC applicable au 31 décembre 2023 pour la réduction de cotisations d’assurance maladie…\n＋ Le plafond de la sécurité sociale augmentera de 1,74 % au 1er janvier 2027\n＋ Le plafond annuel de la sécurité sociale sera fixé à 48 900 € au 1er janvier 2027. Le plafond mensuel s’établira donc à 4 075 €, soit une augmentation de 1,74 % par rapport au niveau de 2026.\n＋ Le plafond de la sécurité sociale avait déjà été augmenté en 2026 (+ 2,0 %). L’augmentation pour 2027 prend en compte l’évolution du salaire moyen par tête en application des dispositions de l’article D. 242-17 du code de la sécurité sociale.\n＋ Le plafond de la sécurité sociale correspond au montant maximal des rémunérations ou gains à prendre en compte pour le calcul de certaines cotisations, principalement les cotisations d’assurance vieillesse de base, et sert également de référence pour la définition de l’assiette de certaines…\n＋ Un arrêté fixant le niveau du plafond sera publié avant la fin de l’année 2026. Le chapitre 6 de la rubrique « Assiette générale » sera mis à jour au 1er janvier 2027. Les valeurs du plafond de la sécurité sociale pour 2027 seront alors les suivantes :\n(… 4 paragraphe(s) retiré(s), 8 ajouté(s) au total)",
-   "lien": "https://boss.gouv.fr/portail/accueil/actualites.html",
-   "date_texte": "2026-10-19",
-   "_id": "boss:https://boss.gouv.fr/portail/accueil/actualites.html:3f6129c9029e9192",
-   "vu_le": "2026-10-19"
-  },
-  {
-   "categorie": "texte-parlement",
-   "gravite": "haute",
-   "titre": "🏛️ N° 3339 avis - Avis de M. Nicolas Tryzna sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211).",
-   "detail": "Assemblée — documents parlementaires — Wed, 14 Oct 2026 00:00:00 +0000.\n\nN° 3339 avis - Avis de M. Nicolas Tryzna sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211).\n\nN° 3339 avis - Avis de M. Nicolas Tryzna sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211).\n\nCe texte n'est PAS encore une loi : il peut être modifié ou rejeté. À suivre pour anticiper ce que l'appli devra changer s'il est adopté.",
-   "lien": "https://www.assemblee-nationale.fr/17/rapports/r3339.asp",
-   "date_texte": "2026-10-19",
-   "_id": "parl:https://www.assemblee-nationale.fr/17/rapports/r3339.asp",
-   "vu_le": "2026-10-19"
   }
  ],
- "dernier_passage": "2026-12-03",
+ "dernier_passage": "2026-12-07",
  "fonds_dila": {
   "circulaires": [
    "cir_36328.json",
@@ -7697,6 +7418,6 @@
  },
  "openfisca": {
   "echecs": 0,
-  "version": "177.1.6"
+  "version": "177.1.7"
  }
 }

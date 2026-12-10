@@ -1043,5 +1043,16 @@
       "basse": 121
     },
     "nouvelles_alertes": 39
+  },
+  {
+    "fichier": "2026-12-10-000951.json",
+    "genere": "2026-12-10T00:09:51.452413+00:00",
+    "total": 145,
+    "par_gravite": {
+      "haute": 1,
+      "moyenne": 23,
+      "basse": 121
+    },
+    "nouvelles_alertes": 3
   }
 ]

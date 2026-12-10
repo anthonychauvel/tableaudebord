@@ -1,17 +1,17 @@
 {
-  "genere": "2026-12-07T23:06:15.610279+00:00",
-  "exceptions_appliquees": 567,
-  "nouvelles_alertes": 39,
+  "genere": "2026-12-10T00:09:51.452413+00:00",
+  "exceptions_appliquees": 593,
+  "nouvelles_alertes": 3,
   "routage": {
     "par_zone": {
-      "app": 119,
-      "outils": 116,
-      "grilles": 38,
-      "guide": 16,
+      "app": 111,
+      "outils": 109,
+      "grilles": 34,
+      "guide": 4,
       "mlt": 1,
-      "veille": 2
+      "veille": 1
     },
-    "non_routees": 1,
+    "non_routees": 0,
     "zones": {
       "app": {
         "nom": "Application",
@@ -350,7 +350,7 @@
           "gravite": "basse",
           "titre": "IDCC 489 — Industries du cartonnage",
           "detail": "IDCC 489 — Industries du cartonnage : 01/05/2025 (19 mois)",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -383,8 +383,8 @@
         {
           "categorie": "run-en-retard",
           "gravite": "moyenne",
-          "titre": "[OIT] Dernier run vieux de 13 jours",
-          "detail": "Cadence normale : environ tous les 7 jours. 13 jours sans run suggère un cycle manqué ou le workflow en échec silencieux.",
+          "titre": "[OIT] Dernier run vieux de 16 jours",
+          "detail": "Cadence normale : environ tous les 7 jours. 16 jours sans run suggère un cycle manqué ou le workflow en échec silencieux.",
           "nouveau": true,
           "cibles": [
             {
@@ -4143,7 +4143,7 @@
           "theme": "Heures supplémentaires",
           "date_texte": "2026-12-02",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "mlt",
@@ -4178,7 +4178,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "app",
@@ -4218,7 +4218,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4246,7 +4246,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4274,7 +4274,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4302,7 +4302,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4330,7 +4330,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4358,7 +4358,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4386,7 +4386,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4414,7 +4414,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4442,7 +4442,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4470,7 +4470,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4498,7 +4498,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4526,7 +4526,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4554,7 +4554,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4582,7 +4582,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4610,7 +4610,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4638,7 +4638,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "app",
@@ -4678,7 +4678,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "app",
@@ -4718,7 +4718,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4746,7 +4746,7 @@
           "theme": "Convention de l'appli",
           "date_texte": "2026-12-04",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -4762,570 +4762,6 @@
           ],
           "zones": [
             "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-25, n° 24-21.477 e.a. : applique des articles que tu cites : L1152-1, L1154-1, L3171-2, L3171-3, L3171-4, L8221-5",
-          "detail": "Décision du 2026-11-25 — Cour de cassation Chambre sociale · solution : Cassation · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-25, n° 24-21.477 e.a.\n\nElle applique des articles que tu cites : L1152-1, L1154-1, L3171-2, L3171-3, L3171-4, L8221-5.\n\nCe que la Cour a jugé : Aux termes de l'article L. 3171-2, alinéa 1, du code du travail, lorsque tous les salariés occupés dans un service ou un atelier ne travaillent pas selon le même horaire collectif, l'employeur établit les documents nécessaires au décompte de la durée de travail, des repos compensateurs acquis et de leur prise effective, pour chacun des salariés concernés. Selon l'article L. 3171-3 du même code, dans sa rédaction antérieure à celle issue de la loi n° 2016-1088 du 8 août 2016, l'employeur tient à…\n\n⏱️ Heures supplémentaires — « heures supplémentaires » : …il conclu en application du titre II du livre Ier de la troisième partie. 9. La cour d'appel a retenu que, s'il était établi que la salariée avait effectué des heures supplémentaires, il n'était pas reproché à l'employeur d'avoir omis de procéder aux formalités d'embauche de celle-ci ou de délivrer des bulletins de paie et que les circonsta…\n📆 Forfait jours — « forfait en jours » : …s obligations de déclarations relatives aux salaires ou aux cotisations sociales dans la mesure où elles pensaient être légitimement liées à la salariée par un forfait en jours. 10. Le moyen n'est donc pas fondé. Mais sur le troisième moyen, pris en sa première branche Enoncé du moyen 11. La salariée fait grief à l'arrêt de condamner…\n🕘 Durée du travail — « durée du travail » : …is sur la période de mars 2016 à mars 2019 pour permettre à l'employeur de répondre, d'autre part, que ce dernier ne produisait aucun élément de contrôle de la durée du travail, ni ne soumettait au débat contradictoire d'élément de droit, de fait et de preuve quant à l'existence du nombre d'heures de travail accomplies, la cour d'appe…\n🏖️ Repos et congés — « congés payés » : …nce, de rejeter ses demandes en nullité de son licenciement et en paiement d'une indemnité de licenciement, d'une indemnité compensatrice de préavis, outre les congés payés afférents, de dommages et intérêts pour licenciement nul et pour exécution déloyale du contrat de travail, alors : « 1°/ qu'il résulte des articles L. 1152-1 e…",
-          "lien": "https://www.courdecassation.fr/decision/6b06ae206c2e1778121e3270",
-          "fonds": "Juris",
-          "theme": "Heures supplémentaires",
-          "date_texte": "2026-11-25",
-          "formation": "F-D",
-          "vu_le": "2026-12-07",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "M4 · DTE, prédiction santé et repos",
-              "fichiers": [
-                "module4/js/features/dte-scenarios.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1152-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/js/articles-loi.js",
-                "fox/js/combat.js",
-                "fox/js/scenarios-ai.js",
-                "fox/js/vue-pro.js",
-                "fox/index.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1152-1 · cite L3171-4",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Fichiers communs des outils (articles-loi.js, page loi, catalogue)",
-              "fichiers": [
-                "outils/articles-loi.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3171-3",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Conservation Documents RH",
-              "fichiers": [
-                "outils/module-archives.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3171-3",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "harcelement-moral-travail.html",
-                "harcelement-sexuel-travail-guide.html",
-                "badgeage-obligation-controle-temps-guide.html",
-                "teletravail-frais-heures-supplementaires-guide.html",
-                "preuve-heures-travail-guide.html",
-                "travail-dissimule-hs-non-declarees-2026.html",
-                "travail-dissimule-travail-noir-guide.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1152-1 · cite L1154-1 · cite L3171-2 · cite L3171-4 · cite L8221-5",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "outils",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-25, n° 24-22.690 e.a. : applique des articles que tu cites : L3171-2, L3171-3, L3171-4",
-          "detail": "Décision du 2026-11-25 — Cour de cassation Chambre sociale · solution : Cassation · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-25, n° 24-22.690 e.a.\n\nElle applique des articles que tu cites : L3171-2, L3171-3, L3171-4.\n\nCe que la Cour a jugé : Pour condamner l'employeur à payer aux salariés certaines sommes à titre d'indemnisation des licenciements sans cause réelle et sérieuse, les arrêts constatent, d'abord, que l'employeur a fondé ces licenciements sur la réorganisation de l'entreprise du fait de difficultés économiques. 7. Ils retiennent, ensuite, que le périmètre d'appréciation de ces difficultés économiques correspond au secteur d'activité « moyenne tension » du groupe Cahors et comprend les sociétés Epsys, Pommier et Transfix.…\n\n⏱️ Heures supplémentaires — « heures supplémentaires » : …a violé le principe susvisé. Et sur le moyen du pourvoi incident Enoncé du moyen 11. Les salariés font grief aux arrêts de rejeter leur demande en paiement des heures supplémentaires et de la contrepartie en repos en découlant, alors « qu'en cas de litige relatif à l'existence ou au nombre d'heures de travail accomplies, l'employeur fournit…\n🕘 Durée du travail — « durée du travail » : …résentait des éléments suffisamment précis pour permettre à l'employeur de répondre, d'autre part, que ce dernier ne produisait aucun élément de contrôle de la durée du travail, la cour d'appel, en faisant ainsi reposer la charge de la preuve des heures de travail sur le salarié, a violé l'article L. 3171-4 du code du travail. » Répon…\n🏖️ Repos et congés — « congés payés » : …ux heures non rémunérées dont ils réclament le paiement, des calendriers mentionnant les jours travaillés pour les années 2018 à 2019 avec mention des jours de congés payés et des jours non travaillés avec la raison (maladie...) et la mention d'un nombre de 40 à 50 heures par semaine selon les semaines sans précision des horaires…",
-          "lien": "https://www.courdecassation.fr/decision/6b06ae0a6c2e1778121e2f2c",
-          "fonds": "Juris",
-          "theme": "Heures supplémentaires",
-          "date_texte": "2026-11-25",
-          "formation": "F-D",
-          "vu_le": "2026-12-07",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/js/articles-loi.js",
-                "fox/index.html",
-                "fox/js/scenarios-ai.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3171-2 · cite L3171-4",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M4 · DTE, prédiction santé et repos",
-              "fichiers": [
-                "module4/js/features/dte-scenarios.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3171-4",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Fichiers communs des outils (articles-loi.js, page loi, catalogue)",
-              "fichiers": [
-                "outils/articles-loi.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3171-3",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Conservation Documents RH",
-              "fichiers": [
-                "outils/module-archives.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3171-3",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "badgeage-obligation-controle-temps-guide.html",
-                "teletravail-frais-heures-supplementaires-guide.html",
-                "preuve-heures-travail-guide.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3171-2 · cite L3171-4",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "outils",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-25, n° 25-13.122 e.a. : applique des articles que tu cites : L1234-19",
-          "detail": "Décision du 2026-11-25 — Cour de cassation Chambre sociale · solution : Rejet · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-25, n° 25-13.122 e.a.\n\nElle applique des articles que tu cites : L1234-19.\n\nCe que la Cour a jugé : Il résulte de l'article 7 de la convention collective nationale des entreprises de propreté qu'en vue d'améliorer et de renforcer la garantie offerte aux salariés affectés à un marché faisant l'objet d'un changement de prestataire, les partenaires sociaux ont signé un accord le 29 mars 1990, intégré dans l'article 7 de la présente convention, destiné à remplacer l'accord du 4 avril 1986 relatif à la situation du personnel en cas de changement de prestataire, dénoncé à compter du 23 juin 1989,…",
-          "lien": "https://www.courdecassation.fr/decision/6b06ae326c2e1778121e3782",
-          "fonds": "Juris",
-          "theme": "Article cité",
-          "date_texte": "2026-11-25",
-          "formation": "F-D",
-          "vu_le": "2026-12-07",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "outils",
-              "cible": "Fichiers communs des outils (articles-loi.js, page loi, catalogue)",
-              "fichiers": [
-                "outils/articles-loi.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1234-19",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Solde de Tout Compte",
-              "fichiers": [
-                "outils/module-fincontrat2.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1234-19",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "certificat-travail-contenu-guide.html",
-                "checklist-fin-contrat-guide.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1234-19",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "outils",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-25, n° 25-13.294 e.a. : applique des articles que tu cites : L1152-1, L1154-1, L1221-1, L1226-9, L1232-1, L3211-1, L4131-1, L4131-3",
-          "detail": "Décision du 2026-11-25 — Cour de cassation Chambre sociale · solution : Cassation · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-25, n° 25-13.294 e.a.\n\nElle applique des articles que tu cites : L1152-1, L1154-1, L1221-1, L1226-9, L1232-1, L3211-1, L4131-1, L4131-3.\n\nCe que la Cour a jugé : La cassation des dispositions de l'arrêt attaqué condamnant la société au versement du bonus sur objectifs pour l'année 2018, entraînera par voie de conséquence celle du chef de dispositif la condamnant à payer une somme en réparation du préjudice né de la discrimination, qui s'y rattache par un lien de dépendance nécessaire, la cour d'appel ayant jugé que la discrimination était établie, notamment en raison du refus de versement du bonus litigieux. PAR CES MOTIFS, et sans qu'il y ait lieu de…\n\n🏖️ Repos et congés — « congés payés » : …t établi puisqu'elle a condamné l'employeur, à titre de rappel de bonus pour l'année 2018, à verser au salarié la somme de 253 333 euros, outre 25 333 euros de congés payés y afférents et jugé que cette absence de versement du bonus constituait une discrimination en raison de l'état de santé - ne laissait pas présumer le harcèleme…",
-          "lien": "https://www.courdecassation.fr/decision/6b06ae396c2e1778121e385b",
-          "fonds": "Juris",
-          "theme": "Repos et congés",
-          "date_texte": "2026-11-25",
-          "formation": "F-D",
-          "vu_le": "2026-12-07",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "M4 · DTE, prédiction santé et repos",
-              "fichiers": [
-                "module4/js/features/dte-scenarios.js",
-                "module4/app.js",
-                "module4/js/app.js",
-                "module4/js/features/dte-glossary.js",
-                "module4/js/core/dte-risks.js",
-                "module4/js/core/dte-simulator.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1152-1 · cite L4131-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/js/articles-loi.js",
-                "fox/js/combat.js",
-                "fox/js/scenarios-ai.js",
-                "fox/js/vue-pro.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1152-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "Fichiers communs (références de loi, glossaire, scripts)",
-              "fichiers": [
-                "legi-ref.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3211-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M6 · Zenji, cadres et forfaits",
-              "fichiers": [
-                "module6/js/data/glossaire-cadres.js",
-                "module6/js/features/zenji-popup.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3211-1 · cite L4131-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "harcelement-moral-travail.html",
-                "harcelement-sexuel-travail-guide.html",
-                "interim-vs-cdd-vs-cdi-comparatif.html",
-                "licenciement-nul-causes-guide.html",
-                "cse-droits-salaries.html",
-                "droit-de-retrait-guide.html",
-                "risque-routier-professionnel-guide.html",
-                "risques-psychosociaux-prevention-guide.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1152-1 · cite L1154-1 · cite L1221-1 · cite L1226-9 · cite L4131-1",
-              "auto": false,
-              "plus": 1
-            }
-          ],
-          "zones": [
-            "app",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-25, n° 25-13.356 e.a. : applique des articles que tu cites : L1226-4",
-          "detail": "Décision du 2026-11-25 — Cour de cassation Chambre sociale · solution : Rejet · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-25, n° 25-13.356 e.a.\n\nElle applique des articles que tu cites : L1226-4.\n\nCe que la Cour a jugé : Le vice allégué par le moyen procède d'une erreur matérielle dont la rectification sera ci-après ordonnée en application de l'article 462 du code de procédure civile. 9. Le moyen ne peut donc être accueilli. PAR CES MOTIFS, la Cour – REJETTE le pourvoi ; Réparant l'erreur matérielle affectant l'arrêt rendu par la cour d'appel d'Aix-en-Provence (chambre 4-7) en date du 31 janvier 2025 (n° RG – 22/03835), remplace dans son dispositif, en page 8 – «100.000 euros de dommages-intérêts pour…\n\n🏖️ Repos et congés — « congés payés » : …54 euros et de le condamner à payer au salarié des sommes de à titre de rappel de salaire en application de l'article L 1226-4 du code du travail, outre les de congés payés afférents, 16 552,62 euros brut à titre d'indemnité compensatrice de préavis conventionnel outre 1 655,26 euros brut de congés payés, 53 580,83 euros brut à ti…",
-          "lien": "https://www.courdecassation.fr/decision/6b06ae4a6c2e1778121e3af5",
-          "fonds": "Juris",
-          "theme": "Repos et congés",
-          "date_texte": "2026-11-25",
-          "formation": "F-D",
-          "vu_le": "2026-12-07",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "inaptitude-guide.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1226-4",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-25, n° 25-14.732 e.a. : applique des articles que tu cites : L1152-1, L1152-2, L1152-3, L1154-1, L1232-6",
-          "detail": "Décision du 2026-11-25 — Cour de cassation Chambre sociale · solution : Rejet · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-25, n° 25-14.732 e.a.\n\nElle applique des articles que tu cites : L1152-1, L1152-2, L1152-3, L1154-1, L1232-6.\n\nCe que la Cour a jugé : Aux termes de l'article L. 1152-2 du code du travail, dans sa rédaction antérieure à la loi n° 2022-401 du 21 mars 2022, aucun salarié, aucune personne en formation ou en stage ne peut être sanctionné, licencié ou faire l'objet d'une mesure discriminatoire, directe ou indirecte notamment en matière de rémunération, de formation, de reclassement, d'affectation, de qualification, de classification, de promotion professionnelle, de mutation ou de renouvellement de contrat pour avoir subi ou refusé…\n\n🏖️ Repos et congés — « congés payés » : …rrêt de déclarer nul le licenciement du salarié, de la condamner à lui payer des sommes au titre du rappel de salaire pour la période de mise à pied, outre les congés payés afférents, de l'indemnité compensatrice de préavis, outre les congés payés afférents, de l'indemnité légale de licenciement et de l'indemnité pour licenciement…",
-          "lien": "https://www.courdecassation.fr/decision/6b06ae186c2e1778121e30cf",
-          "fonds": "Juris",
-          "theme": "Repos et congés",
-          "date_texte": "2026-11-25",
-          "formation": "F-D",
-          "vu_le": "2026-12-07",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "M4 · DTE, prédiction santé et repos",
-              "fichiers": [
-                "module4/js/features/dte-scenarios.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1152-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/js/articles-loi.js",
-                "fox/js/combat.js",
-                "fox/js/scenarios-ai.js",
-                "fox/js/vue-pro.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1152-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "harcelement-moral-travail.html",
-                "harcelement-sexuel-travail-guide.html",
-                "licenciement-nul-causes-guide.html",
-                "lettre-licenciement-motivation-guide.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1152-1 · cite L1152-3 · cite L1154-1 · cite L1232-6",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-25, n° 25-15.619 e.a. : applique des articles que tu cites : L1237-5",
-          "detail": "Décision du 2026-11-25 — Cour de cassation Chambre sociale · solution : Rejet · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-25, n° 25-15.619 e.a.\n\nElle applique des articles que tu cites : L1237-5.\n\nCe que la Cour a jugé : Selon l'article L. 1237-5 du code du travail, dans sa rédaction issue de la loi n° 2010-1330 du 9 novembre 2010, la mise à la retraite s'entend de la possibilité donnée à l'employeur de rompre le contrat de travail d'un salarié ayant atteint l'âge mentionné au 1° de l'article L. 351-8 du code de la sécurité sociale sous réserve des septième à neuvième alinéas, lesquels précisent qu'avant la date à laquelle le salarié atteint l'âge fixé au 1° de l'article L. 351-8 du code de la sécurité sociale…\n\n🏖️ Repos et congés — « congés payés » : …ement sans cause réelle et sérieuse et de la condamner à payer au salarié des sommes à titre d'indemnité compensatrice de préavis, d'indemnité compensatrice de congés payés sur préavis, de congés trimestriels acquis sur la période de préavis, d'indemnité RTT sur la période de préavis, d'indemnité résiduelle de licenciement, d'inde…",
-          "lien": "https://www.courdecassation.fr/decision/6b06ae066c2e1778121e2ea6",
-          "fonds": "Juris",
-          "theme": "Repos et congés",
-          "date_texte": "2026-11-25",
-          "formation": "F-D",
-          "vu_le": "2026-12-07",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "mise-a-la-retraite-guide.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1237-5",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvelle-jurisprudence",
-          "gravite": "moyenne",
-          "titre": "Cour de cassation Chambre sociale, 2026-11-25, n° 25-16.125 e.a. : applique des articles que tu cites : L1471-1, L3245-1",
-          "detail": "Décision du 2026-11-25 — Cour de cassation Chambre sociale · solution : Cassation · formation F-D · non publiée (ne fait pas jurisprudence)\n\nCour de cassation Chambre sociale, 2026-11-25, n° 25-16.125 e.a.\n\nElle applique des articles que tu cites : L1471-1, L3245-1.\n\nCe que la Cour a jugé : En application de ces textes, le salarié protégé, dont l'annulation de l'autorisation de licenciement est devenue définitive, a droit, s'il ne demande pas sa réintégration, à une indemnité correspondant au préjudice subi au cours de la période écoulée entre son licenciement et l'expiration du délai de deux mois à compter de la notification de la décision qui emporte droit à réintégration. 24. Pour fixer le montant de l'indemnité due à la salariée en application de l'article L. 2422-4 du code du…\n\n🏖️ Repos et congés — « congés payés » : …la salariée et de condamner l'employeur à lui payer certaines sommes à titre d'indemnité de rupture pour la période du 23 octobre 2015 au 16 septembre 2018, de congés payés afférents et de dommages et intérêts pour licenciement sans cause réelle et sérieuse, alors : « 1°/ que le délai de deux ans dont dispose le salarié protégé po…",
-          "lien": "https://www.courdecassation.fr/decision/6b06adfc6c2e1778121e2d7b",
-          "fonds": "Juris",
-          "theme": "Repos et congés",
-          "date_texte": "2026-11-25",
-          "formation": "F-D",
-          "vu_le": "2026-12-07",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "Coquille de l'appli (menu, cache hors ligne, manifest)",
-              "fichiers": [
-                "nouveautes.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M4 · DTE, prédiction santé et repos",
-              "fichiers": [
-                "module4/js/features/dte-scenarios.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/index.html",
-                "fox/js/articles-loi.js",
-                "fox/js/vue-pro.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "Fichiers communs (références de loi, glossaire, scripts)",
-              "fichiers": [
-                "js/bilan-annee.js",
-                "js/nouvel-exercice.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M6 · Zenji, cadres et forfaits",
-              "fichiers": [
-                "module6/js/views/view-forfait-heures.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M2 · Heures mensualisées (paye)",
-              "fichiers": [
-                "paye/index.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M5 · Mizuki, temps partiel",
-              "fichiers": [
-                "module5/js/app.js",
-                "module5/js/features/pdf-report.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3245-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Fichiers communs des outils (articles-loi.js, page loi, catalogue)",
-              "fichiers": [
-                "outils/articles-loi.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1471-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Conservation Documents RH",
-              "fichiers": [
-                "outils/module-archives.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1471-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "licenciement-nul-causes-guide.html",
-                "prud-hommes-procedure-guide.html",
-                "action-de-groupe-hs-salaries-guide.html",
-                "convention-forfait-jours-validite-2026.html",
-                "depart-retraite-anticipe-penibilite-guide.html",
-                "heures-non-payees.html",
-                "heures-supplementaires-saint-martin-saint-barthelemy-guide.html",
-                "hs-non-pris-en-compte-entreprise-rachetee.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L1471-1 · cite L3245-1",
-              "auto": false,
-              "plus": 6
-            }
-          ],
-          "zones": [
-            "app",
-            "outils",
-            "guide"
           ]
         },
         {
@@ -5505,56 +4941,34 @@
       "module": "veille-sources-officielles",
       "alertes": [
         {
-          "categorie": "boss-modifie",
+          "categorie": "texte-parlement",
           "gravite": "moyenne",
-          "titre": "BOSS — Exonérations zonées : 2 paragraphe(s) modifié(s)",
-          "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ Pour un salarié rémunéré au niveau du salaire horaire minimum de croissance majoré de 100 % (24,62 € au 1er juin 2026), le coefficient de réduction est égal à : (21,11 % / 0,9) x (2,4 x ((1,5 x 12,31 x 151,67) / (24,62 x 151,67)) -1,5) = 7,04 %.\n＋ Pour un salarié rémunéré au niveau du salaire horaire minimum de croissance majoré de 100 % (25,02 € au 1er décembre 2026) , le coefficient de réduction est égal à : (21,11 % / 0,9) x (2,4 x ((1,5 x 12,51 x 151,67) / (25,02 x 151,67)) -1,5) = 7,04 %.",
-          "lien": "https://boss.gouv.fr/portail/accueil/exonerations/exonerations-zonees.html",
-          "date_texte": "2026-12-07",
-          "vu_le": "2026-12-07",
+          "titre": "🏛️ N° 3591 - Proposition de loi de M. Pierre Cazeneuve visant à instaurer une trente-sixième heure de travail hebdomadaire obligatoire pour…",
+          "detail": "Assemblée — commission des affaires sociales — Tue, 08 Dec 2026 00:00:00 +0000.\n\nN° 3591 - Proposition de loi de M. Pierre Cazeneuve visant à instaurer une trente-sixième heure de travail hebdomadaire obligatoire pour augmenter les salaires et financer la retraite par capitalisation\n\nN° 3591 - Proposition de loi de M. Pierre Cazeneuve visant à instaurer une trente-sixième heure de travail hebdomadaire obligatoire pour augmenter les salaires et financer la retraite par capitalisation\n\nCe texte n'est PAS encore une loi : il peut être modifié ou rejeté. À suivre pour anticiper ce que l'appli devra changer s'il est adopté.",
+          "lien": "https://www.assemblee-nationale.fr/17/propositions/pion3591.asp",
+          "date_texte": "2026-12-10",
+          "vu_le": "2026-12-10",
           "nouveau": true,
           "cibles": [
             {
-              "zone": "app",
-              "cible": "M2 · Heures mensualisées (paye)",
+              "zone": "outils",
+              "cible": "Retraite",
               "fichiers": [
-                "paye/index.html"
+                "outils/module-retraite.html"
               ],
-              "action": "Vérifier que le calcul et les textes du module suivent la règle",
-              "raison": "thème : cotisations",
+              "action": "Vérifier montants, règles et textes de l'outil",
+              "raison": "thème : retraite",
               "auto": false,
               "plus": 0
             },
             {
               "zone": "outils",
-              "cible": "Bulletin de Paie Décrypté",
+              "cible": "Cumul Emploi-Retraite",
               "fichiers": [
-                "outils/module-bulletin.html"
+                "outils/module-cumul-retraite.html"
               ],
               "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : cotisations",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Net · Brut · Coût employeur",
-              "fichiers": [
-                "outils/module-salaire-cout-employeur.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : cotisations",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Lexique Bulletin",
-              "fichiers": [
-                "outils/module-lexique.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : cotisations",
+              "raison": "thème : retraite",
               "auto": false,
               "plus": 0
             },
@@ -5562,482 +4976,17 @@
               "zone": "guide",
               "cible": "Pages du guide",
               "fichiers": [
-                "csg-crds-salaire-guide.html",
-                "bulletin-paie-comprendre.html",
-                "hs-salaires-nets-bruts-guide.html",
-                "controle-redressement-urssaf-guide.html"
+                "mise-a-la-retraite-guide.html",
+                "retraite-calcul-trimestres.html",
+                "retraite-progressive-guide.html",
+                "senior-approche-retraite-hs.html",
+                "rachat-trimestres-retraite-hs.html",
+                "retraite-progressive-hs-guide.html",
+                "checklist-depart-retraite-guide.html",
+                "preretraite-amiante-caata-guide.html"
               ],
               "action": "Relire les pages de fond sur ce thème",
-              "raison": "thème : cotisations",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "outils",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "boss-modifie",
-          "gravite": "haute",
-          "titre": "BOSS — Exonération contrat d'apprentissage : 14 paragraphe(s) modifié(s)",
-          "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ Il embauche un apprenti payé 61 % du SMIC, soit 1 139 € de rémunération mensuelle brute (valeur au 1er juin 2026). Le montant de l’exonération sera alors égal à l’intégralité du montant dû soit 1 139 x 34,426 % (T), soit un montant de 392,11 €.\n－ Par ailleurs, la fraction de la rémunération de l’apprenti supérieure à 50 % du SMIC est assujettie à la CSG et à la CRDS, après application de l’abattement de 1,75 % pour frais professionnels. La rémunération à prendre en compte pour vérifier le dépassement du seuil de 50 % du SMIC (valeur au 1er…\n－ Un employeur embauche un apprenti à compter du 1er juin 2026. Il est rémunéré 1 200 € par mois et ne perçoit ni participation ni intéressement. Sa rémunération excède donc de 266 € le plafond de 50 % du SMIC (934 € en valeur au 1er juin 2026).\n－ L’assiette de cotisations sociales correspond donc à 266 € (1200-934 = 266) et celle de CSG-CRDS à 261 € ((1200-934) * 98,25 %). En appliquant le taux de CSG-CRDS de 9,7 %, le montant dû est donc de 25 € (9,7% * 261).\n－ Un apprenti, embauché à compter du 1er juin 2026, est rémunéré 1 100 € par mois, dont 1 000 € de rémunération de base et 100 € de prime. Il n’effectue aucune heure supplémentaire et son contrat de travail s’achève le 15 juillet. Si sa rémunération de base lors de ce mois est de 500 € et qu’il ne…\n＋ Il embauche un apprenti payé 61 % du SMIC, soit 1 157 € de rémunération mensuelle brute (valeur au 1er décembre 2026). Le montant de l’exonération sera alors égal à l’intégralité du montant dû soit 1 157 x 34,426 % (T), soit un montant de 398,31 €.\n＋ Par ailleurs, la fraction de la rémunération de l’apprenti supérieure à 50 % du SMIC est assujettie à la CSG et à la CRDS, après application de l’abattement de 1,75 % pour frais professionnels. La rémunération à prendre en compte pour vérifier le dépassement du seuil de 50 % du SMIC (valeur au 1er…\n＋ Un employeur embauche un apprenti à compter du 1er décembre 2026. Il est rémunéré 1 200 € par mois et ne perçoit ni participation ni intéressement. Sa rémunération excède donc de 266 € le plafond de 50 % du SMIC (949 € en valeur au 1er décembre 2026).\n＋ L’assiette de cotisations sociales correspond donc à 251 € (1 200 - 949 = 251) et celle de CSG-CRDS à 247 € ((1 200 - 949) * 98,25 %). En appliquant le taux de CSG-CRDS de 9,7 %, le montant dû est donc de 24 € (9,7% * 247).\n＋ Un apprenti, embauché à compter du 1er décembre 2026, est rémunéré 1 100 € par mois, dont 1 000 € de rémunération de base et 100 € de prime. Il n’effectue aucune heure supplémentaire et son contrat de travail s’achève le 15 juillet. Si sa rémunération de base lors de ce mois est de 500 € et qu’il…\n(… 7 paragraphe(s) retiré(s), 7 ajouté(s) au total)",
-          "lien": "https://boss.gouv.fr/portail/accueil/exonerations/exoneration-contrat-dapprentissa.html",
-          "date_texte": "2026-12-07",
-          "vu_le": "2026-12-07",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "M2 · Heures mensualisées (paye)",
-              "fichiers": [
-                "paye/index.html"
-              ],
-              "action": "Vérifier que le calcul et les textes du module suivent la règle",
-              "raison": "thème : cotisations",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Net · Brut · Coût employeur",
-              "fichiers": [
-                "outils/module-salaire-cout-employeur.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : salaires minima · thème : cotisations",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Convertisseur Rémunération",
-              "fichiers": [
-                "outils/module-convertisseur.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : salaires minima",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Bulletin de Paie Décrypté",
-              "fichiers": [
-                "outils/module-bulletin.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : cotisations · thème : avantages et frais",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Lexique Bulletin",
-              "fichiers": [
-                "outils/module-lexique.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : cotisations",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Avantages en nature",
-              "fichiers": [
-                "outils/module-avantages-nature.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : avantages et frais",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "CPF & Formation",
-              "fichiers": [
-                "outils/module-formation.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : formation, alternance",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Alternance",
-              "fichiers": [
-                "outils/module-alternance.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : formation, alternance",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "CET",
-              "fichiers": [
-                "outils/module-cet.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : épargne salariale, CET",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Épargne Salariale",
-              "fichiers": [
-                "outils/module-epargne.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : épargne salariale, CET",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "grilles",
-              "cible": "Grilles de salaires (toutes conventions)",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Vérifier les grilles concernées",
-              "raison": "thème : salaires minima",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "grille-salaire-convention.html",
-                "smic-outre-mer-particularites-guide.html",
-                "csg-crds-salaire-guide.html",
-                "bulletin-paie-comprendre.html",
-                "hs-salaires-nets-bruts-guide.html",
-                "controle-redressement-urssaf-guide.html",
-                "avantages-nature-numerique-guide.html",
-                "avantages-nature-vehicule-logement.html"
-              ],
-              "action": "Relire les pages de fond sur ce thème",
-              "raison": "thème : salaires minima · thème : cotisations · thème : avantages et frais · thème : formation, alternance · thème : épargne salariale, CET",
-              "auto": false,
-              "plus": 13
-            }
-          ],
-          "zones": [
-            "app",
-            "outils",
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "boss-modifie",
-          "gravite": "haute",
-          "titre": "BOSS — Contributions servant au financement de la formation professionnelle et de l’apprentissage : 10 paragraphe(s) modifié(s)",
-          "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ Une entreprise soumise à l’impôt sur les sociétés emploie en juin 2026 :\n－ 1 apprenti âgé de 17 ans qui perçoit une rémunération à hauteur de 27 % du SMIC soit 504,10 € (valeur au 1er juin 2026),\n－ 1 stagiaire qui perçoit une gratification égale à 15 % du plafond horaire de la sécurité sociale (gratification légale), soit 659,44 € en juin 2026 pour 147 heures travaillées (valeur plafond 2026),\n－ 1 stagiaire qui perçoit une gratification égale à 20 % du plafond horaire de sécurité sociale (supérieure à la gratification légale), soit 879,26 € en juin 2026 pour 147 heures travaillées (valeur plafond 2026).\n－ Sur ce mois, la masse salariale brute de cette entreprise, laquelle inclut les rémunérations des salariés en CDI et de l’apprenti, ainsi que la gratification versée au second stagiaire pour sa part supérieure à 15 % du plafond horaire de la sécurité sociale est égale à 8 042,79 € et n’excède donc…\n＋ Une entreprise soumise à l’impôt sur les sociétés emploie en décembre 2026 :\n＋ 1 apprenti âgé de 17 ans qui perçoit une rémunération à hauteur de 27 % du SMIC soit 512,28 € (valeur au 1er décembre 2026),\n＋ 1 stagiaire qui perçoit une gratification égale à 15 % du plafond horaire de la sécurité sociale (gratification légale), soit 661,50 € en décembre 2026 pour 147 heures travaillées (valeur plafond 2026),\n＋ 1 stagiaire qui perçoit une gratification égale à 20 % du plafond horaire de sécurité sociale (supérieure à la gratification légale), soit 882 € en décembre 2026 pour 147 heures travaillées (valeur plafond 2026).\n＋ Sur ce mois, la masse salariale brute de cette entreprise, laquelle inclut les rémunérations des salariés en CDI et de l’apprenti, ainsi que la gratification versée au second stagiaire pour sa part supérieure à 15 % du plafond horaire de la sécurité sociale est égale à 6 732,78 € et n’excède donc…",
-          "lien": "https://boss.gouv.fr/portail/accueil/regles-dassujettissement/formationpro-apprentissage.html",
-          "date_texte": "2026-12-07",
-          "vu_le": "2026-12-07",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "outils",
-              "cible": "Net · Brut · Coût employeur",
-              "fichiers": [
-                "outils/module-salaire-cout-employeur.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : salaires minima",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Convertisseur Rémunération",
-              "fichiers": [
-                "outils/module-convertisseur.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : salaires minima",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "CPF & Formation",
-              "fichiers": [
-                "outils/module-formation.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : formation, alternance",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Alternance",
-              "fichiers": [
-                "outils/module-alternance.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : formation, alternance",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "grilles",
-              "cible": "Grilles de salaires (toutes conventions)",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Vérifier les grilles concernées",
-              "raison": "thème : salaires minima",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "grille-salaire-convention.html",
-                "smic-outre-mer-particularites-guide.html",
-                "formation-cpf.html",
-                "apprenti-alternant-hs-guide.html",
-                "contrat-apprentissage-guide.html",
-                "contrat-professionnalisation-guide.html"
-              ],
-              "action": "Relire les pages de fond sur ce thème",
-              "raison": "thème : salaires minima · thème : formation, alternance",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "outils",
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "boss-modifie",
-          "gravite": "haute",
-          "titre": "BOSS — Assiette générale : 8 paragraphe(s) modifié(s)",
-          "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ Un employeur embauche un apprenti à compter du 1er mars 2026. Il est rémunéré 1 200 € par mois. En septembre, il perçoit 500 € au titre de l’intéressement.\n－ Ce mois-ci ses éléments de rémunération pris en compte pour déterminer l’assiette de cotisations excèdent de 266 € le plafond de 50 % du SMIC (934 € en valeur au 1er juin 2026). Sa rémunération doit donc être assujettie à l’ensemble des prélèvements sociaux.\n－ L’assiette de cotisations sociales correspond à 266 € (1200 - 934 = 266).\n－ L’assiette de CSG-CRDS correspond à 761 € (1 200-934) * 98,25% + 500.\n＋ Un employeur embauche un apprenti à compter du 1er novembre 2026. Il est rémunéré 1 200 € par mois. En septembre, il perçoit 500 € au titre de l’intéressement.\n＋ Ce mois-ci ses éléments de rémunération pris en compte pour déterminer l’assiette de cotisations excèdent de 251 € le plafond de 50 % du SMIC (949 € en valeur au 1er décembre 2026). Sa rémunération doit donc être assujettie à l’ensemble des prélèvements sociaux.\n＋ L’assiette de cotisations sociales correspond à 251 € (1 200 - 949 = 251).\n＋ L’assiette de CSG-CRDS correspond à 747 € (1 200 - 949) * 98,25% + 500.",
-          "lien": "https://boss.gouv.fr/portail/accueil/regles-dassujettissement/assiette-generale.html",
-          "date_texte": "2026-12-07",
-          "vu_le": "2026-12-07",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "M2 · Heures mensualisées (paye)",
-              "fichiers": [
-                "paye/index.html"
-              ],
-              "action": "Vérifier que le calcul et les textes du module suivent la règle",
-              "raison": "thème : cotisations",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Net · Brut · Coût employeur",
-              "fichiers": [
-                "outils/module-salaire-cout-employeur.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : salaires minima · thème : cotisations",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Convertisseur Rémunération",
-              "fichiers": [
-                "outils/module-convertisseur.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : salaires minima",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Bulletin de Paie Décrypté",
-              "fichiers": [
-                "outils/module-bulletin.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : cotisations",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Lexique Bulletin",
-              "fichiers": [
-                "outils/module-lexique.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : cotisations",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "CPF & Formation",
-              "fichiers": [
-                "outils/module-formation.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : formation, alternance",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Alternance",
-              "fichiers": [
-                "outils/module-alternance.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : formation, alternance",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "CET",
-              "fichiers": [
-                "outils/module-cet.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : épargne salariale, CET",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Épargne Salariale",
-              "fichiers": [
-                "outils/module-epargne.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : épargne salariale, CET",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "grilles",
-              "cible": "Grilles de salaires (toutes conventions)",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Vérifier les grilles concernées",
-              "raison": "thème : salaires minima",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "grille-salaire-convention.html",
-                "smic-outre-mer-particularites-guide.html",
-                "csg-crds-salaire-guide.html",
-                "bulletin-paie-comprendre.html",
-                "hs-salaires-nets-bruts-guide.html",
-                "controle-redressement-urssaf-guide.html",
-                "formation-cpf.html",
-                "apprenti-alternant-hs-guide.html"
-              ],
-              "action": "Relire les pages de fond sur ce thème",
-              "raison": "thème : salaires minima · thème : cotisations · thème : formation, alternance · thème : épargne salariale, CET",
-              "auto": false,
-              "plus": 8
-            }
-          ],
-          "zones": [
-            "app",
-            "outils",
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "boss-modifie",
-          "gravite": "moyenne",
-          "titre": "BOSS — Jeunes entreprises innovantes : 9 paragraphe(s) modifié(s)",
-          "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ 12,31 € x 4,5 x 151,67 h = 8 401,76 € (valeur au 1er juin 2026)\n－ 12,31 € x 4,5 x 75,84 h = 4 201,16 € (valeur au 1er juin 2026)\n－ La rémunération mensuelle de référence dans cette entreprise est égale, au 1er juin 2026, à :\n－ 12,31 € x 36 h x 52/12 = 1 920,36 €\n－ 36 h x 52/12 = 156 heures\n＋ 12,51 € x 4,5 x 151,67 h = 8 538,26 € (valeur au 1er décembre 2026)\n＋ 12,51 € x 4,5 x 75,84 h = 4 269,41 € (valeur au 1er décembre 2026 )\n＋ La rémunération mensuelle de référence dans cette entreprise est égale, au 1er décembre 2026, à :\n＋ 12,51 € x 36 h x 52/12 = 1 951,56 €",
-          "lien": "https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/jeunes-entreprises-innovantes.html",
-          "date_texte": "2026-12-07",
-          "vu_le": "2026-12-07",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "veille",
-              "cible": "À trier",
-              "fichiers": [],
-              "action": "Aucune destination reconnue : lire et décider",
-              "raison": "non routé",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "veille"
-          ]
-        },
-        {
-          "categorie": "boss-modifie",
-          "gravite": "moyenne",
-          "titre": "BOSS — Avantages en nature : 6 paragraphe(s) modifié(s)",
-          "detail": "Une page du Bulletin officiel de la Sécurité sociale sur tes sujets a changé depuis la capture du 2026-12-03.\n\n－ Les personnes handicapées accueillies dans des établissements et services d’aide par le travail (ESAT) sont susceptibles d’être redevables d’une participation pour le financement des repas que les ESAT leur fournissent dont le montant est fixé par l’arrêté du 13 juillet 1978 à une fois le revenu…\n－ 2 fois le minimum garanti soit 8,70 € au 1er juin 2026 par journée,\n－ 1 fois le minimum garanti soit 4,35 euros au 1er juin 2026 pour un repas.\n＋ Les personnes handicapées accueillies dans des établissements et services d’aide par le travail (ESAT) sont susceptibles d’être redevables d’une participation pour le financement des repas que les ESAT leur fournissent dont le montant est fixé par l’arrêté du 13 juillet 1978 à une fois le revenu…\n＋ 2 fois le minimum garanti soit 8,78 € au 1er décembre 2026 par journée,\n＋ 1 fois le minimum garanti soit 4,39 € au 1er décembre 2026 pour un repas.",
-          "lien": "https://boss.gouv.fr/portail/accueil/avantages-en-nature-et-frais-pro/avantages-en-nature.html",
-          "date_texte": "2026-12-07",
-          "vu_le": "2026-12-07",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "outils",
-              "cible": "Avantages en nature",
-              "fichiers": [
-                "outils/module-avantages-nature.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : avantages et frais",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Bulletin de Paie Décrypté",
-              "fichiers": [
-                "outils/module-bulletin.html"
-              ],
-              "action": "Vérifier montants, règles et textes de l'outil",
-              "raison": "thème : avantages et frais",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "avantages-nature-numerique-guide.html",
-                "avantages-nature-vehicule-logement.html",
-                "frais-professionnels-remboursement.html",
-                "avantage-nature-repas-cantine-guide.html",
-                "indemnite-kilometrique-bareme-guide.html"
-              ],
-              "action": "Relire les pages de fond sur ce thème",
-              "raison": "thème : avantages et frais",
+              "raison": "thème : retraite",
               "auto": false,
               "plus": 0
             }
@@ -6055,7 +5004,7 @@
           "lien": "https://www.assemblee-nationale.fr/17/rapports/r3556.asp",
           "date_texte": "2026-12-07",
           "vu_le": "2026-12-07",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "grilles",
@@ -6083,8 +5032,8 @@
         {
           "categorie": "fichier-modifie",
           "gravite": "basse",
-          "titre": "380 fichiers modifiés (2026-12-07) : app, guide, MonLegiTexte",
-          "detail": "Simple constat : ces fichiers ont changé depuis le passage précédent. Si c'est toi qui as travaillé dessus, rien à faire.\n\nAPP (4) : menu.html, nouveautes.html, sw.js, grillepaye:ccn-data.json\n\nGUIDE (376) : abattoir-industrie-viande-heures-supplementaires.html, accident-travail-droits.html, accord-performance-collective-guide.html, acompte-avance-salaire-guide.html, aeronautique-spatial-heures-supplementaires.html, agence-communication-publicite-heures-supplementaires.html, agences-travail-temporaire-droits.html, agent-funeraire-pompes-funebres-hs.html, agent-immobilier-commercial-hs.html, agent-quai-manutentionnaire-hs.html, agent-securite-ronde-hs.html, agent-territorial-fonctions-techniques-hs.html, agriculture-heures-supplementaires.html, agriculture-maraichage-serre-heures-supplementaires.html, agroalimentaire-heures-supplementaires.html, aide-a-domicile-garde-malade-heures-supplementaires.html, aide-domicile-heures-supplementaires.html, aide-medico-psychologique-hs.html, aide-soignant-domicile-had-heures-supplementaires.html, aide-soignant-ehpad-heures-supplementaires.html, alimentation-biere-chocolat-heures-supplementaires.html, alimentation-succursales-heures-supplementaires.html, alsh-centres-loisirs-heures-supplementaires.html, amenagement-temps-partiel-aidant.html, animateur-periscolaire-heures-supplementaires.html, animateur-periscolaire-hs.html, apercu-nouveautes.html, apiculture-elevage-heures-supplementaires.html, apprenti-alternant-hs-guide.html, architecture-heures-supplementaires.html, architecture-interieure-decoration-heures-supplementaires.html, ardoises-marbre-materiaux-heures-supplementaires.html, artisan-patron-salarie-mixte-hs.html, ascensoriste-maintenance-elevateurs-heures-supplementaires.html, assistant-juridique-avocat-hs.html, assistant-rh-paie-hs.html, association-insertion-heures-supplementaires.html, assurance-mutuelle-heures-supplementaires.html, atsem-agent-scolaire-hs.html, audiovisuel-radio-heures-supplementaires.html, auto-ecole-conduite-heures-supplementaires.html, auto-entrepreneur-salarie-deguise.html, automobile-heures-supplementaires.html, auxiliaire-puericulture-hs.html, auxiliaire-vie-severe-polyhandicap-heures-supplementaires.html, avocats-heures-supplementaires.html, bijouterie-heures-supplementaires.html, boucher-charcutier-hs.html, boucher-grande-surface-hs.html, boucherie-heures-supplementaires.html, boulangerie-industrielle-heures-supplementaires.html, brancardier-agent-service-hospitalier-hs.html, bricolage-heures-supplementaires.html, btp-etam-heures-supplementaires.html, cabinet-conseil-management-heures-supplementaires.html, cabinet-medical-heures-supplementaires.html, cabinets-dentaires-heures-supplementaires.html, cadre-dirigeant-vs-cadre-autonome.html, caissier-grande-surface-heures-supplementaires.html, calcul-conges-payes-hs.html, camping-tourisme-plein-air-heures-supplementaires.html, caoutchouc-heures-supplementaires.html, carreleur-poseur-revetement-hs.html, casino-heures-supplementaires.html, caves-cooperatives-viticoles-heures-supplementaires.html, centre-contact-outsourcing-heures-supplementaires.html, centres-equestres-heures-supplementaires.html, centres-medico-psychologiques-hs-supplementaires.html, ceramique-porcelaine-heures-supplementaires.html, charge-clientele-assurance-hs.html, charge-de-mission-association-hs.html, charpentier-couvreur-hs.html, charte-ethique-deontologie-guide.html, chauffeur-livreur-vl-heures-supplementaires.html, chauffeur-poids-lourd-hs.html, chef-chantier-heures-supplementaires.html, chef-projet-it-hs.html, ciment-heures-supplementaires.html, cinema-production-audiovisuelle-heures-supplementaires.html, clause-objectifs-remuneration-variable-guide.html, clcc-lutte-cancer-heures-supplementaires.html, clerc-de-notaire-hs.html, coiffeur-domicile-independant-hs.html, coiffeur-estheticien-hs.html, coiffure-esthetique-heures-supplementaires.html, commerce-animaux-heures-supplementaires.html, commerce-detail-heures-supplementaires.html, commerce-gros-alimentaire-heures-supplementaires.html, commerce-gros-non-alimentaire-heures-supplementaires.html, community-manager-digital-hs.html, comptable-expert-hs-guide.html, compte-epargne-temps-guide.html, conducteur-engins-travaux-publics-hs.html, conducteur-travaux-hs.html, conge-creation-entreprise-guide.html, conge-parental-educatif-guide.html, conge-sabbatique-enrichi.html, conges-payes-maladie-report-guide.html, congres-salons-heures-supplementaires.html, consultant-independant-portage-hs.html, contrat-professionnalisation-guide.html, controleur-sncf-conducteur-train-hs.html, cooperatives-consommation-heures-supplementaires.html, coursier-velo-livreur-hs.html, creation-graphisme-heures-supplementaires.html, creche-petite-enfance-heures-supplementaires.html, credit-impot-services-personne.html, cuisinier-chef-heures-supplementaires.html, cumul-emplois-obligation-loyaute.html, data-scientist-ia-hs.html, developpeur-web-hs-guide.html, dialyse-centres-heures-supplementaires.html, directeur-artistique-spectacle-hs.html, don-jours-repos-solidarite.html, doublage-audiovisuel-heures-supplementaires.html, dpae-formalites-embauche-guide.html, drive-logistique-ecommerce-heures-supplementaires.html, droit-deconnexion-guide.html, durees-maximales-travail-guide.html, eau-assainissement-heures-supplementaires.html, ecole-musique-danse-heures-supplementaires.html, editeur-livre-heures-supplementaires.html, editeurs-logiciels-heures-supplementaires.html, edition-jeux-heures-supplementaires.html, edition-musicale-heures-supplementaires.html, educateur-specialise-hs.html, electricien-batiment-heures-supplementaires.html, electronique-electrique-heures-supplementaires.html, eleve-ingenieur-stagiaire-longue-duree-hs.html, employe-banque-guichet-hs.html, employe-libre-service-hs.html, energie-gaz-heures-supplementaires.html, energie-renouvelable-eolien-solaire-heures-supplementaires.html, enseignant-prive-professeur-hs.html, enseignement-prive-heures-supplementaires.html, epargne-salariale-participation-guide.html, equipements-thermiques-heures-supplementaires.html, expert-judiciaire-heures-supplementaires.html, expertise-comptable-heures-supplementaires.html, femme-valet-chambre-hs.html, ferroviaire-heures-supplementaires.html, fiche-paie-dematerialisee-guide.html, finance-societes-heures-supplementaires.html, fleuriste-heures-supplementaires.html, fleuriste-vendeur-boutique-hs.html, fonderie-forge-heures-supplementaires.html, fonderie-non-ferreux-heures-supplementaires.html, formation-professionnelle-heures-supplementaires.html, foyers-jeunes-travailleurs-heures-supplementaires.html, franchise-commerce-heures-supplementaires.html, fruits-legumes-export-heures-supplementaires.html, ganterie-cuir-heures-supplementaires.html, gardiennage-immeuble-heures-supplementaires.html, geometre-expert-heures-supplementaires.html, geometre-expert-topographe-heures-supplementaires.html, gestionnaire-copropriete-hs.html, greve-droits-salaries-guide.html, groupement-employeurs-temps-partage.html, grutier-btp-heures-supplementaires.html, grutier-levagiste-heures-supplementaires.html, guide-redaction-lettre-mise-en-demeure.html, habillement-heures-supplementaires.html, handicap-travail-protege-heures-supplementaires.html, hlm-bailleurs-heures-supplementaires.html, horloger-bijoutier-artisan-hs.html, horlogerie-bijouterie-industrie-heures-supplementaires.html, horticulture-pepiniere-heures-supplementaires.html, hote-accueil-standardiste-hs.html, hotellerie-chaine-heures-supplementaires.html, hotellerie-plein-air-heures-supplementaires.html, hs-fonctionnaires-agents-publics.html, hs-horaires-variables-imposes.html, hs-meme-groupe-entreprises.html, hs-non-pris-en-compte-entreprise-rachetee.html, hs-pendant-conge-paye.html, hs-travail-a-distance-international.html, huissier-commissaire-justice-hs-supplementaires.html, huissiers-commissaires-justice-heures-supplementaires.html, hypermarche-supermarche-heures-supplementaires.html, ia-data-cyber-heures-supplementaires.html, ifsi-ecole-soins-infirmiers-heures-supplementaires.html, immobilier-heures-supplementaires.html, import-export-heures-supplementaires.html, imprimerie-heures-supplementaires.html, imprimeur-technicien-prepresse-hs.html, inaptitude-guide.html, indemnite-transport-guide.html, industrie-bois-ameublement-heures-supplementaires.html, industrie-ceramique-verre-heures-supplementaires.html, industrie-chimique-petrochimie-heures-supplementaires.html, industrie-cuir-maroquinerie-luxe-heures-supplementaires.html, industrie-electronique-composants-heures-supplementaires.html, industrie-papier-emballage-heures-supplementaires.html, industrie-pharmaceutique-heures-supplementaires.html, industrie-textile-habillement-heures-supplementaires.html, industries-agroalimentaires-diverses-heures-supplementaires.html, industries-mode-chapellerie-heures-supplementaires.html, infirmier-hopital-heures-supplementaires.html, informatique-heures-supplementaires.html, ingenieur-bureau-etudes-hs.html, ingenieur-qhse-hs.html, inspection-travail-signalement-guide.html, instruments-mesure-precision-heures-supplementaires.html, interim-agence-emploi-heures-supplementaires.html, interim-cdd-droits-specifiques-guide.html, interim-vs-cdd-vs-cdi-comparatif.html, jardinier-espaces-verts-municipal-hs.html, jeune-travailleur-mineur-hs.html, jeux-video-studio-heures-supplementaires.html, jouets-puericulture-heures-supplementaires.html, jurisprudence-hs-recentes-guide.html, juriste-entreprise-hs.html, kinesitherapeute-salarie-hs.html, labo-biologie-heures-supplementaires.html, librairie-heures-supplementaires.html, location-vehicules-heures-supplementaires.html, logistique-heures-supplementaires.html, loueur-courte-duree-heures-supplementaires.html, macon-coffreur-hs.html, magasin-populaire-variete-heures-supplementaires.html, magasinier-cariste-heures-supplementaires.html, magasinier-cariste-hs.html, maisons-familiales-rurales-heures-supplementaires.html, maladie-enfant-conges-guide.html, maladie-professionnelle-guide.html, maladie-professionnelle-inaptitude-heures-supplementaires.html, manager-equipe-production-hs.html, maraichage-horticulture-heures-supplementaires.html, marine-marchande-marins-heures-supplementaires.html, maroquinerie-cuir-heures-supplementaires.html, maxi-discount-hard-discount-heures-supplementaires.html, medecin-pharmacien-salarie-hs.html, merchandiser-commercial-terrain-hs.html, messagerie-livraison-heures-supplementaires.html, meubles-bois-heures-supplementaires.html, meunerie-semoulerie-heures-supplementaires.html, militaire-gendarmerie-reserve-hs.html, minerais-carrieres-heures-supplementaires.html, mobilite-volontaire-securisee-guide.html, moniteur-auto-ecole-hs.html, musique-enregistrement-heures-supplementaires.html, navigation-interieure-heures-supplementaires.html, negociation-collective-accord-entreprise.html, negociation-individuelle-avenant.html, negociation-salaire-guide.html, negociation-salaire-heures-supplementaires.html, nettoyage-entretien-heures-supplementaires.html, notaire-clerc-specialise-heures-supplementaires.html, notariat-heures-supplementaires.html, operateur-cnc-machiniste-hs.html, opticien-lunetier-conseil-hs.html, optimisation-fiscale-remuneration.html, optique-heures-supplementaires.html, organisation-temps-travail-guide.html, ouvrier-agricole-saisonnier-heures-supplementaires.html, ouvrier-agricole-saisonnier-hs.html, papier-carton-heures-supplementaires.html, particuliers-employeurs-heures-supplementaires.html, patron-paie-hs-bons-cadeaux.html, paysage-jardinage-heures-supplementaires.html, paysagiste-jardinier-hs.html, peche-maritime-heures-supplementaires.html, peintre-batiment-heures-supplementaires.html, periode-essai-rupture-guide.html, personnel-navigation-aerienne-heures-supplementaires.html, petrole-heures-supplementaires.html, pharma-industrie-heures-supplementaires.html, pharmacien-officine-hs.html, plasturgie-heures-supplementaires.html, plombier-chauffagiste-btp-hs.html, plongeur-commis-cuisine-hs.html, pneumatique-aluminium-heures-supplementaires.html, pneumatique-caoutchouc-plastique-heures-supplementaires.html, pompes-funebres-heures-supplementaires.html, pompier-sapeur-hs.html, portabilite-droits-mobilite-guide.html, portage-salarial-heures-supplementaires.html, porteur-courrier-distribution-hs.html, preavis-dispense-indemnite.html, premier-emploi-hs-guide.html, preparateur-commandes-hs.html, preretrait-dispotifs-fin-carriere.html, presse-journaliste-agence-heures-supplementaires.html, presse-media-heures-supplementaires.html, prestataires-tertiaire-heures-supplementaires.html, prevention-addictions-travail-guide.html, prevoyance-incapacite-invalidite-guide.html, prise-acte-rupture-guide.html, profession-liberale-independant-converti-salarie.html, professions-liberales-heures-supplementaires.html, promotion-immobiliere-heures-supplementaires.html, proprete-services-heures-supplementaires.html, protection-lanceur-alerte-guide.html, protection-representants-personnel.html, prud-hommes-procedure-guide.html, psychologue-salarie-hs.html, publicite-regies-heures-supplementaires.html, rachat-trimestres-hs-salarie-guide.html, rachat-trimestres-retraite-hs.html, radio-television-technicien-heures-supplementaires.html, ramonage-entretien-fumisterie-heures-supplementaires.html, receptionniste-clinique-veterinaire-hs.html, recherche-scientifique-heures-supplementaires.html, reconversion-professionnelle-guide.html, recuperation-dechets-heures-supplementaires.html, regles-hs-transport-routier-detail.html, regles-paie-bulletins-specifiques.html, responsable-rayon-grande-surface-hs.html, restauration-collective-heures-supplementaires.html, restauration-etablissements-sante-heures-supplementaires.html, restauration-gastronomique-etoilee-heures-supplementaires.html, restauration-rapide-heures-supplementaires.html, retour-maternite-hs-guide.html, retraite-progressive-guide.html, rh-conseil-heures-supplementaires.html, risques-psychosociaux-prevention-guide.html, sage-femme-salariee-hs.html, salaire-variable-commissions-bonus.html, salarie-multi-employeurs-hs.html, salarie-prive-emploi-senior-hs.html, sanitaire-social-prive-heures-supplementaires.html, sante-animale-veterinaire-clinique-heures-supplementaires.html, sante-privee-heures-supplementaires.html, securite-defense-heures-supplementaires.html, securite-sociale-heures-supplementaires.html, senior-approche-retraite-hs.html, serveur-salle-heures-supplementaires.html, services-funeraires-cremation-heures-supplementaires.html, services-personne-heures-supplementaires.html, services-proprete-milieu-industriel-heures-supplementaires.html, soins-suite-readaptation-ssr-heures-supplementaires.html, solderie-destockage-heures-supplementaires.html, sommelier-barman-hs.html, soudeur-chaudronnier-heures-supplementaires.html, spectacle-vivant-heures-supplementaires.html, sport-heures-supplementaires.html, sport-professionnel-salarie-heures-supplementaires.html, sucrerie-distillerie-heures-supplementaires.html, surveillance-vie-privee-travail.html, surveillant-etablissement-hs.html, technicien-alarme-securite-electronique-heures-supplementaires.html, technicien-maintenance-industrielle-hs.html, technicien-veterinaire-laboratoire-analyse-hs.html, telecoms-heures-supplementaires.html, teletravail-sante-securite-guide.html, televendeur-centre-appels-hs.html, temps-plein-vers-temps-partiel-guide.html, textile-heures-supplementaires.html, thalasso-spa-heures-supplementaires.html, thermalisme-thalasso-heures-supplementaires.html, ticket-restaurant-titres-avantages.html, tourisme-agences-heures-supplementaires.html, traiteurs-reception-heures-supplementaires.html, transport-aerien-heures-supplementaires.html, transport-aerien-sol-heures-supplementaires.html, transport-sanitaire-ambulancier-heures-supplementaires.html, transports-ports-manutention-heures-supplementaires.html, travail-dominical-zones-touristiques-guide.html, travail-equipe-feu-continu-guide.html, travail-interimaire-heures-supplementaires.html, travail-saisonnier-droits.html, travailleur-frontalier-france-suisse-hs.html, travailleur-frontalier-luxembourg-hs.html, travailleur-handicape-milieu-ordinaire-hs.html, travaux-agricoles-ruraux-heures-supplementaires.html, travaux-publics-heures-supplementaires.html, vendeur-automobile-hs.html, vendeur-conseil-magasin-hs.html, vendeur-luxe-bijouterie-hs.html, vente-distance-heures-supplementaires.html, verre-heures-supplementaires.html, veterinaire-auxiliaire-hs.html, veterinaires-heures-supplementaires.html, vigneron-viticulture-heures-supplementaires.html, vins-spiritueux-heures-supplementaires.html, vrp-representants-heures-supplementaires.html",
+          "titre": "9 fichiers modifiés (2026-12-10) : app, guide, MonLegiTexte",
+          "detail": "Simple constat : ces fichiers ont changé depuis le passage précédent. Si c'est toi qui as travaillé dessus, rien à faire.\n\nAPP (5) : menu.html, nouveautes.html, sw.js, module:fox, outil:module-archives.html\n\nGUIDE (4) : avantage-nature-repas-cantine-guide.html, cuisinier-chef-heures-supplementaires.html, plongeur-commis-cuisine-hs.html, preuve-heures-travail-guide.html",
           "nouveau": true,
           "cibles": [
             {
@@ -6101,10 +5050,21 @@
               "plus": 0
             },
             {
-              "zone": "grilles",
-              "cible": "GrillePaye (données et page)",
+              "zone": "app",
+              "cible": "M3 · Fox, moteur juridique",
               "fichiers": [
-                "GrillePaye/ccn-data.json"
+                "fox/index.html"
+              ],
+              "action": "Simple constat — rien à faire si c'est ton travail",
+              "raison": "",
+              "auto": true,
+              "plus": 0
+            },
+            {
+              "zone": "outils",
+              "cible": "Conservation Documents RH",
+              "fichiers": [
+                "outils/module-archives.html"
               ],
               "action": "Simple constat — rien à faire si c'est ton travail",
               "raison": "",
@@ -6115,24 +5075,20 @@
               "zone": "guide",
               "cible": "Pages du guide",
               "fichiers": [
-                "abattoir-industrie-viande-heures-supplementaires.html",
-                "accident-travail-droits.html",
-                "accord-performance-collective-guide.html",
-                "acompte-avance-salaire-guide.html",
-                "aeronautique-spatial-heures-supplementaires.html",
-                "agence-communication-publicite-heures-supplementaires.html",
-                "agences-travail-temporaire-droits.html",
-                "agent-funeraire-pompes-funebres-hs.html"
+                "avantage-nature-repas-cantine-guide.html",
+                "cuisinier-chef-heures-supplementaires.html",
+                "plongeur-commis-cuisine-hs.html",
+                "preuve-heures-travail-guide.html"
               ],
               "action": "Simple constat — rien à faire si c'est ton travail",
               "raison": "",
               "auto": true,
-              "plus": 368
+              "plus": 0
             }
           ],
           "zones": [
             "app",
-            "grilles",
+            "outils",
             "guide"
           ]
         }

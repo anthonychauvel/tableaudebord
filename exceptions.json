@@ -2348,8 +2348,7 @@
     "categorie": "run-en-retard",
     "cle": "[OIT] Dernier run vieux de",
     "date": "2026-12-08",
-    "note": "Run manuel du workflow OIT demandé le 08/12/2026 (Run workflow).",
-    "mode": "jusqu_au",
+    "note": "Run manuel du workflow OIT demandé (Run workflow). Exception temporaire : l'alerte revient après le 15/12 si le run n'est pas reparti.",
     "expire": "2026-12-15"
   },
   {
@@ -2435,5 +2434,35 @@
     "cle": "BOSS — Jeunes entreprises innovantes",
     "date": "2026-12-08",
     "note": "JEI : plafond recalculé au SMIC 01/12/2026, hors champ de l'appli."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 13 novembre 2026 portant extension",
+    "date": "2026-12-10",
+    "note": "Arrêtés d'extension du 13/11/2026 (JO 04/12) lus dans le dépôt droit : avenants frais de santé / prévoyance (IDCC 1996, 1285, 2336, 1527, 3016, 3251, 2098, 3168, 1978, 1267, 637, 500, 2190, 2021, 843). Aucune grille, prime, règle HS, temps partiel ou forfait changée."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 24 novembre 2026 portant extension",
+    "date": "2026-12-10",
+    "note": "Arrêtés d'extension du 24/11/2026 (JO 04/12) lus : frais de santé / prévoyance (IDCC 1555, 1404, 1621). Aucune grille ni règle de temps de travail changée."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 30 novembre 2026 fixant la liste des comités sociaux d'administration",
+    "date": "2026-12-10",
+    "note": "Fonction publique (ministère des armées, CSA) : hors champ salariés de droit privé."
+  },
+  {
+    "categorie": "texte-parlement",
+    "cle": "N° 3591 - Proposition de loi de M. Pierre Cazeneuve",
+    "date": "2026-12-10",
+    "note": "Proposition de loi déposée le 08/12/2026 (36e heure hebdomadaire obligatoire) : simple dépôt, rien ne change tant qu'elle n'est pas votée. À revoir si elle est inscrite à l'ordre du jour."
+  },
+  {
+    "categorie": "texte-parlement",
+    "cle": "N° 3556 rapport",
+    "date": "2026-12-10",
+    "note": "Rapport AN sur le PLFSS 2027 (n° 3488, pas un IDCC) : aucune grille concernée, rien à changer dans l'appli."
   }
 ]

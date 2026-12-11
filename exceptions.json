@@ -2464,5 +2464,265 @@
     "cle": "N° 3556 rapport",
     "date": "2026-12-10",
     "note": "Rapport AN sur le PLFSS 2027 (n° 3488, pas un IDCC) : aucune grille concernée, rien à changer dans l'appli."
+  },
+  {
+    "_bloc": "=== VEILLE DU 11/12/2026 ==="
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L1134-1 (CT)",
+    "date": "2026-12-11",
+    "note": "Vérifié le 11/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L1235-1 (CT)",
+    "date": "2026-12-11",
+    "note": "Vérifié le 11/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L1232-1 (CT)",
+    "date": "2026-12-11",
+    "note": "Vérifié le 11/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L1231-1 (CT)",
+    "date": "2026-12-11",
+    "note": "Vérifié le 11/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L1233-21 (CT)",
+    "date": "2026-12-11",
+    "note": "Vérifié le 11/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L1225-33 (CT)",
+    "date": "2026-12-11",
+    "note": "Vérifié le 11/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L1227-1 (CT)",
+    "date": "2026-12-11",
+    "note": "Vérifié le 11/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L1142-8 (CT)",
+    "date": "2026-12-11",
+    "note": "Vérifié le 11/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "81 quater (CGI)",
+    "date": "2026-12-11",
+    "note": "Vérifié le 11/12/2026 : même version, limite de 7 500 € inchangée ; espaces seulement."
+  },
+  {
+    "categorie": "changement-reel",
+    "cle": "[Aspirateur principal (France)]",
+    "date": "2026-12-11",
+    "note": "Run du 11/12/2026 : ré-injection Légifrance (refInjection, liens, espaces) sur 509 articles du code du travail, surtout L11xx-L12xx ; aucun article HS / temps partiel / repos modifié sur le fond. Avenants CCN traités un par un.",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Décret n° 2026-1130 du 30 novembre 2026",
+    "date": "2026-12-11",
+    "note": "Astreintes des ingénieurs et techniciens des EPST (fonction publique) : hors champ salariés de droit privé."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 30 novembre 2026 fixant les montants d'indemnisation des astreintes",
+    "date": "2026-12-11",
+    "note": "Montants d'astreinte des EPST (fonction publique) : hors champ."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 30 novembre 2026 modifiant l'arrêté du 26 novembre 2003 fixant la liste des astreintes",
+    "date": "2026-12-11",
+    "note": "Liste des astreintes DGAC (fonction publique) : hors champ."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-12-02, n° 25-16.310",
+    "date": "2026-12-11",
+    "note": "Preuve des HS : relevé imparfait du salarié non écartable si l'employeur ne produit aucun contrôle. Intégré au guide (preuve-heures-travail) le 11/12/2026 ; mention Fox proposée."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-12-02, n° 25-17.862",
+    "date": "2026-12-11",
+    "note": "HS faites malgré l'interdiction mais nécessaires aux tâches = dues. Intégré au guide (preuve-heures-travail) le 11/12/2026 ; mention Fox proposée."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-12-02, n° 25-17.287",
+    "date": "2026-12-11",
+    "note": "Activité partielle déclarée alors que le salarié travaillait = travail dissimulé intentionnel. Intégré au guide (travail-dissimule-hs-non-declarees-2026) le 11/12/2026."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-12-02, n° 25-18.819",
+    "date": "2026-12-11",
+    "note": "Démission équivoque après alertes sur la charge de travail = prise d'acte. Intégré au guide (prise-acte-rupture) et à l'outil Comparatif ruptures le 11/12/2026."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-12-02, n° 25-20.764",
+    "date": "2026-12-11",
+    "note": "Indemnité de CP sur rappel d'HS : le juge doit dire sur quoi il se fonde (motivation). Règle du dixième inchangée, rien à changer."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-12-02, n° 25-16.677",
+    "date": "2026-12-11",
+    "note": "Liberté d'expression et omission de statuer (procédure) : hors champ calcul."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-12-02, n° 25-17.417",
+    "date": "2026-12-11",
+    "note": "Clôture de l'instruction / faute grave CDD CIFRE : procédure, hors champ."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-12-02, n° 25-17.629",
+    "date": "2026-12-11",
+    "note": "Accord RATP du 17/04/2007 (IDCC 1424) : maintien du salaire après agression même si le salarié l'a provoquée. Hors champ calcul HS."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-12-02, n° 25-20.060",
+    "date": "2026-12-11",
+    "note": "Harcèlement moral : le juge examine l'ensemble des éléments, certificats médicaux compris (jurisprudence constante)."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-12-09, n° 24-19.971",
+    "date": "2026-12-11",
+    "note": "Procédure d'appel (dispositif des conclusions, articles 562 et 954 CPC) : hors champ."
+  },
+  {
+    "categorie": "nouvelle-jurisprudence",
+    "cle": "Cour de cassation Chambre sociale, 2026-12-09, n° 25-11.321",
+    "date": "2026-12-11",
+    "note": "Pourvoi irrecevable (jugement susceptible d'appel) : hors champ."
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 998 — Accord du 17 juillet 2026",
+    "date": "2026-12-11",
+    "note": "Grille 998 refaite le 11/12/2026 : RMAPG niveaux 1 à 9 au 01/07/2026 + primes (accord du même jour) dans la note."
+  },
+  {
+    "categorie": "grille-perimee",
+    "cle": "IDCC 998 : grille dépassée",
+    "date": "2026-12-11",
+    "note": "Grille refaite le 11/12/2026 sur l'accord du 17/07/2026.",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1256 — Accord du 17 juillet 2026",
+    "date": "2026-12-11",
+    "note": "Grille 1256 refaite le 11/12/2026 : RMAPG des 12 coefficients (65 à 180) au 01/07/2026, point 46,45 €."
+  },
+  {
+    "categorie": "grille-perimee",
+    "cle": "IDCC 1256 : grille dépassée",
+    "date": "2026-12-11",
+    "note": "Grille refaite le 11/12/2026 sur l'accord du 17/07/2026.",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1182 — Accord du",
+    "date": "2026-12-11",
+    "note": "Accords du 02/04 et du 15/09/2026 déjà intégrés (point 12,14 € au 01/09/2026, note de la grille du 24/11/2026)."
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1396 — Bretagne Ouest-Atlantique",
+    "date": "2026-12-11",
+    "note": "Accord régional non étendu, minima sous le SMIC : rien à corriger, note ajoutée le 11/12/2026."
+  },
+  {
+    "categorie": "grille-perimee",
+    "cle": "IDCC 1396 : grille dépassée",
+    "date": "2026-12-11",
+    "note": "Seul texte plus récent = accord régional Bretagne sous le SMIC ; grille nationale inchangée (note 11/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "grille-sur-texte-ancien",
+    "cle": "IDCC 1483 : grille construite",
+    "date": "2026-12-11",
+    "note": "L'accord du 12/06/2026 ne vise que Mayotte ; l'avenant n° 29 reste la grille nationale (note 11/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1483 — Accord du 12 juin 2026",
+    "date": "2026-12-11",
+    "note": "Accord propre à Mayotte (convergence sociale) : grille nationale inchangée, note ajoutée le 11/12/2026."
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1285 — Avenant du 16 juillet 2026",
+    "date": "2026-12-11",
+    "note": "Déjà intégré à la grille 1285 (groupe 8 rectifié, en vigueur au 01/08/2026)."
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1285 — Accord du 22 juillet 2026 relatif aux forfaits en jours",
+    "date": "2026-12-11",
+    "note": "Accord non étendu : forfait jours 218 j max (235 avec renonciation, +10 % min), salaire minimal spécifique au-delà de 204 j. Passage de fj:false à fj:true proposé pour ccn/conventions-collectives.js."
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1480 — Avenant n° 5 du 6 juillet 2026",
+    "date": "2026-12-11",
+    "note": "Déjà intégré : onglet « Agences de presse » au 01/09/2026."
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1480 — Accord du 17 juillet 2026",
+    "date": "2026-12-11",
+    "note": "Radiodiffusion : déjà dans la note de la grille 1480 (points A et B au 01/12/2026)."
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1170 — Avenant n° 19",
+    "date": "2026-12-11",
+    "note": "Tuiles et briques : convention absente de GrillePaye, pas de grille à mettre à jour."
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1286 — Avenant n° 44",
+    "date": "2026-12-11",
+    "note": "Déjà intégré à la grille 1286 (novembre 2026)."
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1424 — Avenant du 1er juillet 2026",
+    "date": "2026-12-11",
+    "note": "Emploi, alternance, formation, fin de carrière : aucune règle de salaire, HS ou temps partiel chiffrée. Outils Formation et Alternance non concernés."
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1431 — Accord du 9 juillet 2026",
+    "date": "2026-12-11",
+    "note": "Déjà intégré à la grille 1431 (applicable au 01/11/2026)."
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 953 — Avenant n° 65",
+    "date": "2026-12-11",
+    "note": "Déjà intégré à la grille 953 (27/10/2026)."
   }
 ]

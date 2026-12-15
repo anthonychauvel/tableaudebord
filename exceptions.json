@@ -2724,5 +2724,215 @@
     "cle": "IDCC 953 — Avenant n° 65",
     "date": "2026-12-11",
     "note": "Déjà intégré à la grille 953 (27/10/2026)."
+  },
+  {
+    "categorie": "grille-sur-texte-ancien",
+    "cle": "IDCC 1536 : grille construite",
+    "date": "2026-12-15",
+    "note": "Grille refaite le 15/12/2026 sur l'avenant n° 2026/3 du 29/06/2026 (minima au 1er juin 2026, 24 échelons ; I-1 et I-2 sous le SMIC → SMIC).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "grille-sur-texte-ancien",
+    "cle": "IDCC 1480 : grille construite",
+    "date": "2026-12-15",
+    "note": "Faux positif : le texte « plus récent » est l'accord du 17/07/2026 des journalistes de la radiodiffusion (champ IDCC 1922, déjà repris : points 15,41 / 10,22). La grille agences de presse (avenant n° 5 du 06/07/2026) reste la bonne.",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "changement-reel",
+    "cle": "[Aspirateur principal (France)]",
+    "date": "2026-12-15",
+    "note": "Run du 15/12/2026 : 145 changements = ré-injection Légifrance (espaces avant la ponctuation) sur des articles CT L2xxx et des index CCN ; aucun article HS / temps partiel / repos modifié sur le fond. Avenants CCN traités un par un.",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L2242-20 (CT)",
+    "date": "2026-12-15",
+    "note": "Vérifié le 15/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L2312-8 (CT)",
+    "date": "2026-12-15",
+    "note": "Vérifié le 15/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L2411-1 (CT)",
+    "date": "2026-12-15",
+    "note": "Vérifié le 15/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L2242-17 (CT)",
+    "date": "2026-12-15",
+    "note": "Vérifié le 15/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L2523-10 (CT)",
+    "date": "2026-12-15",
+    "note": "Vérifié le 15/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L2242-13 (CT)",
+    "date": "2026-12-15",
+    "note": "Vérifié le 15/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "contenu-article-modifie",
+    "cle": "L2312-1 (CT)",
+    "date": "2026-12-15",
+    "note": "Vérifié le 15/12/2026 : même version en vigueur, seuls des espaces avant la ponctuation ont changé (nouvelle injection Légifrance). Changement de forme seulement."
+  },
+  {
+    "categorie": "nouveau-texte-jorf",
+    "cle": "Arrêté du 30 novembre 2026 modifiant l'arrêté du 8 juillet 2019",
+    "date": "2026-12-15",
+    "note": "Répartition (imputation) de la réduction générale entre les caisses (maladie, vieillesse, famille, AT/MP…) après la LFSS 2026 : technique, ne change ni le montant ni le calcul de la réduction. Rien à modifier dans M2, Bulletin, Net/Brut/Coût employeur, Lexique (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1486 — Accord du 9 juillet 2026",
+    "date": "2026-12-15",
+    "note": "Transition environnementale : sans effet sur la grille ni sur les règles HS (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1486 — Adhésion par lettre du 4 août 2026",
+    "date": "2026-12-15",
+    "note": "Adhésion de la FIECI (comité paritaire) : sans effet (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1505 — Avenant du 2 juillet 2026 à l'accord du 17 janvier 2023",
+    "date": "2026-12-15",
+    "note": "Travail de nuit, jours fériés, heures complémentaires (art. 34-4 : 1/3 du contrat, 10 %/25 % légaux, prévenance 3 jours ouvrés), CET. Déjà conforme dans l'appli (Mizuki : plafond 1/3, prévenance 3 jours) ; aucune règle HS propre ; outils Temps & Repos, Modulation, Fériés et guide sans règle 1505 (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1505 — Avenant du 2 juillet 2026 relatif à la classification",
+    "date": "2026-12-15",
+    "note": "Nouvelle classification par critères classants, sans montants ; grille de l'accord du 10/02/2026 conservée, note ajoutée dans GrillePaye (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1513 — Avenant n° 47",
+    "date": "2026-12-15",
+    "note": "Déjà repris dans GrillePaye (minima au 1er septembre 2026, veille du 01/12/2026) ; guide sans montant de branche (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1518 — Avenant n° 212",
+    "date": "2026-12-15",
+    "note": "Révision des titres prévoyance et frais de santé : sans effet sur HS, temps partiel ni grille (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1518 — Accord du 18 juin 2026 relatif à la création",
+    "date": "2026-12-15",
+    "note": "Certificats complémentaires de qualification : sans effet (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1518 — Avenant n° 213",
+    "date": "2026-12-15",
+    "note": "V1 7,41 € et V2 6,84 € au 1er janvier 2027 : ajoutés dans GrillePaye (prochain), grille 2026 inchangée ; guide sans valeur de point (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1527 — Avenant n° 112",
+    "date": "2026-12-15",
+    "note": "Congé enfant handicap/pathologie (10 jours) : sans effet sur durée du travail, HS ni grille (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1536 — Avenant n° 2026/3",
+    "date": "2026-12-15",
+    "note": "Grille refaite le 15/12/2026 sur cet avenant (minima au 1er juin 2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1555 — Accord du 24 juin 2026",
+    "date": "2026-12-15",
+    "note": "Salariés proches aidants : sans effet sur temps partiel ni grille (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1586 — Accord du 15 juin 2026",
+    "date": "2026-12-15",
+    "note": "Forfait jours (cadres coef ≥ 350, 218 jours, non étendu) : forfait jours activé pour l'IDCC 1586 dans ccn/conventions-collectives.js (à valider) ; grille inchangée (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1589 — Avenant du 24 juin 2026",
+    "date": "2026-12-15",
+    "note": "Déjà repris dans GrillePaye (minima au 1er juillet 2026, mise à jour du 17/10/2026) ; guide sans montant (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1606 — Accord du 22 juin 2026",
+    "date": "2026-12-15",
+    "note": "CQP Vendeur : sans effet (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1606 — Accord du 29 juillet 2026",
+    "date": "2026-12-15",
+    "note": "Déjà repris dans GrillePaye (grille au 1er septembre 2026) ; guide sans montant (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1631 — Accord du 20 juillet 2026",
+    "date": "2026-12-15",
+    "note": "Participation aux résultats : sans effet (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1790 — Avenant n° 77",
+    "date": "2026-12-15",
+    "note": "CPPNI : sans effet (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1790 — Avenant n° 78",
+    "date": "2026-12-15",
+    "note": "Programme de révision de la CCN (futur accord temps de travail à négocier) : aucune règle HS modifiée pour l'instant (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1880 — Avenant du 30 avril 2026",
+    "date": "2026-12-15",
+    "note": "Médaille d'honneur du travail : sans effet (15/12/2026).",
+    "mode": "jusqu_au"
+  },
+  {
+    "categorie": "nouvel-avenant-ccn",
+    "cle": "IDCC 1922 — Accord du 17 juillet 2026",
+    "date": "2026-12-15",
+    "note": "Déjà repris dans GrillePaye (points A 15,41 € / B 10,22 €, veille du 01/12/2026) ; guide sans valeur de point (15/12/2026).",
+    "mode": "jusqu_au"
   }
 ]

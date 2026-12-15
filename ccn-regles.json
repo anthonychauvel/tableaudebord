@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-11T02:42:19.050Z",
+  "genere": "2026-12-15T06:40:23.035Z",
   "versionSource": "5.7.0",
   "nombreGroupes": 23,
   "entrees": [
@@ -1361,7 +1361,7 @@
       "taux2": 50,
       "contingent": 130,
       "maxHebdo": 48,
-      "notes": "Art. L3121-22. Base légale applicable à toutes les CCN sans disposition spécifique. | IDCC 1285 : art. VI.9 : 130 h ; majorations calculées à l'année (art. VI.12 : 25 % pour les 80 premières HS de l'année, 50 % ensuite), non modélisé"
+      "notes": "Art. L3121-22. Base légale applicable à toutes les CCN sans disposition spécifique. | IDCC 1285 : art. VI.9 : 130 h ; majorations calculées à l'année (art. VI.12 : 25 % pour les 80 premières HS de l'année, 50 % ensuite), non modélisé. Forfait jours : art. VI.16 (accord du 22/07/2026, non étendu) : 218 j max, 235 j avec renonciation (+10 % min), salaire minimal spécifique au-delà de 204 j"
     },
     {
       "idcc": 1286,

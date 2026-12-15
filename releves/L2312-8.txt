@@ -1,0 +1,8 @@
+Fichiers citant L2312-8 — 6 au total
+
+fox:fox/js/articles-loi.js
+guide:intelligence-artificielle-surveillance-travail-guide.html
+module:module4/js/features/dte-scenarios.js
+outil:module-effectifs.html
+outil:outils/articles-loi.js
+outil:outils/module-effectifs.html

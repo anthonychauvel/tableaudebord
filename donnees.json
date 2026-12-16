@@ -1,17 +1,17 @@
 {
-  "genere": "2026-12-15T06:40:22.997344+00:00",
-  "exceptions_appliquees": 626,
-  "nouvelles_alertes": 36,
+  "genere": "2026-12-16T19:36:20.834274+00:00",
+  "exceptions_appliquees": 678,
+  "nouvelles_alertes": 4,
   "routage": {
     "par_zone": {
-      "app": 119,
-      "outils": 111,
-      "grilles": 40,
-      "guide": 17,
-      "mlt": 1,
-      "veille": 0
+      "app": 108,
+      "outils": 107,
+      "grilles": 17,
+      "guide": 6,
+      "mlt": 0,
+      "veille": 1
     },
-    "non_routees": 0,
+    "non_routees": 1,
     "zones": {
       "app": {
         "nom": "Application",
@@ -69,54 +69,6 @@
       "id": "grilles",
       "titre": "Grilles CCN",
       "alertes": [
-        {
-          "categorie": "grille-sur-texte-ancien",
-          "gravite": "haute",
-          "titre": "IDCC 1480 : grille construite sur un texte remplacé",
-          "detail": "Les montants de la grille correspondent à « Avenant n° 3 du 9 juillet 2024 à l'accord du 3 juillet 2019 relatif à la classification et aux salaires minima des journalistes d'agences de presse » (100% retrouvés), mais le fonds contient plus récent : « Accord du 17 juillet 2026 relatif aux salaires minimums conventionnels pour les salariés journalistes relevant du champ des entreprises de la radiodiffusion ». — Annexe 1 Grille des salaires minimums conventionnels pour les radios de type 1 Radio de type 1 (catégories A et B) Indice de référence Emplois de la classification Salaire brut conventionnel Journaliste stagiaire 122 Non diplômé – 1re année… · Présentateur 131 1er échelon (jusqu'à 3 ans d'ancienneté dans la fonction dans l'entreprise, durée de stage non prise en compte) 1 961,62 € 137 2e échelon (entre 3 ans et moins de 6 ans d'ancienneté dans la fonction dans l'entreprise, durée…\n\nRéelle et sourcée, mais sous le SMIC — la branche n'a pas renégocié. Rien à corriger, le SMIC prime automatiquement.",
-          "date_texte": "2026-12-09",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1480 — Journalistes",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Remplacer la source de la grille par le texte en vigueur",
-              "raison": "convention IDCC 1480, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "grille-sur-texte-ancien",
-          "gravite": "haute",
-          "titre": "IDCC 1536 : grille construite sur un texte remplacé",
-          "detail": "Les montants de la grille correspondent à « Avenant n° 2026/1 du 3 mars 2026 relatif aux salaires minima au 1er mars 2026 » (100% retrouvés), mais le fonds contient plus récent : « Avenant n° 2026/3 du 29 juin 2026 relatif aux salaires minima au 1er juin 2026 ». — Niveaux Échelons Montant I 1 1 879 € 2 1 891 € 3 1 910 € 4 1 926 € II 1 1 943 € 2 1 964 € 3 1 997 € 4 2 017 € III 1 2 037 € 2 2 059 € 3 2 089 € 4 2 114 € IV 1 2 141 € 2 2 196 € 3 2 302 € 4 2 411 € V 1 2 566 € 2 2 855 € 3 3 072 € 4 3 292 € V…\n\nRéelle et sourcée, mais sous le SMIC — la branche n'a pas renégocié. Rien à corriger, le SMIC prime automatiquement.",
-          "date_texte": "2026-11-23",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1536 — Distributeurs conseils hors domicile (CHD)",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Remplacer la source de la grille par le texte en vigueur",
-              "raison": "convention IDCC 1536, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
         {
           "categorie": "grille-ancienne",
           "gravite": "basse",
@@ -427,30 +379,7 @@
       "id": "droit",
       "titre": "MonLegiTexte",
       "module": "monlegitexte-droit",
-      "alertes": [
-        {
-          "categorie": "changement-reel",
-          "gravite": "haute",
-          "titre": "[Aspirateur principal (France)] 145 changement(s) sur tes sujets",
-          "detail": "Run du 2026-12-15 04:58 UTC (audits/2026-12-15.md). Seuls les textes qui ont VRAIMENT changé et qui touchent tes sujets sont listés :\n\n• output/ccn-index/1043.json — 🏖️ Repos et congés (« congés payés ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale des gardiens, concierges et employés d'immeubles (réécrite par l'avenant n° 74 du 27 avril 2009 portant modification de la convention) Chapitre VI : Congés et maladie Chapitre VI : Congés et maladie Congés annuels …de …\n  APRÈS — Convention collective nationale des gardiens, concierges et employés d'immeubles (réécrite par l'avenant n° 74 du 27 avril 2009 portant modification de la convention) Chapitre VI : Congés et maladie Chapitre VI : Congés et maladie Congés annuels …de …\n\n• output/ccn-index/1147.json — 🏖️ Repos et congés (« congés payés ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981 Titre XI : Congés payés et vacances …tion bénéficie chaque année de vacances payées aux taux des appointements réels conformément à la loi. A la date du départ en c…\n  APRÈS — Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981 Titre XI : Congés payés et vacances …tion bénéficie chaque année de vacances payées aux taux des appointements réels conformément à la loi. A la date du départ en c…\n\n• output/ccn-index/1170.json — ⏱️ Heures supplémentaires (« heures supplémentaires »); 🕐 Temps partiel (« temps partiel »); 🕘 Durée du travail (« durée du travail »); 🏖️ Repos et congés (« jours fériés ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale de l'industrie des tuiles et briques du 17 février 1982 Conditions particulières d'emploi … de travail à durée déterminée ; b) Aux contrats de travail à temps partiel ; c) A l'emploi du personnel temporaire (ou intérim…\n  APRÈS — Convention collective nationale de l'industrie des tuiles et briques du 17 février 1982 Conditions particulières d'emploi … de travail à durée déterminée ; b) Aux contrats de travail à temps partiel ; c) A l'emploi du personnel temporaire (ou intérim…\n\n• output/ccn-index/1182.json — ⏱️ Heures supplémentaires (« heures supplémentaires »); 🕘 Durée du travail (« travail de nuit »); 🏖️ Repos et congés (« jours fériés ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale des personnels des ports de plaisance du 8 mars 2012 Table de concordance …plémentaires Article 39 Heures supplémentaires Article 39 A Travail de nuit Article 28 Travail de nuit Article 39 B Travail du dimanche et des …\n  APRÈS — Convention collective nationale des personnels des ports de plaisance du 8 mars 2012 Table de concordance …plémentaires Article 39 Heures supplémentaires Article 39 A Travail de nuit Article 28 Travail de nuit Article 39 B Travail du dimanche et des …\n\n• output/ccn-index/1261.json — 💶 Salaires minima (« valeur du point ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983. Etendue par arrêté du 22 janvier 1987 JOR…\n  APRÈS — Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983. Etendue par arrêté du 22 janvier 1987 JOR…\n\n• output/ccn-index/1267.json — 🕘 Durée du travail (« temps de travail effectif ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale de la pâtisserie du 30 juin 1983. Etendue par arrêté du 29 décembre 1983 JONC 13 janvier 1984. Libre exercice du droit syndical et liberté d'opinion des salariés …ieuse, en particulier en ce qui concerne l'embauchage e…\n  APRÈS — Convention collective nationale de la pâtisserie du 30 juin 1983. Etendue par arrêté du 29 décembre 1983 JONC 13 janvier 1984. Libre exercice du droit syndical et liberté d'opinion des salariés …ieuse, en particulier en ce qui concerne l'embauchage e…\n\n• output/ccn-index/1286.json — 🏖️ Repos et congés (« congés payés ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984. Etendue par arrêté du 2 octobre 1984 JONC 12 octobre 1984. Dénonciation …andée avec accusé de réception. Elle s…\n  APRÈS — Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984. Etendue par arrêté du 2 octobre 1984 JONC 12 octobre 1984. Dénonciation …andée avec accusé de réception. Elle s…\n\n• output/ccn-index/1307.json — ⏱️ Heures supplémentaires (« majoration de salaire ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale de l'exploitation cinématographique du 19 juillet 1984. Champ d'application professionnel …n contrat de travail saisonnier ; ceux-ci bénéficient d'une majoration de salaire de 5 %. Pour les dispositions soumises à une …\n  APRÈS — Convention collective nationale de l'exploitation cinématographique du 19 juillet 1984. Champ d'application professionnel …n contrat de travail saisonnier ; ceux-ci bénéficient d'une majoration de salaire de 5 %. Pour les dispositions soumises à une …\n\n• output/ccn-index/1351.json — ⏱️ Heures supplémentaires (« contingent annuel ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale des entreprises de prévention et de sécurité du 15 février 1985. Etendue par arrêté du 25 juillet 1985 (JO du 30 juillet 1985) Rémunération …, selon application de la grille des classifications. 9.03. Prime d'anciennet…\n  APRÈS — Convention collective nationale des entreprises de prévention et de sécurité du 15 février 1985. Etendue par arrêté du 25 juillet 1985 (JO du 30 juillet 1985) Rémunération …, selon application de la grille des classifications. 9.03. Prime d'anciennet…\n\n• output/ccn-index/1388.json — 🕘 Durée du travail (« temps de travail effectif ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale de l'industrie du pétrole du 3 septembre 1985. Etendue par arrêté du 31 juillet 1986 JORF 9 août 1986. Liberté d'opinion … l'embauchage, la conduite ou la répartition du travail, la rémunération, l'octroi d'avantages s…\n  APRÈS — Convention collective nationale de l'industrie du pétrole du 3 septembre 1985. Etendue par arrêté du 31 juillet 1986 JORF 9 août 1986. Liberté d'opinion … l'embauchage, la conduite ou la répartition du travail, la rémunération, l'octroi d'avantages s…\n\n• output/ccn-index/1404.json — 🕘 Durée du travail (« durée légale »); 💶 Salaires minima (« salaires minima ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale métropolitaine des entreprises de la maintenance, distribution et location de matériels agricoles, de travaux publics, de bâtiment, de manutention, de motoculture de plaisance et activités connexes, dite SDLM du 23 avr…\n  APRÈS — Convention collective nationale métropolitaine des entreprises de la maintenance, distribution et location de matériels agricoles, de travaux publics, de bâtiment, de manutention, de motoculture de plaisance et activités connexes, dite SDLM du 23 avr…\n\n• output/ccn-index/1408.json — ⏱️ Heures supplémentaires (« heures supplémentaires ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985 Domaine d'application. …onvention collective dont le classement s'établit entre les coeffic…\n  APRÈS — Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985 Domaine d'application. …onvention collective dont le classement s'établit entre les coeffic…\n\n• output/ccn-index/1411.json — 🕘 Durée du travail (« durée légale ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale de la fabrication de l'ameublement du 14 janvier 1986. Etendue par arrêté du 28 mai 1986 (JORF du 22 juin 1986). Prime d'ancienneté *disposisitions transitoires et expérimentales*. Une prime d'ancienneté, s'ajoutant à …\n  APRÈS — Convention collective nationale de la fabrication de l'ameublement du 14 janvier 1986. Etendue par arrêté du 28 mai 1986 (JORF du 22 juin 1986). Prime d'ancienneté *disposisitions transitoires et expérimentales*. Une prime d'ancienneté, s'ajoutant à …\n\n• output/ccn-index/1431.json — 🕘 Durée du travail (« durée légale »); 🏖️ Repos et congés (« congé payé »); 💶 Salaires minima (« salaires minima ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019 (actualisée par l'avenant du 13 juin 2019) Salaires Salaires Egalité de rémunération entre les hommes et les femmes …me travail ou pour un travail de valeur égale, l'ég…\n  APRÈS — Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019 (actualisée par l'avenant du 13 juin 2019) Salaires Salaires Egalité de rémunération entre les hommes et les femmes …me travail ou pour un travail de valeur égale, l'ég…\n\n• output/ccn-index/1480.json — 🕐 Temps partiel (« temps partiel ») (changé le 2026-12-15)\n  AVANT — Convention collective nationale des journalistes du 1er novembre 1976, refondue le 27 octobre 1987. Etendue par arrêté du 2 février 1988 (JO du 13 février 1988) Stagiaires …la rédaction. Le stagiaire licencié après avoir effectué la période d'essai d…\n  APRÈS — Convention collective nationale des journalistes du 1er novembre 1976, refondue le 27 octobre 1987. Etendue par arrêté du 2 février 1988 (JO du 13 février 1988) Stagiaires …la rédaction. Le stagiaire licencié après avoir effectué la période d'essai d…\n\n… et 130 autre(s).",
-          "date_texte": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "mlt",
-              "cible": "Site MonLegiTexte",
-              "fichiers": [],
-              "action": "Se met à jour seul pour les lecteurs — ouvrir seulement si le sujet te concerne",
-              "raison": "MonLegiTexte",
-              "auto": true,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "mlt"
-          ]
-        }
-      ],
+      "alertes": [],
       "hors_sujet_ignores": 137
     },
     {
@@ -4176,399 +4105,179 @@
       "id": "contenu",
       "titre": "Contenu des articles cités et phrases fausses connues",
       "module": "contenu-articles",
-      "alertes": [
-        {
-          "categorie": "contenu-article-modifie",
-          "gravite": "moyenne",
-          "titre": "L2242-20 (CT) : le texte a changé depuis la dernière vérification",
-          "detail": "Toujours en vigueur, mais le contenu diffère de la dernière empreinte (version 8.0 -> 8.0). Cité dans 3 fichier(s) — dans l'application : outil:module-effectifs.html, outil:outils/articles-loi.js, outil:outils/module-effectifs.html.\n\nAVANT — …stratégiques de l'entreprise et de leurs conséquences mentionnées à l'article L. 2323-10 , une négociation sur la gestion des emplois et des parcours professionnels et sur la mixité des métiers portant sur : 1° La mise en place d'un dispositif de gestion prévisionnelle des emplois et des…\n\nAPRÈS — …stratégiques de l'entreprise et de leurs conséquences mentionnées à l'article L. 2323-10, une négociation sur la gestion des emplois et des parcours professionnels et sur la mixité des métiers portant sur : 1° La mise en place d'un dispositif de gestion prévisionnelle des emplois et des…\n\nRelevé complet des lieux : releves/L2242-20.txt",
-          "lien": "https://monlegitexte.heuressupfrance.workers.dev/?art=L2242-20",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "outils",
-              "cible": "Seuils d'effectif",
-              "fichiers": [
-                "outils/module-effectifs.html"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "fichier nommé",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Fichiers communs des outils (articles-loi.js, page loi, catalogue)",
-              "fichiers": [
-                "outils/articles-loi.js"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "fichier nommé",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "mlt",
-              "cible": "Fiches articles de MonLegiTexte",
-              "fichiers": [],
-              "action": "Se met à jour seul — vérifier la fiche si besoin",
-              "raison": "texte du Code",
-              "auto": true,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "outils"
-          ]
-        },
-        {
-          "categorie": "contenu-article-modifie",
-          "gravite": "moyenne",
-          "titre": "L2312-8 (CT) : le texte a changé depuis la dernière vérification",
-          "detail": "Toujours en vigueur, mais le contenu diffère de la dernière empreinte (version 3.0 -> 3.0). Cité dans 6 fichier(s) — dans l'application : fox:fox/js/articles-loi.js, module:module4/js/features/dte-scenarios.js, outil:module-effectifs.html, outil:outils/articles-loi.js, outil:outils/module-effectifs.html ; guide : intelligence-artificielle-surveillance-travail-guide.html.\n\nAVANT — …entreprises d'au moins cinquante salariés exerce également les attributions prévues à la section 2.Conformément à l'article 9 I de l'ordonnance n° 2017-1386 du 22 septembre 2017, les présentes dispositions entrent en vigueur à la date d'entrée en vigueur des décrets pris pour leur application, et…\n\nAPRÈS — …entreprises d'au moins cinquante salariés exerce également les attributions prévues à la section 2 .Conformément à l'article 9 I de l'ordonnance n° 2017-1386 du 22 septembre 2017, les présentes dispositions entrent en vigueur à la date d'entrée en vigueur des décrets pris pour leur application, et…\n\nRelevé complet des lieux : releves/L2312-8.txt",
-          "lien": "https://monlegitexte.heuressupfrance.workers.dev/?art=L2312-8",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/js/articles-loi.js"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "fichier nommé",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M4 · DTE, prédiction santé et repos",
-              "fichiers": [
-                "module4/js/features/dte-scenarios.js"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "fichier nommé",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Seuils d'effectif",
-              "fichiers": [
-                "outils/module-effectifs.html"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "fichier nommé",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Fichiers communs des outils (articles-loi.js, page loi, catalogue)",
-              "fichiers": [
-                "outils/articles-loi.js"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "fichier nommé",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "intelligence-artificielle-surveillance-travail-guide.html"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "cite L2312-8",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "mlt",
-              "cible": "Fiches articles de MonLegiTexte",
-              "fichiers": [],
-              "action": "Se met à jour seul — vérifier la fiche si besoin",
-              "raison": "texte du Code",
-              "auto": true,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "outils",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "contenu-article-modifie",
-          "gravite": "moyenne",
-          "titre": "L2411-1 (CT) : le texte a changé depuis la dernière vérification",
-          "detail": "Toujours en vigueur, mais le contenu diffère de la dernière empreinte (version 12.0 -> 12.0). Cité dans 6 fichier(s) — dans l'application : fox:fox/js/articles-loi.js, outil:module-archives.html, outil:outils/articles-loi.js, outil:outils/module-archives.html ; guide : licenciement-nul-causes-guide.html, protection-representants-personnel.html.\n\nAVANT — Bénéficie de la protection contre le licenciement prévue par le présent chapitre, y compris lors d'une procédure de sauvegarde, de redressement ou de liquidation judiciaire, le salarié investi de l'un des mandats suivants : 1° Délégué syndical ; 2° Membre élu à la délégation du personnel du comité…\n\nAPRÈS — Bénéficie de la protection contre le licenciement prévue par le présent chapitre , y compris lors d'une procédure de sauvegarde, de redressement ou de liquidation judiciaire, le salarié investi de l'un des mandats suivants : 1° Délégué syndical ; 2° Membre élu à la délégation du personnel du comité…\n\nRelevé complet des lieux : releves/L2411-1.txt",
-          "lien": "https://monlegitexte.heuressupfrance.workers.dev/?art=L2411-1",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/js/articles-loi.js"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "fichier nommé",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Conservation Documents RH",
-              "fichiers": [
-                "outils/module-archives.html"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "fichier nommé",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Fichiers communs des outils (articles-loi.js, page loi, catalogue)",
-              "fichiers": [
-                "outils/articles-loi.js"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "fichier nommé",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "licenciement-nul-causes-guide.html",
-                "protection-representants-personnel.html"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "cite L2411-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "mlt",
-              "cible": "Fiches articles de MonLegiTexte",
-              "fichiers": [],
-              "action": "Se met à jour seul — vérifier la fiche si besoin",
-              "raison": "texte du Code",
-              "auto": true,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "outils",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "contenu-article-modifie",
-          "gravite": "moyenne",
-          "titre": "L2242-17 (CT) : le texte a changé depuis la dernière vérification",
-          "detail": "Toujours en vigueur, mais le contenu diffère de la dernière empreinte (version 6.0 -> 6.0). Cité dans 11 fichier(s) — dans l'application : fox:fox/index.html, fox:fox/js/articles-loi.js, fox:fox/js/vue-pro.js, module:module4/js/features/dte-glossary.js, module:module4/js/features/dte-scenarios.js, module:module6/js/data/glossaire-cadres.js, racine:legi-ref.js ; guide : charte-informatique-entreprise-guide.html, droit-deconnexion-guide.html, droit-deconnexion-hs-guide.html, teletravail-frais-heures-supplementaires-guide.html.\n\nAVANT — …directe et collective des salariés prévu au chapitre Ier du titre VIII du présent livre, notamment au moyen des outils numériques disponibles dans l'entreprise ; 7° Les modalités du plein exercice par le salarié de son droit à la déconnexion et la mise en place par l'entreprise de dispositifs de…\n\nAPRÈS — …directe et collective des salariés prévu au chapitre Ier du titre VIII du présent livre , notamment au moyen des outils numériques disponibles dans l'entreprise ; 7° Les modalités du plein exercice par le salarié de son droit à la déconnexion et la mise en place par l'entreprise de dispositifs de…\n\nRelevé complet des lieux : releves/L2242-17.txt",
-          "lien": "https://monlegitexte.heuressupfrance.workers.dev/?art=L2242-17",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/index.html",
-                "fox/js/articles-loi.js",
-                "fox/js/vue-pro.js"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "fichier nommé",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M4 · DTE, prédiction santé et repos",
-              "fichiers": [
-                "module4/js/features/dte-glossary.js",
-                "module4/js/features/dte-scenarios.js"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "fichier nommé",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M6 · Zenji, cadres et forfaits",
-              "fichiers": [
-                "module6/js/data/glossaire-cadres.js"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "fichier nommé",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "Fichiers communs (références de loi, glossaire, scripts)",
-              "fichiers": [
-                "legi-ref.js"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "fichier nommé",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "charte-informatique-entreprise-guide.html",
-                "droit-deconnexion-guide.html",
-                "droit-deconnexion-hs-guide.html",
-                "teletravail-frais-heures-supplementaires-guide.html"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "cite L2242-17",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "mlt",
-              "cible": "Fiches articles de MonLegiTexte",
-              "fichiers": [],
-              "action": "Se met à jour seul — vérifier la fiche si besoin",
-              "raison": "texte du Code",
-              "auto": true,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "contenu-article-modifie",
-          "gravite": "moyenne",
-          "titre": "L2523-10 (CT) : le texte a changé depuis la dernière vérification",
-          "detail": "Toujours en vigueur, mais le contenu diffère de la dernière empreinte (version 1.0 -> 1.0). Cité dans 1 fichier(s) — guide : defenseur-syndical-procedure-guide.html.\n\nAVANT — Des décrets en Conseil d'Etat déterminent les modalités d'application du présent chapitre.\n\nAPRÈS — Des décrets en Conseil d'Etat déterminent les modalités d'application du présent chapitre .\n\nRelevé complet des lieux : releves/L2523-10.txt",
-          "lien": "https://monlegitexte.heuressupfrance.workers.dev/?art=L2523-10",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "defenseur-syndical-procedure-guide.html"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "cite L2523-10",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "mlt",
-              "cible": "Fiches articles de MonLegiTexte",
-              "fichiers": [],
-              "action": "Se met à jour seul — vérifier la fiche si besoin",
-              "raison": "texte du Code",
-              "auto": true,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "guide"
-          ]
-        },
-        {
-          "categorie": "contenu-article-modifie",
-          "gravite": "moyenne",
-          "titre": "L2242-13 (CT) : le texte a changé depuis la dernière vérification",
-          "detail": "Toujours en vigueur, mais le contenu diffère de la dernière empreinte (version 5.0 -> 5.0). Cité dans 2 fichier(s) — guide : gpec-gepp-guide.html, seuils-effectifs-guide.html.\n\nAVANT — …des parcours professionnels, dans les conditions prévues à la sous-section 4 de la présente section. 4° Tous les trois ans, dans les entreprises d'au moins trois cents salariés mentionnées à l' article L. 2242-2-1 , une négociation sur l'emploi, le travail et l'amélioration des conditions de…\n\nAPRÈS — …des parcours professionnels, dans les conditions prévues à la sous-section 4 de la présente section . 4° Tous les trois ans, dans les entreprises d'au moins trois cents salariés mentionnées à l' article L. 2242-2-1 , une négociation sur l'emploi, le travail et l'amélioration des conditions de…\n\nRelevé complet des lieux : releves/L2242-13.txt",
-          "lien": "https://monlegitexte.heuressupfrance.workers.dev/?art=L2242-13",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "gpec-gepp-guide.html",
-                "seuils-effectifs-guide.html"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "cite L2242-13",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "mlt",
-              "cible": "Fiches articles de MonLegiTexte",
-              "fichiers": [],
-              "action": "Se met à jour seul — vérifier la fiche si besoin",
-              "raison": "texte du Code",
-              "auto": true,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "guide"
-          ]
-        },
-        {
-          "categorie": "contenu-article-modifie",
-          "gravite": "moyenne",
-          "titre": "L2312-1 (CT) : le texte a changé depuis la dernière vérification",
-          "detail": "Toujours en vigueur, mais le contenu diffère de la dernière empreinte (version 4.0 -> 4.0). Cité dans 1 fichier(s) — guide : seuils-effectifs-guide.html.\n\nAVANT — Les attributions du comité social et économique des entreprises de moins de cinquante salariés sont définies par la section 2 du présent chapitre. Les attributions du comité social et économique des entreprises d'au moins cinquante salariés sont définies par la section 3 du présent chapitre. Les…\n\nAPRÈS — Les attributions du comité social et économique des entreprises de moins de cinquante salariés sont définies par la section 2 du présent chapitre . Les attributions du comité social et économique des entreprises d'au moins cinquante salariés sont définies par la section 3 du présent chapitre . Les…\n\nRelevé complet des lieux : releves/L2312-1.txt",
-          "lien": "https://monlegitexte.heuressupfrance.workers.dev/?art=L2312-1",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "seuils-effectifs-guide.html"
-              ],
-              "action": "Relire ce que le fichier dit de l'article : le texte a changé",
-              "raison": "cite L2312-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "mlt",
-              "cible": "Fiches articles de MonLegiTexte",
-              "fichiers": [],
-              "action": "Se met à jour seul — vérifier la fiche si besoin",
-              "raison": "texte du Code",
-              "auto": true,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "guide"
-          ]
-        }
-      ]
+      "alertes": []
     },
     {
       "id": "nouveaux",
       "titre": "📰 Nouveaux textes sur tes sujets",
       "alertes": [
         {
-          "categorie": "nouveau-texte-jorf",
-          "gravite": "haute",
-          "titre": "Arrêté du 30 novembre 2026 modifiant l'arrêté du 8 juillet 2019 relatif aux modalités d'imputation de la réduction de cotisations… : modifie des articles du Code que tu suis : L241-10",
-          "detail": "Paru au JO le 2026-12-12. Ce texte modifie des articles du Code que tu suis : L241-10.\n\nArrêté du 30 novembre 2026 modifiant l'arrêté du 8 juillet 2019 relatif aux modalités d'imputation de la réduction de cotisations patronales prévue aux articles L. 241-13, L. 241-10 et L. 752-3-2 du code de la sécurité sociale\n\nArticles de code cités dans le texte : L241-10, L241-13, L752-3-2",
-          "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240610",
-          "fonds": "JORF",
-          "theme": "Code suivi",
-          "date_texte": "2026-12-12",
+          "categorie": "nouvel-avenant-ccn",
+          "gravite": "basse",
+          "titre": "IDCC 1596 — Hauts-de-France Accord du 10 juillet 2026 relatif aux salaires minimaux : nouveau texte (Salaires minima)",
+          "detail": "Nouveau texte dans la convention IDCC 1596 (Convention collective nationale des ouvriers employés par les entreprises du bâtiment…) — convention présente dans l'appli.\nDate : 2026-11-24 · État : VIGUEUR_ETEN\n\nHauts-de-France Accord du 10 juillet 2026 relatif aux salaires minimaux\n\nℹ️ Accord RÉGIONAL : la grille de l'appli pour cette convention est une base nationale / Île-de-France avec renvoi vers la région de l'utilisateur. Aucun montant à reporter, sauf si tu veux ajouter ce barème régional.\n\n💶 Salaires minima — « salaires minimaux » : Hauts-de-France Accord du 10 juillet 2026 relatif aux salaires minimaux Préambule Le secteur du bâtiment occupe aujourd'hui plus d'un million deux cent cinquante mille salariés, employés au sein de quatre cent quarante mille entrep…",
+          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055133870",
+          "fonds": "CCN",
+          "theme": "Salaires minima",
+          "date_texte": "2026-11-24",
           "vu_le": "2026-12-15",
+          "nouveau": false,
+          "cibles": [
+            {
+              "zone": "grilles",
+              "cible": "IDCC 1596 — Bâtiment Ouvriers plus 10 salariés",
+              "fichiers": [
+                "GrillePaye/ccn-data.json"
+              ],
+              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
+              "raison": "convention IDCC 1596, grille « real » dans l'appli",
+              "auto": false,
+              "plus": 0
+            },
+            {
+              "zone": "guide",
+              "cible": "Pages du guide",
+              "fichiers": [
+                "btp-etam-heures-supplementaires.html",
+                "btp-heures-supplementaires.html",
+                "carreleur-heures-supplementaires.html",
+                "carreleur-poseur-revetement-hs.html",
+                "charpentier-couvreur-hs.html",
+                "charpentier-heures-supplementaires.html",
+                "chauffeur-btp-engins-heures-supplementaires.html",
+                "chauffeur-variantes-ccn-guide.html"
+              ],
+              "action": "Relire les montants et règles cités pour l'IDCC 1596",
+              "raison": "parlent de l'IDCC 1596",
+              "auto": false,
+              "plus": 22
+            }
+          ],
+          "zones": [
+            "grilles",
+            "guide"
+          ]
+        },
+        {
+          "categorie": "nouvel-avenant-ccn",
+          "gravite": "basse",
+          "titre": "IDCC 1596 — Bretagne Accord du 23 septembre 2026 relatif aux salaires minimaux au 1er octobre 2026 : nouveau texte (Salaires minima)",
+          "detail": "Nouveau texte dans la convention IDCC 1596 (Convention collective nationale des ouvriers employés par les entreprises du bâtiment…) — convention présente dans l'appli.\nDate : 2026-12-09 · État : VIGUEUR_ETEN\n\nBretagne Accord du 23 septembre 2026 relatif aux salaires minimaux au 1er octobre 2026\n\nℹ️ Accord RÉGIONAL : la grille de l'appli pour cette convention est une base nationale / Île-de-France avec renvoi vers la région de l'utilisateur. Aucun montant à reporter, sauf si tu veux ajouter ce barème régional.\n\n💶 Salaires minima — « salaires minimaux » : Bretagne Accord du 23 septembre 2026 relatif aux salaires minimaux au 1er octobre 2026 Préambule Le secteur du bâtiment occupe aujourd'hui plus d'un million deux cent mille salariés, employés au sein de quatre cent vingt-sept…",
+          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055221601",
+          "fonds": "CCN",
+          "theme": "Salaires minima",
+          "date_texte": "2026-12-09",
+          "vu_le": "2026-12-15",
+          "nouveau": false,
+          "cibles": [
+            {
+              "zone": "grilles",
+              "cible": "IDCC 1596 — Bâtiment Ouvriers plus 10 salariés",
+              "fichiers": [
+                "GrillePaye/ccn-data.json"
+              ],
+              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
+              "raison": "convention IDCC 1596, grille « real » dans l'appli",
+              "auto": false,
+              "plus": 0
+            },
+            {
+              "zone": "guide",
+              "cible": "Pages du guide",
+              "fichiers": [
+                "btp-etam-heures-supplementaires.html",
+                "btp-heures-supplementaires.html",
+                "carreleur-heures-supplementaires.html",
+                "carreleur-poseur-revetement-hs.html",
+                "charpentier-couvreur-hs.html",
+                "charpentier-heures-supplementaires.html",
+                "chauffeur-btp-engins-heures-supplementaires.html",
+                "chauffeur-variantes-ccn-guide.html"
+              ],
+              "action": "Relire les montants et règles cités pour l'IDCC 1596",
+              "raison": "parlent de l'IDCC 1596",
+              "auto": false,
+              "plus": 22
+            }
+          ],
+          "zones": [
+            "grilles",
+            "guide"
+          ]
+        },
+        {
+          "categorie": "nouvel-avenant-ccn",
+          "gravite": "basse",
+          "titre": "IDCC 1597 — Hauts-de-France Accord du 10 juillet 2026 relatif aux salaires minimaux : nouveau texte (Salaires minima)",
+          "detail": "Nouveau texte dans la convention IDCC 1597 (Convention collective nationale des ouvriers employés par les entreprises du bâtiment non…) — convention présente dans l'appli.\nDate : 2026-11-24 · État : VIGUEUR_ETEN\n\nHauts-de-France Accord du 10 juillet 2026 relatif aux salaires minimaux\n\nℹ️ Accord RÉGIONAL : la grille de l'appli pour cette convention est une base nationale / Île-de-France avec renvoi vers la région de l'utilisateur. Aucun montant à reporter, sauf si tu veux ajouter ce barème régional.\n\n💶 Salaires minima — « salaires minimaux » : Hauts-de-France Accord du 10 juillet 2026 relatif aux salaires minimaux Préambule Le secteur du bâtiment occupe aujourd'hui plus d'un million deux cent cinquante mille salariés, employés au sein de quatre cent quarante mille entrep…",
+          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055133901",
+          "fonds": "CCN",
+          "theme": "Salaires minima",
+          "date_texte": "2026-11-24",
+          "vu_le": "2026-12-15",
+          "nouveau": false,
+          "cibles": [
+            {
+              "zone": "grilles",
+              "cible": "IDCC 1597 — Bâtiment Ouvriers moins 10 salariés",
+              "fichiers": [
+                "GrillePaye/ccn-data.json"
+              ],
+              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
+              "raison": "convention IDCC 1597, grille « real » dans l'appli",
+              "auto": false,
+              "plus": 0
+            },
+            {
+              "zone": "guide",
+              "cible": "Pages du guide",
+              "fichiers": [
+                "carreleur-heures-supplementaires.html",
+                "carreleur-poseur-revetement-hs.html",
+                "charpentier-couvreur-hs.html",
+                "charpentier-heures-supplementaires.html",
+                "cordiste-heures-supplementaires.html",
+                "couvreur-heures-supplementaires.html",
+                "electricien-batiment-heures-supplementaires.html",
+                "etancheur-heures-supplementaires.html"
+              ],
+              "action": "Relire les montants et règles cités pour l'IDCC 1597",
+              "raison": "parlent de l'IDCC 1597",
+              "auto": false,
+              "plus": 7
+            }
+          ],
+          "zones": [
+            "grilles",
+            "guide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accords",
+      "titre": "🏢 Accords d'entreprise à regarder",
+      "alertes": []
+    },
+    {
+      "id": "regles",
+      "titre": "📐 Règles et montants officiels",
+      "module": "regles-officielles",
+      "alertes": []
+    },
+    {
+      "id": "sources",
+      "titre": "🏛️ BOSS, Parlement, liste DARES",
+      "module": "veille-sources-officielles",
+      "alertes": [
+        {
+          "categorie": "texte-parlement",
+          "gravite": "moyenne",
+          "titre": "🏛️ N° 3640 - Proposition de loi de M. Stéphane Lenormand visant à moderniser et à renforcer le dispositif d'exonération de cotisations…",
+          "detail": "Assemblée — commission des affaires sociales — Tue, 15 Dec 2026 00:00:00 +0000.\n\nN° 3640 - Proposition de loi de M. Stéphane Lenormand visant à moderniser et à renforcer le dispositif d'exonération de cotisations sociales patronales applicable à Saint-Pierre-et Miquelon afin de soutenir l'emploi privé et la diversification économique de l'archipel\n\nN° 3640 - Proposition de loi de M. Stéphane Lenormand visant à moderniser et à renforcer le dispositif d'exonération de cotisations sociales patronales applicable à Saint-Pierre-et Miquelon afin de soutenir l'emploi privé et la diversification économique de l'archipel\n\nCe texte n'est PAS encore une loi : il peut être modifié ou rejeté. À suivre pour anticiper ce que l'appli devra changer s'il est adopté.",
+          "lien": "https://www.assemblee-nationale.fr/17/propositions/pion3640.asp",
+          "date_texte": "2026-12-16",
+          "vu_le": "2026-12-16",
           "nouveau": true,
           "cibles": [
             {
@@ -4616,107 +4325,68 @@
               "plus": 0
             },
             {
-              "zone": "mlt",
-              "cible": "Fiches articles de MonLegiTexte",
-              "fichiers": [],
-              "action": "Se met à jour seul au prochain passage",
-              "raison": "articles du Code modifiés",
-              "auto": true,
+              "zone": "guide",
+              "cible": "Pages du guide",
+              "fichiers": [
+                "csg-crds-salaire-guide.html",
+                "bulletin-paie-comprendre.html",
+                "hs-salaires-nets-bruts-guide.html",
+                "controle-redressement-urssaf-guide.html"
+              ],
+              "action": "Relire les pages de fond sur ce thème",
+              "raison": "thème : cotisations",
+              "auto": false,
               "plus": 0
             }
           ],
           "zones": [
             "app",
-            "outils"
+            "outils",
+            "guide"
           ]
         },
         {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1486 — Accord du 9 juillet 2026 relatif à la transition environnementale des entreprises : nouveau texte",
-          "detail": "Nouveau texte dans la convention IDCC 1486 (Convention collective nationale des bureaux d'études techniques, des cabinets…) — convention présente dans l'appli.\nDate : 2026-11-18 · État : VIGUEUR_ETEN\n\nAccord du 9 juillet 2026 relatif à la transition environnementale des entreprises",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055100810",
-          "fonds": "CCN",
-          "theme": "Convention de l'appli",
-          "date_texte": "2026-11-18",
-          "vu_le": "2026-12-15",
+          "categorie": "decision-haute-juridiction",
+          "gravite": "moyenne",
+          "titre": "🏛️ Conseil d'État — Tribunal des Conflits, , 07/12/2026, C4393",
+          "detail": "Conseil d'État — Tribunal des Conflits — n° C4393 — 2026-12-07.\n\nTribunal des Conflits, , 07/12/2026, C4393\n\nExtrait : Vu, enregistrée à son secrétariat le 28 septembre 2026, l'expédition de l’arrêt n° 713 FS-D du 16 septembre 2026 par lequel la Cour de cassation, saisie par l’association IRFA-APISUP d’un pourvoi contre l’arrêt du 15 octobre 2024 de la cour d’appel d’Amiens rejetant son appel contre l’ordonnance n° RG 23/00611 du 18 janvier 2024 du juge de la mise en état du tribunal judiciaire d’Amiens déclarant la juridiction judiciaire incompétente pour connaître du litige né de la contestation par…",
+          "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000055232676",
+          "date_texte": "2026-12-07",
+          "vu_le": "2026-12-16",
           "nouveau": true,
           "cibles": [
             {
-              "zone": "grilles",
-              "cible": "IDCC 1486 — Syntec bureaux études techniques informatique in",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1486, grille « real » dans l'appli",
+              "zone": "veille",
+              "cible": "À trier",
+              "fichiers": [],
+              "action": "Aucune destination reconnue : lire et décider",
+              "raison": "non routé",
               "auto": false,
               "plus": 0
             }
           ],
           "zones": [
-            "grilles"
+            "veille"
           ]
         },
         {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1486 — Adhésion par lettre du 4 août 2026 de la FIECI à l'accord du 27 mai 2026 relatif au comité paritaire de surveillance du… : nouveau texte",
-          "detail": "Nouveau texte dans la convention IDCC 1486 (Convention collective nationale des bureaux d'études techniques, des cabinets…) — convention présente dans l'appli.\nDate : 2026-11-24 · État : VIGUEUR\n\nAdhésion par lettre du 4 août 2026 de la FIECI à l'accord du 27 mai 2026 relatif au comité paritaire de surveillance du régime de prévoyance lourde",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055133866",
-          "fonds": "CCN",
-          "theme": "Convention de l'appli",
-          "date_texte": "2026-11-24",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1486 — Syntec bureaux études techniques informatique in",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1486, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1505 — Avenant du 2 juillet 2026 à l'accord du 17 janvier 2023 relatif à la durée et aux modalités d'aménagement du temps de… : nouveau texte (Heures supplémentaires)",
-          "detail": "Nouveau texte dans la convention IDCC 1505 (Convention collective nationale du commerce de détail alimentaire non spécialisé du 12…) — convention présente dans l'appli.\nDate : 2026-11-25 · État : VIGUEUR_NON_ETEN\n\nAvenant du 2 juillet 2026 à l'accord du 17 janvier 2023 relatif à la durée et aux modalités d'aménagement du temps de travail\n\n⏱️ Heures supplémentaires — « repos compensateur » : …u travail » de la convention collective du commerce de détail alimentaire non spécialisé : – article 30-1 « Principes du travail de nuit » ; – article 30-5-3 « Repos compensateur des travailleurs de nuit » ; – article 30-5-7 « Mesures destinées à favoriser l'articulation de la vie professionnelle nocturne avec la vie personnelle et l'ex…\n🕐 Temps partiel — « heures complémentaires » : …ode du travail ; – la mise en œuvre des règles relatives aux jours fériés, conformément aux articles L. 3133-1 et suivants du code du travail ; – le régime des heures complémentaires effectuées dans le cadre d'un contrat de travail à temps partiel, conformément aux articles L. 3123-17 et suivants du code du travail ; – le statut du salarié…\n🕘 Durée du travail — « durée du travail » : …du code du travail . Le présent accord annule et remplace les dispositions conventionnelles ayant le même objet, prévues aux articles suivants du chapitre IV « Durée du travail » de la convention collective du commerce de détail alimentaire non spécialisé : – article 30-1 « Principes du travail de nuit » ; – article 30-5-3 « Repos com…\n🏖️ Repos et congés — « congés payés » : …minée en accord avec l'employeur ; – lorsque les jours fériés ne sont pas chômés collectivement, un système comparable à celui existant en matière de départ en congés payés est mis en place afin que chacun puisse faire valoir ses préférences. Dans tous les cas : – le chômage de ces cinq jours fériés n'entraîne, pour les salariés c…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055142236",
-          "fonds": "CCN",
-          "theme": "Heures supplémentaires",
-          "date_texte": "2026-11-25",
-          "vu_le": "2026-12-15",
+          "categorie": "decision-haute-juridiction",
+          "gravite": "moyenne",
+          "titre": "🏛️ Conseil d'État — Conseil d'État, 6ème et 5ème chambres réunies, 14/12/2026, 495159, Publié au recueil Lebon",
+          "detail": "Conseil d'État — Conseil d'État — n° 495159 — 2026-12-14.\n\nConseil d'État, 6ème et 5ème chambres réunies, 14/12/2026, 495159, Publié au recueil Lebon\n\nSolution : Rejet\n\nExtrait : Vu la procédure suivante : Par une requête et quatre nouveaux mémoires, enregistrés le 14 juin 2024 et les 15 juin, 8 et 20 juillet et 3 octobre 2026 au secrétariat du contentieux du Conseil d'Etat, l'Union syndicale des magistrats demande au Conseil d'Etat, dans le dernier état de ses écritures : 1°) d’annuler pour excès de pouvoir la décision implicite de rejet née du silence gardé par le Premier ministre sur sa demande tendant, d’une part, à l’abrogation du décret n° 2000-815 du 25 août 2000…\n\n🕘 Durée du travail — « durées maximales de travail »\n📟 Astreintes — « astreinte »",
+          "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000055259145",
+          "date_texte": "2026-12-14",
+          "vu_le": "2026-12-16",
           "nouveau": true,
           "cibles": [
             {
               "zone": "app",
-              "cible": "Règles des conventions (HS, temps partiel, forfaits)",
+              "cible": "M1 · Compteur annuel des heures sup",
               "fichiers": [
-                "ccn/conventions-collectives.js"
+                "heures/index.html"
               ],
-              "action": "Ajouter ou mettre à jour la règle conventionnelle de l'IDCC 1505 (HS, temps partiel, forfait, repos)",
-              "raison": "texte de l'IDCC 1505 sur le temps de travail",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "Fichiers communs (références de loi, glossaire, scripts)",
-              "fichiers": [
-                "legi-ref.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3133-1",
+              "action": "Vérifier que le calcul et les textes du module suivent la règle",
+              "raison": "thème : durée du travail",
               "auto": false,
               "plus": 0
             },
@@ -4724,44 +4394,32 @@
               "zone": "app",
               "cible": "M3 · Fox, moteur juridique",
               "fichiers": [
-                "fox/index.html",
-                "fox/js/articles-loi.js"
+                "fox/index.html"
               ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3133-1 · thème : durée du travail",
+              "action": "Vérifier que le calcul et les textes du module suivent la règle",
+              "raison": "thème : durée du travail",
               "auto": false,
               "plus": 0
             },
             {
               "zone": "app",
-              "cible": "M6 · Zenji, cadres et forfaits",
+              "cible": "Taiko, plannings",
               "fichiers": [
-                "module6/js/data/glossaire-cadres.js"
+                "taiko.html"
               ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3133-1",
+              "action": "Vérifier que le calcul et les textes du module suivent la règle",
+              "raison": "thème : durée du travail",
               "auto": false,
               "plus": 0
             },
             {
-              "zone": "outils",
-              "cible": "Fichiers communs des outils (articles-loi.js, page loi, catalogue)",
+              "zone": "app",
+              "cible": "M7 · Mimizuku, nuit, astreintes, primes",
               "fichiers": [
-                "outils/articles-loi.js"
+                "module7/index.html"
               ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3133-1",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Jours Fériés 2026",
-              "fichiers": [
-                "outils/module-feries.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3133-1",
+              "action": "Vérifier que le calcul et les textes du module suivent la règle",
+              "raison": "thème : astreintes",
               "auto": false,
               "plus": 0
             },
@@ -4771,7 +4429,7 @@
               "fichiers": [
                 "outils/module-temps.html"
               ],
-              "action": "Vérifier si l'outil reprend une règle propre à l'IDCC 1505",
+              "action": "Vérifier montants, règles et textes de l'outil",
               "raison": "thème : durée du travail",
               "auto": false,
               "plus": 0
@@ -4782,19 +4440,19 @@
               "fichiers": [
                 "outils/module-modulation.html"
               ],
-              "action": "Vérifier si l'outil reprend une règle propre à l'IDCC 1505",
+              "action": "Vérifier montants, règles et textes de l'outil",
               "raison": "thème : durée du travail",
               "auto": false,
               "plus": 0
             },
             {
-              "zone": "grilles",
-              "cible": "IDCC 1505 — Commerce de détail alimentaire non spécialisé",
+              "zone": "outils",
+              "cible": "Astreintes",
               "fichiers": [
-                "GrillePaye/ccn-data.json"
+                "outils/module-astreintes.html"
               ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1505, grille « real » dans l'appli",
+              "action": "Vérifier montants, règles et textes de l'outil",
+              "raison": "thème : astreintes",
               "auto": false,
               "plus": 0
             },
@@ -4802,913 +4460,28 @@
               "zone": "guide",
               "cible": "Pages du guide",
               "fichiers": [
-                "hs-jour-ferie-travaille-guide.html",
-                "pont-jour-ferie-guide.html"
+                "horaires-individualises-guide.html",
+                "durees-maximales-travail-guide.html",
+                "badgeage-pointage-obligatoire-guide.html",
+                "badgeage-obligation-controle-temps-guide.html",
+                "compteur-heures-badgeage-droits-salarie-2026.html",
+                "equivalences-horaires-transport-hotellerie-guide.html",
+                "astreinte-guide.html",
+                "astreinte-guide-complet-2026.html"
               ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3133-1",
+              "action": "Relire les pages de fond sur ce thème",
+              "raison": "thème : durée du travail · thème : astreintes",
               "auto": false,
-              "plus": 0
+              "plus": 1
             }
           ],
           "zones": [
             "app",
             "outils",
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1505 — Avenant du 2 juillet 2026 relatif à la classification des emplois : nouveau texte (Salaires minima)",
-          "detail": "Nouveau texte dans la convention IDCC 1505 (Convention collective nationale du commerce de détail alimentaire non spécialisé du 12…) — convention présente dans l'appli.\nDate : 2026-11-25 · État : VIGUEUR_NON_ETEN\n\nAvenant du 2 juillet 2026 relatif à la classification des emplois\n\n💶 Salaires minima — « rémunération minimale » : …niveau supérieur à celui de l'emploi exercé habituellement pendant une période d'au moins 3 semaines consécutives emporte une rémunération au moins égale à la rémunération minimale conventionnelle prévue pour le niveau de l'emploi remplacé, pendant la période considérée et au prorata du temps de travail affecté au poste remplacé. L'exerci…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055143450",
-          "fonds": "CCN",
-          "theme": "Salaires minima",
-          "date_texte": "2026-11-25",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1505 — Commerce de détail alimentaire non spécialisé",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 1505, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1513 — Avenant n° 47 du 17 septembre 2026 relatif aux salaires minima conventionnels à compter du 1er septembre 2026 : nouveau texte (Salaires minima)",
-          "detail": "Nouveau texte dans la convention IDCC 1513 (Convention collective nationale des activités de production des eaux embouteillées et…) — convention présente dans l'appli.\nDate : 2026-12-09 · État : VIGUEUR_ETEN\n\nAvenant n° 47 du 17 septembre 2026 relatif aux salaires minima conventionnels à compter du 1er septembre 2026\n\n💶 Salaires minima — « salaires minima » : Avenant n° 47 du 17 septembre 2026 relatif aux salaires minima conventionnels à compter du 1er septembre 2026 Préambule Conformément à l' article L. 2241-1 du code du travail , les partenaires sociaux, représentant des ent…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055221577",
-          "fonds": "CCN",
-          "theme": "Salaires minima",
-          "date_texte": "2026-12-09",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1513 — Activités de production des eaux embouteillées, ",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 1513, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "alimentation-biere-chocolat-heures-supplementaires.html"
-              ],
-              "action": "Relire les montants et règles cités pour l'IDCC 1513",
-              "raison": "parlent de l'IDCC 1513",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1518 — Avenant n° 212 du 18 juin 2026 relatif à la révision de la convention collective : nouveau texte (Temps partiel)",
-          "detail": "Nouveau texte dans la convention IDCC 1518 (Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et…) — convention présente dans l'appli.\nDate : 2026-11-04 · État : VIGUEUR_NON_ETEN\n\nAvenant n° 212 du 18 juin 2026 relatif à la révision de la convention collective\n\n🕐 Temps partiel — « temps partiel » : …orique pour les salariés n'ouvrant pas droit aux prestations de la sécurité sociale), du régime de prévoyance ainsi que de tout autre revenu (notamment salaire temps partiel, indemnités de chômage ou un quelconque revenu de substitution), ne pourra conduire l'intéressé à percevoir une rémunération nette supérieure à celle qu'il aur…\n🏖️ Repos et congés — « congés payés » : …que les sommes versées à titre exceptionnel lors de la cessation du contrat de travail (notamment les indemnités de licenciement, l'indemnité compensatrice de congés payés, l'indemnité de fin de contrat à durée déterminée, l'indemnité de départ à la retraite à l'initiative du salarié ou l'indemnité de non-concurrence). Pour les c…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055057264",
-          "fonds": "CCN",
-          "theme": "Temps partiel",
-          "date_texte": "2026-11-04",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "Règles des conventions (HS, temps partiel, forfaits)",
-              "fichiers": [
-                "ccn/conventions-collectives.js"
-              ],
-              "action": "Ajouter ou mettre à jour la règle conventionnelle de l'IDCC 1518 (HS, temps partiel, forfait, repos)",
-              "raison": "texte de l'IDCC 1518 sur le temps de travail",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1518 — Animation ÉCLAT structures employant animateurs",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1518, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1518 — Accord du 18 juin 2026 relatif à la création d'un certificat complémentaire « Animer des séances de perfectionnement en… : nouveau texte",
-          "detail": "Nouveau texte dans la convention IDCC 1518 (Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et…) — convention présente dans l'appli.\nDate : 2026-11-30 · État : VIGUEUR_NON_ETEN\n\nAccord du 18 juin 2026 relatif à la création d'un certificat complémentaire « Animer des séances de perfectionnement en arts du cirque »",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055165944",
-          "fonds": "CCN",
-          "theme": "Convention de l'appli",
-          "date_texte": "2026-11-30",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1518 — Animation ÉCLAT structures employant animateurs",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1518, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1518 — Accord du 18 juin 2026 relatif à la création d'un certificat complémentaire « Éduquer à l'environnement » : nouveau texte",
-          "detail": "Nouveau texte dans la convention IDCC 1518 (Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et…) — convention présente dans l'appli.\nDate : 2026-11-30 · État : VIGUEUR_NON_ETEN\n\nAccord du 18 juin 2026 relatif à la création d'un certificat complémentaire « Éduquer à l'environnement »",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055165956",
-          "fonds": "CCN",
-          "theme": "Convention de l'appli",
-          "date_texte": "2026-11-30",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1518 — Animation ÉCLAT structures employant animateurs",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1518, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1518 — Avenant n° 213 du 24 septembre 2026 relatif à la négociation salariale annuelle obligatoire : nouveau texte (Salaires minima)",
-          "detail": "Nouveau texte dans la convention IDCC 1518 (Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et…) — convention présente dans l'appli.\nDate : 2026-12-14 · État : VIGUEUR_NON_ETEN\n\nAvenant n° 213 du 24 septembre 2026 relatif à la négociation salariale annuelle obligatoire\n\n💶 Salaires minima — « salaire minimum conventionnel » : …visibilité aux structures et aux salariés en matière d'évolution salariale. Enfin, conformément aux dispositions du code du travail, si au 1er janvier 2027 le salaire minimum conventionnel est inférieur au salaire minimum interprofessionnel de croissance (Smic), les partenaires sociaux ouvriront de nouvelles négociations dans les conditions fixée…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055249352",
-          "fonds": "CCN",
-          "theme": "Salaires minima",
-          "date_texte": "2026-12-14",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1518 — Animation ÉCLAT structures employant animateurs",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 1518, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "alsh-centres-loisirs-heures-supplementaires.html",
-                "animateur-periscolaire-heures-supplementaires.html",
-                "animateur-periscolaire-hs.html",
-                "animation-heures-supplementaires.html",
-                "auxiliaire-puericulture-heures-supplementaires.html",
-                "auxiliaire-puericulture-hs.html",
-                "centres-sociaux-heures-supplementaires.html",
-                "charge-de-mission-association-hs.html"
-              ],
-              "action": "Relire les montants et règles cités pour l'IDCC 1518",
-              "raison": "parlent de l'IDCC 1518",
-              "auto": false,
-              "plus": 7
-            }
-          ],
-          "zones": [
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1527 — Avenant n° 112 du 9 septembre 2026 à l'avenant n° 108 du 25 février 2026 relatif à la qualité de vie et des conditions… : nouveau texte (Durée du travail)",
-          "detail": "Nouveau texte dans la convention IDCC 1527 (Convention collective nationale de l'immobilier, administrateurs de biens, sociétés…) — convention présente dans l'appli.\nDate : 2026-11-25 · État : VIGUEUR_NON_ETEN\n\nAvenant n° 112 du 9 septembre 2026 à l'avenant n° 108 du 25 février 2026 relatif à la qualité de vie et des conditions de travail (QVCT)\n\n🕘 Durée du travail — « durée légale » : …dont le salarié a la charge (art. 11.6.6). Cependant, la loi n° 2026-492, publiée au Journal officiel du 13 juin 2026 (art. 6.2) a modifié substantiellement la durée légale de ce congé pour le porter à 10 jours ouvrables. Le présent avenant a pour objet de mettre en conformité l'article 11.6.6 de l'avenant n° 108 qui s'insert à l'…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055143470",
-          "fonds": "CCN",
-          "theme": "Durée du travail",
-          "date_texte": "2026-11-25",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "Règles des conventions (HS, temps partiel, forfaits)",
-              "fichiers": [
-                "ccn/conventions-collectives.js"
-              ],
-              "action": "Ajouter ou mettre à jour la règle conventionnelle de l'IDCC 1527 (HS, temps partiel, forfait, repos)",
-              "raison": "texte de l'IDCC 1527 sur le temps de travail",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1527 — Immobilier agents gestionnaires syndics",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1527, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1536 — Avenant n° 2026/3 du 29 juin 2026 relatif aux salaires minima au 1er juin 2026 : nouveau texte (Salaires minima)",
-          "detail": "Nouveau texte dans la convention IDCC 1536 (Convention collective nationale des distributeurs conseils hors domicile (distributeurs…) — convention présente dans l'appli.\nDate : 2026-11-23 · État : VIGUEUR_ETEN\n\nAvenant n° 2026/3 du 29 juin 2026 relatif aux salaires minima au 1er juin 2026\n\n💶 Salaires minima — « salaires minima » : Avenant n° 2026/3 du 29 juin 2026 relatif aux salaires minima au 1er juin 2026 Le présent avenant a pour objet de modifier la grille des salaires minima conventionnels fixée à l'annexe 1 de la convention collective figura…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055126678",
-          "fonds": "CCN",
-          "theme": "Salaires minima",
-          "date_texte": "2026-11-23",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1536 — Distributeurs conseils hors domicile (CHD)",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 1536, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1555 — Accord du 24 juin 2026 relatif aux salariés proches aidants : nouveau texte (Temps partiel)",
-          "detail": "Nouveau texte dans la convention IDCC 1555 (Convention collective nationale de la fabrication et du commerce des produits à usage…) — convention présente dans l'appli.\nDate : 2026-11-18 · État : VIGUEUR_NON_ETEN\n\nAccord du 24 juin 2026 relatif aux salariés proches aidants\n\n🕐 Temps partiel — « temps partiel » : …uvent être déployées en sa faveur et sur les dispositifs qui lui sont accessibles au regard des contraintes du poste (aménagement du temps de travail/du poste, temps partiel, mobilité, télétravail, dons de jours et autres dispositifs spécifiques…). 3.1.3. Les partenaires sociaux Les organisations syndicales, représentants du person…\n📆 Forfait jours — « forfait jours » : …être accompagnée d'une attestation sur l'honneur des démarches administratives en cours ainsi que de la forme d'aménagement souhaitée (horaire, aménagement du forfait jours…). Pour rappel, l' accord du 24 novembre 2015 relatif au travail à temps partiel ainsi que son avenant du 21 mars 2021 définissent les règles attachées au temp…\n🕘 Durée du travail — « aménagement du temps de travail » : …leure information sur les solutions qui peuvent être déployées en sa faveur et sur les dispositifs qui lui sont accessibles au regard des contraintes du poste (aménagement du temps de travail/du poste, temps partiel, mobilité, télétravail, dons de jours et autres dispositifs spécifiques…). 3.1.3. Les partenaires sociaux Les organisations syndicales,…\n🏖️ Repos et congés — « congés payés » : …ous entretenez des liens étroits et stables. Le don de jour de congé peut porter sur tous les jours de repos non pris à l'exception des 4 premières semaines de congés payés. Il peut donc concerner les jours suivants : – les jours correspondants à la 5e semaine de congés payés ; – les jours de repos compensateurs accordés dans le c…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055100871",
-          "fonds": "CCN",
-          "theme": "Temps partiel",
-          "date_texte": "2026-11-18",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "Règles des conventions (HS, temps partiel, forfaits)",
-              "fichiers": [
-                "ccn/conventions-collectives.js"
-              ],
-              "action": "Ajouter ou mettre à jour la règle conventionnelle de l'IDCC 1555 (HS, temps partiel, forfait, repos)",
-              "raison": "texte de l'IDCC 1555 sur le temps de travail",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1555 — Fabrication commerce produits pharma para-pharma",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1555, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1586 — Accord du 15 juin 2026 relatif à la mise en place de conventions de forfait en jours sur l'année : nouveau texte (Temps partiel)",
-          "detail": "Nouveau texte dans la convention IDCC 1586 (Convention collective nationale de l'industrie de la salaison, charcuterie en gros et…) — convention présente dans l'appli.\nDate : 2026-11-23 · État : VIGUEUR_NON_ETEN\n\nAccord du 15 juin 2026 relatif à la mise en place de conventions de forfait en jours sur l'année\n\n🕐 Temps partiel — « temps partiel » : …ales, le forfait en jours réduit ainsi convenu entre les parties n'entraîne pas application des dispositions légales et conventionnelles relatives au travail à temps partiel au regard du droit du travail. Toutefois, les salariés en forfait jours réduits sont considérés comme des salariés à temps partiel au regard du code de sécurit…\n📆 Forfait jours — « forfait annuel en jours » : …lariés et notamment les entreprises de moins de 50 salariés. Le présent accord vise à définir les modalités de mise en place et d'application de conventions de forfait annuel en jours au sens de l' article L. 3121-58 du code du travail pour les salariés des entreprises remplissant les conditions requises. Les dispositions du présent accord s…\n🕘 Durée du travail — « durée du travail » : …ra signé entre l'employeur et le salarié. Les journées ou demi-journées d'absence non assimilée à du temps de travail effectif au sens de la législation sur la durée du travail, par une disposition légale, réglementaire ou conventionnelle (c'est-à-dire congé sans solde, absence autorisée, congé parental d'éducation, maladie, maternité…\n🏖️ Repos et congés — « repos quotidien » : …solidarité) 218 218 Jours de repos « forfait » 10 8 Les salariés en forfait annuel en jours doivent bénéficier des temps de repos obligatoires à savoir : – du repos quotidien minimum de 11 heures consécutives ; – de deux jours de repos hebdomadaire consécutifs ou non, dont un le dimanche ; – au moins une fois par mois, deux jours de…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055126698",
-          "fonds": "CCN",
-          "theme": "Temps partiel",
-          "date_texte": "2026-11-23",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "Règles des conventions (HS, temps partiel, forfaits)",
-              "fichiers": [
-                "ccn/conventions-collectives.js"
-              ],
-              "action": "Ajouter ou mettre à jour la règle conventionnelle de l'IDCC 1586 (HS, temps partiel, forfait, repos)",
-              "raison": "texte de l'IDCC 1586 sur le temps de travail",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "Fichiers communs (références de loi, glossaire, scripts)",
-              "fichiers": [
-                "legi-ref.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3121-58",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "Coquille de l'appli (menu, cache hors ligne, manifest)",
-              "fichiers": [
-                "menu.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3121-58",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/js/articles-loi.js"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3121-58",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M6 · Zenji, cadres et forfaits",
-              "fichiers": [
-                "module6/js/app.js",
-                "module6/js/views/view-forfait-jours.js",
-                "module6/js/data/glossaire-cadres.js",
-                "module6/js/features/nullite-checker.js",
-                "module6/js/features/pdf-report.js",
-                "module6/index.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3121-58 · thème : forfaits cadres",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1586 — Industrie de la salaison, charcuterie en gros et",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1586, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "assistant-ressources-humaines-heures-supplementaires.html",
-                "data-scientist-heures-supplementaires.html",
-                "product-owner-scrum-master-heures-supplementaires.html",
-                "psychologue-salarie-heures-supplementaires.html"
-              ],
-              "action": "Vérifier ce que le fichier dit de cet article à la lumière du nouveau texte",
-              "raison": "cite L3121-58",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1589 — Avenant du 24 juin 2026 relatif aux salaires minima au 1er juillet 2026 (annexe II de la convention collective) : nouveau texte (Salaires minima)",
-          "detail": "Nouveau texte dans la convention IDCC 1589 (Convention collective nationale des mareyeurs-expéditeurs du 15 mai 1990. Etendue par…) — convention présente dans l'appli.\nDate : 2026-11-10 · État : VIGUEUR_ETEN\n\nAvenant du 24 juin 2026 relatif aux salaires minima au 1er juillet 2026 (annexe II de la convention collective)\n\n💶 Salaires minima — « salaires minima » : Avenant du 24 juin 2026 relatif aux salaires minima au 1er juillet 2026 (annexe II de la convention collective) La valeur des salaires minima est réévaluée et s'établit comme suit, selon la grille ci-dessous, à…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055076752",
-          "fonds": "CCN",
-          "theme": "Salaires minima",
-          "date_texte": "2026-11-10",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1589 — Mareyeurs-expéditeurs",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 1589, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "mareyeur-poissonnerie-gros-heures-supplementaires.html"
-              ],
-              "action": "Relire les montants et règles cités pour l'IDCC 1589",
-              "raison": "parlent de l'IDCC 1589",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "basse",
-          "titre": "IDCC 1596 — Hauts-de-France Accord du 10 juillet 2026 relatif aux salaires minimaux : nouveau texte (Salaires minima)",
-          "detail": "Nouveau texte dans la convention IDCC 1596 (Convention collective nationale des ouvriers employés par les entreprises du bâtiment…) — convention présente dans l'appli.\nDate : 2026-11-24 · État : VIGUEUR_ETEN\n\nHauts-de-France Accord du 10 juillet 2026 relatif aux salaires minimaux\n\nℹ️ Accord RÉGIONAL : la grille de l'appli pour cette convention est une base nationale / Île-de-France avec renvoi vers la région de l'utilisateur. Aucun montant à reporter, sauf si tu veux ajouter ce barème régional.\n\n💶 Salaires minima — « salaires minimaux » : Hauts-de-France Accord du 10 juillet 2026 relatif aux salaires minimaux Préambule Le secteur du bâtiment occupe aujourd'hui plus d'un million deux cent cinquante mille salariés, employés au sein de quatre cent quarante mille entrep…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055133870",
-          "fonds": "CCN",
-          "theme": "Salaires minima",
-          "date_texte": "2026-11-24",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1596 — Bâtiment Ouvriers plus 10 salariés",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 1596, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "btp-etam-heures-supplementaires.html",
-                "btp-heures-supplementaires.html",
-                "carreleur-heures-supplementaires.html",
-                "carreleur-poseur-revetement-hs.html",
-                "charpentier-couvreur-hs.html",
-                "charpentier-heures-supplementaires.html",
-                "chauffeur-btp-engins-heures-supplementaires.html",
-                "chauffeur-variantes-ccn-guide.html"
-              ],
-              "action": "Relire les montants et règles cités pour l'IDCC 1596",
-              "raison": "parlent de l'IDCC 1596",
-              "auto": false,
-              "plus": 22
-            }
-          ],
-          "zones": [
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "basse",
-          "titre": "IDCC 1596 — Bretagne Accord du 23 septembre 2026 relatif aux salaires minimaux au 1er octobre 2026 : nouveau texte (Salaires minima)",
-          "detail": "Nouveau texte dans la convention IDCC 1596 (Convention collective nationale des ouvriers employés par les entreprises du bâtiment…) — convention présente dans l'appli.\nDate : 2026-12-09 · État : VIGUEUR_ETEN\n\nBretagne Accord du 23 septembre 2026 relatif aux salaires minimaux au 1er octobre 2026\n\nℹ️ Accord RÉGIONAL : la grille de l'appli pour cette convention est une base nationale / Île-de-France avec renvoi vers la région de l'utilisateur. Aucun montant à reporter, sauf si tu veux ajouter ce barème régional.\n\n💶 Salaires minima — « salaires minimaux » : Bretagne Accord du 23 septembre 2026 relatif aux salaires minimaux au 1er octobre 2026 Préambule Le secteur du bâtiment occupe aujourd'hui plus d'un million deux cent mille salariés, employés au sein de quatre cent vingt-sept…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055221601",
-          "fonds": "CCN",
-          "theme": "Salaires minima",
-          "date_texte": "2026-12-09",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1596 — Bâtiment Ouvriers plus 10 salariés",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 1596, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "btp-etam-heures-supplementaires.html",
-                "btp-heures-supplementaires.html",
-                "carreleur-heures-supplementaires.html",
-                "carreleur-poseur-revetement-hs.html",
-                "charpentier-couvreur-hs.html",
-                "charpentier-heures-supplementaires.html",
-                "chauffeur-btp-engins-heures-supplementaires.html",
-                "chauffeur-variantes-ccn-guide.html"
-              ],
-              "action": "Relire les montants et règles cités pour l'IDCC 1596",
-              "raison": "parlent de l'IDCC 1596",
-              "auto": false,
-              "plus": 22
-            }
-          ],
-          "zones": [
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "basse",
-          "titre": "IDCC 1597 — Hauts-de-France Accord du 10 juillet 2026 relatif aux salaires minimaux : nouveau texte (Salaires minima)",
-          "detail": "Nouveau texte dans la convention IDCC 1597 (Convention collective nationale des ouvriers employés par les entreprises du bâtiment non…) — convention présente dans l'appli.\nDate : 2026-11-24 · État : VIGUEUR_ETEN\n\nHauts-de-France Accord du 10 juillet 2026 relatif aux salaires minimaux\n\nℹ️ Accord RÉGIONAL : la grille de l'appli pour cette convention est une base nationale / Île-de-France avec renvoi vers la région de l'utilisateur. Aucun montant à reporter, sauf si tu veux ajouter ce barème régional.\n\n💶 Salaires minima — « salaires minimaux » : Hauts-de-France Accord du 10 juillet 2026 relatif aux salaires minimaux Préambule Le secteur du bâtiment occupe aujourd'hui plus d'un million deux cent cinquante mille salariés, employés au sein de quatre cent quarante mille entrep…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055133901",
-          "fonds": "CCN",
-          "theme": "Salaires minima",
-          "date_texte": "2026-11-24",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1597 — Bâtiment Ouvriers moins 10 salariés",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 1597, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "carreleur-heures-supplementaires.html",
-                "carreleur-poseur-revetement-hs.html",
-                "charpentier-couvreur-hs.html",
-                "charpentier-heures-supplementaires.html",
-                "cordiste-heures-supplementaires.html",
-                "couvreur-heures-supplementaires.html",
-                "electricien-batiment-heures-supplementaires.html",
-                "etancheur-heures-supplementaires.html"
-              ],
-              "action": "Relire les montants et règles cités pour l'IDCC 1597",
-              "raison": "parlent de l'IDCC 1597",
-              "auto": false,
-              "plus": 7
-            }
-          ],
-          "zones": [
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1606 — Accord du 22 juin 2026 relatif à la rénovation du certificat de qualification professionnelle (CQP) « Vendeur(euse)… : nouveau texte",
-          "detail": "Nouveau texte dans la convention IDCC 1606 (Convention collective nationale du bricolage (vente au détail en libre-service) du 30…) — convention présente dans l'appli.\nDate : 2026-11-23 · État : VIGUEUR_NON_ETEN\n\nAccord du 22 juin 2026 relatif à la rénovation du certificat de qualification professionnelle (CQP) « Vendeur(euse) conseil en magasin de bricolage »",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055126748",
-          "fonds": "CCN",
-          "theme": "Convention de l'appli",
-          "date_texte": "2026-11-23",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1606 — Bricolage commerce de détail",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1606, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1606 — Accord du 29 juillet 2026 relatif aux salaires minima conventionnels : nouveau texte (Heures supplémentaires)",
-          "detail": "Nouveau texte dans la convention IDCC 1606 (Convention collective nationale du bricolage (vente au détail en libre-service) du 30…) — convention présente dans l'appli.\nDate : 2026-11-23 · État : VIGUEUR_ETEN\n\nAccord du 29 juillet 2026 relatif aux salaires minima conventionnels\n\n⏱️ Heures supplémentaires — « heures supplémentaires » : …t de travail ayant entraîné le non-paiement du salaire. Le calcul de la prime se fait sur le salaire mensuel brut de base (hors notamment, les majorations pour heures supplémentaires ou complémentaires). Des exemples de calculs de la prime sont indiqués en annexe. 4.3. Versement de la prime Le versement de la prime s'effectue en une seule f…\n🕐 Temps partiel — « temps partiel » : …nombre de mois concernés. Montant de la prime exceptionnelle différentielle : (1 871 – 1 860) × 3 + (1 871 – 1 867,02) × 3 = 44,94 €. Exemple 2 : un salarié à temps partiel (20 heures/semaine), au coefficient 220, arrivé le 1er avril 2026, a perçu un salaire mensuel de base de 1 169,20 €. • Étapes du calcul : 1. L'entreprise doit…\n💶 Salaires minima — « salaires minima » : Accord du 29 juillet 2026 relatif aux salaires minima conventionnels Préambule Suite aux deux augmentations du salaire minimum interprofessionnel de croissance (Smic) au 1er janvier et au 1er juin 2026, les salair…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055126770",
-          "fonds": "CCN",
-          "theme": "Heures supplémentaires",
-          "date_texte": "2026-11-23",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "Règles des conventions (HS, temps partiel, forfaits)",
-              "fichiers": [
-                "ccn/conventions-collectives.js"
-              ],
-              "action": "Ajouter ou mettre à jour la règle conventionnelle de l'IDCC 1606 (HS, temps partiel, forfait, repos)",
-              "raison": "texte de l'IDCC 1606 sur le temps de travail",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1606 — Bricolage commerce de détail",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 1606, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "bricolage-heures-supplementaires.html"
-              ],
-              "action": "Relire les montants et règles cités pour l'IDCC 1606",
-              "raison": "parlent de l'IDCC 1606",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "grilles",
-            "guide"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1631 — Accord du 20 juillet 2026 relatif à la participation des salariés aux résultats : nouveau texte (Temps partiel)",
-          "detail": "Nouveau texte dans la convention IDCC 1631 (Convention collective nationale de l'hôtellerie de plein air du 2 juin 1993) — convention présente dans l'appli.\nDate : 2026-11-18 · État : VIGUEUR_ETEN\n\nAccord du 20 juillet 2026 relatif à la participation des salariés aux résultats\n\n🕐 Temps partiel — « temps partiel » : …iés ayant un contrat de travail à durée indéterminée ou déterminée (dont les saisonniers) en cours avec l'entreprise, quelle qu'en soit la nature (temps plein, temps partiel, modulation…) pourront bénéficier de la participation. (À cocher au choix de l'entreprise, un seul choix possible.) □ Aucune condition d'ancienneté n'est requi…\n🏖️ Repos et congés — « congés payés » : …pture du contrat en cours d'exercice. Les périodes de suspension du contrat de travail (exemples : arrêts de travail pour maladie ou accident, congé maternité, congés payés…) ne peuvent être déduites de l'ancienneté du salarié. La participation est un dispositif légal prévoyant la redistribution, au profit des salariés, d'une part…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055100920",
-          "fonds": "CCN",
-          "theme": "Temps partiel",
-          "date_texte": "2026-11-18",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "Règles des conventions (HS, temps partiel, forfaits)",
-              "fichiers": [
-                "ccn/conventions-collectives.js"
-              ],
-              "action": "Ajouter ou mettre à jour la règle conventionnelle de l'IDCC 1631 (HS, temps partiel, forfait, repos)",
-              "raison": "texte de l'IDCC 1631 sur le temps de travail",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1631 — Organismes de tourisme et hôtellerie de plein ai",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1631, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1790 — Avenant n° 77 du 2 juillet 2026 relatif à la commission paritaire permanente de négociation et d'interprétation (CPPNI) : nouveau texte (Durée du travail)",
-          "detail": "Nouveau texte dans la convention IDCC 1790 (Convention collective nationale des espaces de loisirs, d'attractions et culturels du 5…) — convention présente dans l'appli.\nDate : 2026-11-24 · État : VIGUEUR_NON_ETEN\n\nAvenant n° 77 du 2 juillet 2026 relatif à la commission paritaire permanente de négociation et d'interprétation (CPPNI)\n\n🕘 Durée du travail — « durée du travail » : …s de travail et l'emploi dans la branche. À ce titre, elle : – suit les évolutions de l'emploi, des qualifications, des formes d'organisation du travail, de la durée du travail et des conditions de travail ; – identifie les enjeux spécifiques, notamment ceux liés à l'identité saisonnière de la branche. La CPPNI peut proposer des analy…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055133911",
-          "fonds": "CCN",
-          "theme": "Durée du travail",
-          "date_texte": "2026-11-24",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "Règles des conventions (HS, temps partiel, forfaits)",
-              "fichiers": [
-                "ccn/conventions-collectives.js"
-              ],
-              "action": "Ajouter ou mettre à jour la règle conventionnelle de l'IDCC 1790 (HS, temps partiel, forfait, repos)",
-              "raison": "texte de l'IDCC 1790 sur le temps de travail",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1790 — Espaces de loisirs, d'attractions et culturels",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1790, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1790 — Avenant n° 78 du 2 juillet 2026 relatif à la révision de la convention collective : nouveau texte (Heures supplémentaires)",
-          "detail": "Nouveau texte dans la convention IDCC 1790 (Convention collective nationale des espaces de loisirs, d'attractions et culturels du 5…) — convention présente dans l'appli.\nDate : 2026-11-24 · État : VIGUEUR_NON_ETEN\n\nAvenant n° 78 du 2 juillet 2026 relatif à la révision de la convention collective\n\n⏱️ Heures supplémentaires — « heures supplémentaires » : …nnuel ; –– à la modulation et à l'organisation du temps de travail ; –– au temps plein et au temps partiel ; –– aux diverses majorations et contreparties (dont heures supplémentaires et complémentaires) ; – assurer la conformité de ces dispositions avec les règles d'ordre public en matière de durée du travail, de repos et de santé au travai…\n🕐 Temps partiel — « temps partiel » : …travail (dont la période d'essai) ; –– aux conventions de forfait annuel ; –– à la modulation et à l'organisation du temps de travail ; –– au temps plein et au temps partiel ; –– aux diverses majorations et contreparties (dont heures supplémentaires et complémentaires) ; – assurer la conformité de ces dispositions avec les règles d…\n🕘 Durée du travail — « durée du travail » : …ns et contreparties (dont heures supplémentaires et complémentaires) ; – assurer la conformité de ces dispositions avec les règles d'ordre public en matière de durée du travail, de repos et de santé au travail. 4.4. Thématique « Formation professionnelle » En lien avec la CPNEF, les partenaires sociaux s'engagent à négocier un accord…\n💶 Salaires minima — « rémunérations minimales » : …s, adapté aux métiers de la branche, valorisant l'expérience et l'engagement des salariés saisonniers et permanents en prenant en considération les éléments de rémunérations minimales conventionnelles ; – définir des critères de classification propres à la branche, fondés sur les qualifications et leurs compétences permettant d'assurer l'exc…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055133966",
-          "fonds": "CCN",
-          "theme": "Heures supplémentaires",
-          "date_texte": "2026-11-24",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "Règles des conventions (HS, temps partiel, forfaits)",
-              "fichiers": [
-                "ccn/conventions-collectives.js"
-              ],
-              "action": "Ajouter ou mettre à jour la règle conventionnelle de l'IDCC 1790 (HS, temps partiel, forfait, repos)",
-              "raison": "texte de l'IDCC 1790 sur le temps de travail",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1790 — Espaces de loisirs, d'attractions et culturels",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1790, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1880 — Avenant du 30 avril 2026 à l'accord du 14 juin 2018 relatif à la médaille d'honneur du travail : nouveau texte",
-          "detail": "Nouveau texte dans la convention IDCC 1880 (Convention collective nationale du négoce de l'ameublement du 31 mai 1995) — convention présente dans l'appli.\nDate : 2026-11-02 · État : VIGUEUR_ETEN\n\nAvenant du 30 avril 2026 à l'accord du 14 juin 2018 relatif à la médaille d'honneur du travail",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055046179",
-          "fonds": "CCN",
-          "theme": "Convention de l'appli",
-          "date_texte": "2026-11-02",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1880 — Négoce de l'ameublement",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Mettre à jour la date du dernier texte connu ; grille inchangée sauf primes",
-              "raison": "convention IDCC 1880, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles"
-          ]
-        },
-        {
-          "categorie": "nouvel-avenant-ccn",
-          "gravite": "haute",
-          "titre": "IDCC 1922 — Accord du 17 juillet 2026 relatif aux salaires minimums conventionnels : nouveau texte (Salaires minima)",
-          "detail": "Nouveau texte dans la convention IDCC 1922 (Convention collective nationale de la radiodiffusion du 11 avril 1996 (accord d'étape).…) — convention présente dans l'appli.\nDate : 2026-12-09 · État : VIGUEUR_ETEN\n\nAccord du 17 juillet 2026 relatif aux salaires minimums conventionnels\n\n💶 Salaires minima — « grille des salaires » : Accord du 17 juillet 2026 relatif aux salaires minimums conventionnels Annexes Annexe 1 Grille des salaires minimums conventionnels radio de type 1 Radio de type 1 (catégorie A et B) Indice de référence Emplois de la classification Salaire brut conventionnel Fonction…",
-          "lien": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055221611",
-          "fonds": "CCN",
-          "theme": "Salaires minima",
-          "date_texte": "2026-12-09",
-          "vu_le": "2026-12-15",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "grilles",
-              "cible": "IDCC 1922 — Radiodiffusion audiovisuel public et privé",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Reporter les nouveaux montants dans la grille (vérifier dans le texte / le BOCC)",
-              "raison": "convention IDCC 1922, grille « real » dans l'appli",
-              "auto": false,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "audiovisuel-radio-heures-supplementaires.html",
-                "radio-television-technicien-heures-supplementaires.html"
-              ],
-              "action": "Relire les montants et règles cités pour l'IDCC 1922",
-              "raison": "parlent de l'IDCC 1922",
-              "auto": false,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "grilles",
             "guide"
           ]
         }
       ]
-    },
-    {
-      "id": "accords",
-      "titre": "🏢 Accords d'entreprise à regarder",
-      "alertes": []
-    },
-    {
-      "id": "regles",
-      "titre": "📐 Règles et montants officiels",
-      "module": "regles-officielles",
-      "alertes": []
-    },
-    {
-      "id": "sources",
-      "titre": "🏛️ BOSS, Parlement, liste DARES",
-      "module": "veille-sources-officielles",
-      "alertes": []
     },
     {
       "id": "changements",
@@ -5718,62 +4491,17 @@
         {
           "categorie": "fichier-modifie",
           "gravite": "basse",
-          "titre": "12 fichiers modifiés (2026-12-15) : app, guide, MonLegiTexte",
-          "detail": "Simple constat : ces fichiers ont changé depuis le passage précédent. Si c'est toi qui as travaillé dessus, rien à faire.\n\nAPP (9) : etat-appli.html, menu.html, nouveautes.html, sw.js, module:fox, module:module4, module:paye, grillepaye:ccn-data.json, outil:module-preavis-comp.html\n\nGUIDE (3) : preuve-heures-travail-guide.html, prise-acte-rupture-guide.html, travail-dissimule-hs-non-declarees-2026.html",
+          "titre": "5 fichiers modifiés (2026-12-16) : app, guide, MonLegiTexte",
+          "detail": "Simple constat : ces fichiers ont changé depuis le passage précédent. Si c'est toi qui as travaillé dessus, rien à faire.\n\nAPP (4) : menu.html, nouveautes.html, sw.js, grillepaye:ccn-data.json\n\nGUIDE (1) : jardinier-paysagiste-heures-supplementaires.html",
           "nouveau": true,
           "cibles": [
             {
               "zone": "app",
               "cible": "Coquille de l'appli (menu, cache hors ligne, manifest)",
               "fichiers": [
-                "etat-appli.html",
                 "menu.html",
                 "nouveautes.html",
                 "sw.js"
-              ],
-              "action": "Simple constat — rien à faire si c'est ton travail",
-              "raison": "",
-              "auto": true,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M3 · Fox, moteur juridique",
-              "fichiers": [
-                "fox/index.html"
-              ],
-              "action": "Simple constat — rien à faire si c'est ton travail",
-              "raison": "",
-              "auto": true,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M4 · DTE, prédiction santé et repos",
-              "fichiers": [
-                "module4/index.html"
-              ],
-              "action": "Simple constat — rien à faire si c'est ton travail",
-              "raison": "",
-              "auto": true,
-              "plus": 0
-            },
-            {
-              "zone": "app",
-              "cible": "M2 · Heures mensualisées (paye)",
-              "fichiers": [
-                "paye/index.html"
-              ],
-              "action": "Simple constat — rien à faire si c'est ton travail",
-              "raison": "",
-              "auto": true,
-              "plus": 0
-            },
-            {
-              "zone": "outils",
-              "cible": "Comparatif Ruptures",
-              "fichiers": [
-                "outils/module-preavis-comp.html"
               ],
               "action": "Simple constat — rien à faire si c'est ton travail",
               "raison": "",
@@ -5795,9 +4523,7 @@
               "zone": "guide",
               "cible": "Pages du guide",
               "fichiers": [
-                "preuve-heures-travail-guide.html",
-                "prise-acte-rupture-guide.html",
-                "travail-dissimule-hs-non-declarees-2026.html"
+                "jardinier-paysagiste-heures-supplementaires.html"
               ],
               "action": "Simple constat — rien à faire si c'est ton travail",
               "raison": "",
@@ -5807,7 +4533,6 @@
           ],
           "zones": [
             "app",
-            "outils",
             "grilles",
             "guide"
           ]

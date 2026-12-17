@@ -1,13 +1,13 @@
 {
-  "genere": "2026-12-16T19:36:20.834274+00:00",
-  "exceptions_appliquees": 678,
-  "nouvelles_alertes": 4,
+  "genere": "2026-12-17T15:54:46.161762+00:00",
+  "exceptions_appliquees": 680,
+  "nouvelles_alertes": 0,
   "routage": {
     "par_zone": {
-      "app": 108,
+      "app": 107,
       "outils": 107,
-      "grilles": 17,
-      "guide": 6,
+      "grilles": 16,
+      "guide": 5,
       "mlt": 0,
       "veille": 1
     },
@@ -380,7 +380,7 @@
       "titre": "MonLegiTexte",
       "module": "monlegitexte-droit",
       "alertes": [],
-      "hors_sujet_ignores": 137
+      "hors_sujet_ignores": 1
     },
     {
       "id": "modules",
@@ -4278,7 +4278,7 @@
           "lien": "https://www.assemblee-nationale.fr/17/propositions/pion3640.asp",
           "date_texte": "2026-12-16",
           "vu_le": "2026-12-16",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "app",
@@ -4353,7 +4353,7 @@
           "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000055232676",
           "date_texte": "2026-12-07",
           "vu_le": "2026-12-16",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "veille",
@@ -4377,7 +4377,7 @@
           "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000055259145",
           "date_texte": "2026-12-14",
           "vu_le": "2026-12-16",
-          "nouveau": true,
+          "nouveau": false,
           "cibles": [
             {
               "zone": "app",
@@ -4487,57 +4487,7 @@
       "id": "changements",
       "titre": "Fichiers modifiés (app, guide, MonLegiTexte)",
       "module": "changements-fichiers",
-      "alertes": [
-        {
-          "categorie": "fichier-modifie",
-          "gravite": "basse",
-          "titre": "5 fichiers modifiés (2026-12-16) : app, guide, MonLegiTexte",
-          "detail": "Simple constat : ces fichiers ont changé depuis le passage précédent. Si c'est toi qui as travaillé dessus, rien à faire.\n\nAPP (4) : menu.html, nouveautes.html, sw.js, grillepaye:ccn-data.json\n\nGUIDE (1) : jardinier-paysagiste-heures-supplementaires.html",
-          "nouveau": true,
-          "cibles": [
-            {
-              "zone": "app",
-              "cible": "Coquille de l'appli (menu, cache hors ligne, manifest)",
-              "fichiers": [
-                "menu.html",
-                "nouveautes.html",
-                "sw.js"
-              ],
-              "action": "Simple constat — rien à faire si c'est ton travail",
-              "raison": "",
-              "auto": true,
-              "plus": 0
-            },
-            {
-              "zone": "grilles",
-              "cible": "GrillePaye (données et page)",
-              "fichiers": [
-                "GrillePaye/ccn-data.json"
-              ],
-              "action": "Simple constat — rien à faire si c'est ton travail",
-              "raison": "",
-              "auto": true,
-              "plus": 0
-            },
-            {
-              "zone": "guide",
-              "cible": "Pages du guide",
-              "fichiers": [
-                "jardinier-paysagiste-heures-supplementaires.html"
-              ],
-              "action": "Simple constat — rien à faire si c'est ton travail",
-              "raison": "",
-              "auto": true,
-              "plus": 0
-            }
-          ],
-          "zones": [
-            "app",
-            "grilles",
-            "guide"
-          ]
-        }
-      ]
+      "alertes": []
     },
     {
       "id": "age",
